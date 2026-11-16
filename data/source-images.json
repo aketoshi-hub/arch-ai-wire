@@ -1,1 +1,89 @@
-{}
+{
+ "enscape-4-22-veras-ai-inside": {
+  "ok": true,
+  "imageUrl": "https://aecmag.com/wp-content/uploads/2026/11/Lead_01.jpg",
+  "file": "images/src/enscape-4-22-veras-ai-inside.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://aecmag.com/visualisation/chaos-brings-ai-design-exploration-into-enscape/",
+  "sourceName": "AEC Magazine",
+  "checkedAt": "2026-11-16T02:42:45+00:00"
+ },
+ "chaos-veras-included-all-renderers": {
+  "ok": false,
+  "reason": "使える画像が見つからない",
+  "kind": "article",
+  "sourcePageUrl": "https://www.chaos.com/press/veras-ai-architecture-enscape-vray-corona",
+  "sourceName": "Chaos（プレスリリース）",
+  "checkedAt": "2026-11-16T02:42:46+00:00"
+ },
+ "au2026-forma-will-replace-revit": {
+  "ok": false,
+  "reason": "使える画像が見つからない",
+  "kind": "article",
+  "sourcePageUrl": "https://architosh.com/2026/09/au2026-autodesk-expands-forma-and-leverages-ai/",
+  "sourceName": "Architosh",
+  "checkedAt": "2026-11-16T02:42:48+00:00"
+ },
+ "rhinomcp-claude-pavilion-relay": {
+  "ok": true,
+  "imageUrl": "https://global.discourse-cdn.com/mcneel/uploads/default/optimized/4X/b/a/f/baf61a555b20ee8c310c8ab3fa94c506bf837135_2_1024x576.png",
+  "file": "images/src/rhinomcp-claude-pavilion-relay.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://discourse.mcneel.com/t/a-pavilion-via-an-ai-relay-chatgpt-claude-official-rhinomcp/219153",
+  "sourceName": "McNeel Forum（投稿：Studio.Allelishi）",
+  "checkedAt": "2026-11-16T02:42:50+00:00"
+ },
+ "rhinomcp-claude-code-100-models": {
+  "ok": true,
+  "imageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fy2iqpqz28yao1nheya2r.png",
+  "file": "images/src/rhinomcp-claude-code-100-models.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://dev.to/allelishi/i-built-100-rhino-models-almost-on-autopilot-with-rhinomcp-x-claude-code-2gad",
+  "sourceName": "DEV Community（Studio.Allelishi）",
+  "checkedAt": "2026-11-16T02:42:52+00:00"
+ },
+ "acimus-generative-ai-bim-seed": {
+  "ok": false,
+  "reason": "使える画像が見つからない",
+  "kind": "article",
+  "sourcePageUrl": "https://thebridge.jp/en/2026/10/acimus-raises-approximately-%c2%a565-million-to-develop-bim-with-generative-ai-forms-capital-and-business-alliance-with-jr-east-startup",
+  "sourceName": "BRIDGE（PR TIMESより）",
+  "checkedAt": "2026-11-16T02:42:54+00:00"
+ },
+ "nitto-kogyo-ibm-drawing-estimate-ai": {
+  "ok": true,
+  "imageUrl": "https://image.itmedia.co.jp/mn/articles/2610/22/l_rt_20261021ibm_1_w590.jpg",
+  "file": "images/src/nitto-kogyo-ibm-drawing-estimate-ai.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://monoist.itmedia.co.jp/mn/articles/2610/22/news016.html",
+  "sourceName": "MONOist（ITmedia）",
+  "checkedAt": "2026-11-16T02:42:57+00:00"
+ },
+ "tekken-mode-site-ai-agent-poc": {
+  "ok": true,
+  "imageUrl": "https://it.impress.co.jp/mwimgs/9/c/400/img_9ceb03876ba19dbdac2a789bb7d930f5114995.jpg",
+  "file": "images/src/tekken-mode-site-ai-agent-poc.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://it.impress.co.jp/articles/-/29492",
+  "sourceName": "IT Leaders（インプレス）",
+  "checkedAt": "2026-11-16T02:43:01+00:00"
+ },
+ "mlit-bim-data-review-2029": {
+  "ok": false,
+  "reason": "使える画像が見つからない",
+  "kind": "article",
+  "sourcePageUrl": "https://www.mlit.go.jp/report/press/content/002023661.pdf",
+  "sourceName": "国土交通省「建築確認・検査におけるBIMデータ審査の導入に関する基本構想」",
+  "checkedAt": "2026-11-16T02:43:03+00:00"
+ }
+}
