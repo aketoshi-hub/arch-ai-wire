@@ -46,6 +46,7 @@ def fill_site(html_text: str, site: dict) -> str:
         contact = "お問い合わせ先：準備中"
     return (html_text.replace("__SITE_NAME__", escape(site["name"]))
             .replace("__OPERATOR__", escape(site["operator"]))
+            .replace("__PUBLISHER__", escape(site.get("publisher", "")))
             .replace("__CONTACT_HTML__", contact))
 
 

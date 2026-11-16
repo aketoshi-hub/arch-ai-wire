@@ -168,7 +168,7 @@ footer .logo{font-size:18px}
   <p class="logo">ARCH <b style="color:var(--volt)">AI</b> WIRE</p>
   <p>AIで、建築のつくり方と見せ方は変わった。古いやり方の解説は載せません。建築CG・設計・BIMの世界で、AIによって何が変わり、次に何が来るのかを、海外と日本から日本語で届けます。</p>
   <p>記事の画像は、各記事の元サイトがSNS共有用に用意しているリンクカード画像を、動画の画像は YouTube の公式サムネイルを使っています。出典は各ページに表示しています。製品名・サービス名は各社の商標です。</p>
-  <p>運営：__OPERATOR__ ／ __CONTACT_HTML__</p>
+  <p>運営：__OPERATOR__ ／ 発行元：__PUBLISHER__ ／ __CONTACT_HTML__</p>
 </div></footer>
 
 <script>
@@ -326,7 +326,7 @@ function aboutPage(){
   <h2>読み方</h2>
   <ul><li><span class="tag intl">海外・日本語まとめ</span> 海外の情報を日本語の記事にまとめたもの。元の記事へのリンク付き</li><li><span class="tag jp">日本</span> 日本の情報</li><li><span class="tag yt">動画</span> YouTubeの動画</li><li><span class="tag new">NEW</span> 掲載から3日以内</li><li><span class="tag kind">記事の種類</span> 新サービス、アップデート、事例、調査・レポート、未来予測など</li><li>記事の最後の <b>WHAT CHANGES</b> は、そのニュースで仕事の何が変わるのかを編集部が書いた欄です</li></ul>
   <h2>運営者・お問い合わせ</h2>
-  <div class="box"><dl><dt>サイト名</dt><dd>${esc(SITE.name)}</dd><dt>運営</dt><dd>${esc(SITE.operator)}（CG/AI部門）</dd><dt>編集長</dt><dd>多田朱利（未来エージェンシー株式会社 代表）</dd><dt>記事</dt><dd>${esc(SITE.author)}</dd><dt>お問い合わせ</dt><dd>${contactHtml()}</dd></dl></div>
+  <div class="box"><dl><dt>サイト名</dt><dd>${esc(SITE.name)}</dd><dt>運営</dt><dd>${esc(SITE.operator)}（CG/AI部門）</dd><dt>発行元</dt><dd>${esc(SITE.publisher)}</dd><dt>編集長</dt><dd>多田朱利（未来エージェンシー株式会社 代表）</dd><dt>記事</dt><dd>${esc(SITE.author)}</dd><dt>お問い合わせ</dt><dd>${contactHtml()}</dd></dl></div>
   <p>掲載内容・画像についてのご連絡（削除や修正のご依頼を含む）は、上のお問い合わせ先までお寄せください。確認のうえ、すみやかに対応します。</p></div></div>`;
 }
 function curRoute(){
