@@ -15,11 +15,16 @@
   --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
   color-scheme:light;
 }
-@media (prefers-color-scheme: dark){:root{
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0B0E13; --surface:#141922; --ink:#E7EBF1; --muted:#97A1AF; --line:#262E3A;
   --accent:#7FA6FF; --accent-soft:#1A2440; --volt:#B6F23A; --volt-ink:#B6F23A;
   --jp:#F2727C; --jp-soft:#3A1E21; --intl:#7DB2EE; --intl-soft:#1A2B40; --yt:#FF6B63; --new:#FB8F5A;
   color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0B0E13; --surface:#141922; --ink:#E7EBF1; --muted:#97A1AF; --line:#262E3A;
+  --accent:#7FA6FF; --accent-soft:#1A2440; --volt:#B6F23A; --volt-ink:#B6F23A;
+  --jp:#F2727C; --jp-soft:#3A1E21; --intl:#7DB2EE; --intl-soft:#1A2B40; --yt:#FF6B63; --new:#FB8F5A;
+  color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.8}
 a{color:inherit}
