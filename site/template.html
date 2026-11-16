@@ -103,10 +103,23 @@ section.blk{padding-block:24px}
 .gcard b{font-size:15px}
 .gcard span{font-size:12px;color:var(--muted);line-height:1.6}
 .gcard em{font-style:normal;font-family:var(--latin);font-size:12px;color:var(--gc);font-weight:700}
+/* ジャンルの帯（メニューの下） */
+.gbar{background:var(--surface);border-bottom:1px solid var(--line)}
+.gbar .in{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.gbar .in::-webkit-scrollbar{display:none}
+.gpill{flex:none;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;text-decoration:none;border:1.5px solid var(--gc);color:var(--ink);white-space:nowrap}
+.gpill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gc)}
+.gpill:hover,.gpill.on{background:var(--gc);color:#fff}
+.gpill:hover::before,.gpill.on::before{background:#fff}
 /* list page */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .chip{font:inherit;font-size:13px;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.chip{display:inline-flex;align-items:center;gap:6px}
+.chip.gc{border-color:var(--gc);color:var(--ink)}
+.chip.gc::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gc)}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.gc[aria-pressed="true"]{background:var(--gc);border-color:var(--gc);color:#fff}
+.chip.gc[aria-pressed="true"]::before{background:#fff}
 /* article */
 .art{max-width:720px;margin:0 auto;padding-block:28px 40px}
 .crumb{font-size:13px;color:var(--muted)}
@@ -149,6 +162,7 @@ footer .logo{font-size:18px}
   </nav>
 </div></header>
 <div class="notice"><div class="in">試作版です（一般公開前）。</div></div>
+<nav class="gbar" id="gbar" aria-label="ジャンル"></nav>
 <main id="view"></main>
 <footer><div class="in">
   <p class="logo">ARCH <b style="color:var(--volt)">AI</b> WIRE</p>
@@ -166,6 +180,7 @@ const H = r => !isStatic() ? "#"+r : r==="home" ? "/" : r.startsWith("a-") ? `/a
 /* ===== ジャンル ===== */
 const GENRES = {
   viz:    {name:"AIビジュアライゼーション", desc:"生成AIで変わる表現と、その先", c1:"#1D4ED8", c2:"#7DD3FC", mark:"VIZ"},
+  cg:     {name:"CG×AI", desc:"3Dモデル・映像・アセットをAIが生む。CG制作そのものの変化", c1:"#BE185D", c2:"#FBCFE8", mark:"CG"},
   bim:    {name:"設計・BIM×AI", desc:"Revit・Archicad・Rhino・生成設計", c1:"#0F766E", c2:"#99F6E4", mark:"BIM"},
   tools:  {name:"AIツール・アドオン", desc:"AIを積んだ新サービスとプラグイン", c1:"#7C3AED", c2:"#DDD6FE", mark:"TOOL"},
   agent:  {name:"AIエージェント・自動化", desc:"事務所の雑務をAIに任せる", c1:"#C2410C", c2:"#FED7AA", mark:"AGENT"},
@@ -173,11 +188,13 @@ const GENRES = {
   future: {name:"未来予測・業界動向", desc:"次に何が来るか、業界はどう動くか", c1:"#0E1116", c2:"#B6F23A", mark:"NEXT"}
 };
 const GKEYS = Object.keys(GENRES);
+const gColor = k => GENRES[k].c1==="#0E1116" ? "#4D7C0F" : GENRES[k].c1;  /* 未来予測は黒だと沈むので濃い黄緑 */
 const gOf = x => GENRES[x.genre] ? x.genre : "future";
 /* リンクカード画像がない記事には、ジャンル別のイメージ画像を出す（このサイトで作成） */
 const W = 'fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"';
 const MOTIFS = {
   viz:    `<g ${W} stroke-opacity=".7" stroke-width="3"><path d="M360 300 L360 140 L470 80 L580 140 L580 300z"/><path d="M360 140 L470 200 L580 140 M470 200 L470 330"/></g><g fill="#fff" fill-opacity=".25"><path d="M470 200 L580 140 L580 300 L470 330z"/></g><circle cx="600" cy="70" r="30" fill="#fff" fill-opacity=".4"/>`,
+  cg:     `<g ${W} stroke-opacity=".7" stroke-width="3"><path d="M480 70 L590 135 L590 265 L480 330 L370 265 L370 135z"/><path d="M370 135 L480 200 L590 135 M480 200 V330"/></g><g fill="#fff" fill-opacity=".6"><circle cx="480" cy="70" r="7"/><circle cx="590" cy="135" r="7"/><circle cx="370" cy="135" r="7"/><circle cx="480" cy="200" r="7"/></g>`,
   bim:    `<g ${W} stroke-opacity=".6" stroke-width="2.5"><path d="M340 320 h280 M340 270 h280 M340 220 h280 M340 170 h280 M340 120 h280"/><path d="M380 100 v240 M480 100 v240 M580 100 v240"/></g><g fill="#fff" fill-opacity=".7"><circle cx="380" cy="170" r="6"/><circle cx="480" cy="220" r="6"/><circle cx="580" cy="270" r="6"/></g>`,
   tools:  `<g ${W} stroke-opacity=".7" stroke-width="3"><rect x="380" y="90" width="200" height="200" rx="18"/><path d="M420 150 h120 M420 190 h80 M420 230 h100"/></g><g fill="#fff" fill-opacity=".5"><circle cx="560" cy="250" r="22"/></g>`,
   agent:  `<g ${W} stroke-opacity=".6" stroke-width="2.5"><path d="M480 180 L380 100 M480 180 L590 110 M480 180 L390 280 M480 180 L590 270"/></g><g fill="#fff"><circle cx="480" cy="180" r="34" fill-opacity=".55"/><circle cx="380" cy="100" r="14" fill-opacity=".4"/><circle cx="590" cy="110" r="14" fill-opacity=".4"/><circle cx="390" cy="280" r="14" fill-opacity=".4"/><circle cx="590" cy="270" r="14" fill-opacity=".4"/></g>`,
@@ -199,7 +216,7 @@ const fmt = d => d.replace(/-/g,".");
 const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const ytUrl = id => `https://www.youtube.com/watch?v=${id}`;
 const byDate = (x,y) => y.date.localeCompare(x.date);
-const genreTag = x => { const k=gOf(x); return `<span class="tag" style="background:${GENRES[k].c1};color:#fff">${GENRES[k].name}</span>`; };
+const genreTag = x => { const k=gOf(x); return `<span class="tag" style="background:${gColor(k)};color:#fff">${GENRES[k].name}</span>`; };
 const regionTag = r => r==="jp" ? '<span class="tag jp">日本</span>' : '<span class="tag intl">海外・日本語まとめ</span>';
 const img = (src,alt="",fb="") => src ? `<img src="${esc(src)}" alt="${esc(alt)}"${fb&&fb!==src?` data-g="${fb}"`:""} loading="lazy" referrerpolicy="no-referrer" onerror="noImg(this)">` : "";
 window.noImg = el => { if(!el.dataset.fb && el.dataset.g){ el.dataset.fb=1; el.src=el.dataset.g; return; } const card = el.closest(".card,.mini"); const par = el.parentElement; if(par.classList.contains("th")) par.remove(); else el.remove(); if(card) card.classList.add("noimg"); };
@@ -212,9 +229,12 @@ function vidCard(v){return `<a class="card${v.img?'':' noimg'}" href="${H("v-"+v
 const anyCard = x => x.k==="v" ? vidCard(x) : artCard(x);
 const allItems = () => [...ARTICLES.map(a=>({...a,k:"a"})),...VIDEOS.map(v=>({...v,k:"v"}))].sort(byDate);
 
+function genreBar(cur){
+  return `<div class="in">${GKEYS.map(k=>`<a class="gpill${cur===k?' on':''}" style="--gc:${gColor(k)}" href="${H(k==="future"?"future":"g-"+k)}">${GENRES[k].name}</a>`).join("")}</div>`;
+}
 function genreGrid(){
   return `<div class="genres">${GKEYS.map(k=>{const g=GENRES[k]; const n=allItems().filter(x=>gOf(x)===k).length;
-    return `<a class="gcard" style="--gc:${g.c1==="#0E1116"?"var(--ink)":g.c1}" href="${H("g-"+k)}"><em>${g.mark}</em><b>${g.name}</b><span>${g.desc}（${n}件）</span></a>`}).join("")}</div>`;
+    return `<a class="gcard" style="--gc:${gColor(k)}" href="${H(k==="future"?"future":"g-"+k)}"><em>${g.mark}</em><b>${g.name}</b><span>${g.desc}（${n}件）</span></a>`}).join("")}</div>`;
 }
 function home(){
   const all=allItems();
@@ -240,7 +260,7 @@ function home(){
 let catFilter="すべて";
 function chipsFor(items){
   const keys=GKEYS.filter(k=>items.some(a=>gOf(a)===k));
-  return `<div class="chips">${["すべて",...keys].map(c=>`<button class="chip" data-c="${c}" aria-pressed="${c===catFilter}">${c==="すべて"?c:GENRES[c].name}</button>`).join("")}</div>`;
+  return `<div class="chips">${["すべて",...keys].map(c=>(c==="すべて"?`<button class="chip" data-c="${c}" aria-pressed="${c===catFilter}">${c}</button>`:`<button class="chip gc" style="--gc:${gColor(c)}" data-c="${c}" aria-pressed="${c===catFilter}">${GENRES[c].name}</button>`)).join("")}</div>`;
 }
 function listPage(region){
   const items=ARTICLES.filter(a=>a.region===region).sort(byDate);
@@ -264,7 +284,7 @@ function videosPage(){
 function articlePage(a){
   const rel=ARTICLES.filter(x=>gOf(x)===gOf(a)&&x.id!==a.id).sort(byDate).slice(0,3);
   return `<div class="in"><div class="art">
-  <div class="crumb"><a href="${H("home")}">ホーム</a> › <a href="${H("g-"+gOf(a))}">${GENRES[gOf(a)].name}</a></div>
+  <div class="crumb"><a href="${H("home")}">ホーム</a> › <a href="${H(gOf(a)==="future"?"future":"g-"+gOf(a))}">${GENRES[gOf(a)].name}</a></div>
   <h1>${a.t}</h1>${artTags(a)} <span class="date">${fmt(a.date)} 掲載 ・ 文：${esc(a.author||SITE.author)}</span>
   ${a.img?`<div class="heroimg${a.imgNd?" nd":""}">${img(a.img,a.t,a.fb)}</div><p class="credit">${a.imgCaption?esc(a.imgCaption)+"。":""}${esc(a.imgCredit||"")}${a.imgSource?` ／ <a href="${esc(a.imgSource)}" target="_blank" rel="noopener">画像の出典ページ</a>`:""}</p>`:''}
   ${a.region==="intl"?`<div class="say"><b>海外の記事を日本語でまとめました。</b> 元の記事は${a.lang}です。正確な内容は元の記事で確認してください。</div>`:''}
@@ -330,6 +350,7 @@ function route(first){
   else if(h==="about") html=aboutPage();
   else {html=home(); r="home";}
   document.getElementById("view").innerHTML=html;
+  const gb=document.getElementById("gbar"); if(gb){ const ag=h.startsWith("a-")?ARTICLES.find(x=>x.id===h.slice(2)):null; gb.innerHTML=genreBar(h==="future"?"future":h.startsWith("g-")?h.slice(2):ag?gOf(ag):""); }
   document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.dataset.r===r));
   document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{catFilter=b.dataset.c;route();});
   if(!(isStatic()&&first)) window.scrollTo(0,0);
