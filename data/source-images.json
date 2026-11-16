@@ -195,15 +195,16 @@
   "checkedAt": "2026-11-16T04:13:10+00:00"
  },
  "blender-mcp-setup-guide-jp": {
-  "ok": true,
+  "ok": false,
   "imageUrl": "https://lilting.ch/og/images/hero/ogp.ogp.jpg",
-  "file": "images/src/blender-mcp-setup-guide-jp.jpg",
   "cropped": false,
   "ogCard": true,
   "kind": "article",
   "sourcePageUrl": "https://lilting.ch/articles/blender-mcp-setup",
   "sourceName": "lilting channel（いけさん）",
-  "checkedAt": "2026-11-16T04:13:12+00:00"
+  "checkedAt": "2026-11-16T04:13:12+00:00",
+  "manualBlock": true,
+  "reason": "サイト共通のロゴ画像のため外した"
  },
  "claude-nine-creative-connectors": {
   "ok": true,
