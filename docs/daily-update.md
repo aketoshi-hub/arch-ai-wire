@@ -22,7 +22,8 @@
 - 信頼できる発信元を優先（開発元の公式発表、AEC Magazine、Architosh、ArchDaily、Dezeen、ENR、日経クロステック、建設通信新聞、MONOist、PR TIMES、国交省など）。広告だけのページ、アフィリエイトのまとめ記事は避ける
 - リンクカード画像（og:image）のある記事を優先する
 - 元のページを実際に開いて読む（クラウド環境から curl はできないので web-fetch エージェントで読む）。検索結果の抜粋だけで書かない
-- 動画（YouTube）を1本入れてもよい（その場合は `data/videos.json` に追加。項目：id（YouTubeの動画ID）、region、date、ch、genre、orig、t、note、impact）
+- 動画（YouTube）もなるべく入れる（2日に1本くらい。3本とは別に足してよい）。`data/videos.json` の先頭に追加。項目：id（YouTubeの動画ID）、region、date、ch、genre、orig（元のタイトル）、t、note、impact
+- 動画IDは必ず確かめる：web-fetch エージェントで https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<ID>&format=json を読み、タイトルとチャンネル名が合っていることを確認。説明文を読めなかった動画は、タイトルから分かることだけを書く
 
 ## 2. 記事を書く（`data/articles.json` の先頭に追加）
 - 項目：`id`（英小文字・数字・ハイフン。公開URLになるので後から変えない）、`region`（`jp` / `intl`）、`genre`、`kind`（`data/kinds.json` のキー）、`date`（今日）、`t`（見出し）、`lead`、`sections`（`h` と `p` の配列、または `list`）、`impact`、`src`、`srcName`、`lang`、`srcDate`、`sourceOgImage`（元ページの og:image。不明なら null）
