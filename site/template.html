@@ -229,6 +229,7 @@ function home(){
   ${jp.length?`<section class="blk"><div class="sh"><h2>日本から <span class="tag jp">日本</span></h2><a href="${H("japan")}">すべて見る →</a></div><div class="grid">${jp.map(artCard).join("")}</div></section>`:""}
   ${VIDEOS.length?`<section class="blk"><div class="sh"><h2>動画</h2><a href="${H("videos")}">すべて見る →</a></div><div class="grid">${[...VIDEOS].sort(byDate).slice(0,3).map(vidCard).join("")}</div></section>`:""}
   <section class="blk"><div class="sh"><h2>ジャンルから探す</h2></div>${genreGrid()}</section>
+  <section class="blk"><div class="sh"><h2>このサイトを率いる人</h2><a href="${H("about")}">くわしく →</a></div><p style="max-width:760px;margin:0">手描きからCGへ、CGからAIへ。建築CGの世界で30年近く先頭を走ってきた未来エージェンシー株式会社 代表・多田朱利が、AIをいち早く取り入れた目で、建築とAIのこれからを届けます。</p></section>
   </div>`;
 }
 let catFilter="すべて";
@@ -293,11 +294,13 @@ function contactHtml(){
 function aboutPage(){
   return `<div class="in"><div class="art"><h1>このサイトについて</h1>
   <p class="lead">AIで、建築のつくり方と見せ方は変わった。ARCH AI WIRE は、その先を読むためのサイトです。昔ながらのモデリングやレンダリングの手順は載せません。何が変わり、次に何が来るのかだけを、海外と日本から日本語で届けます。</p>
+  <h2>編集長</h2>
+  <div class="impact"><b>EDITOR IN CHIEF</b><p>ARCH AI WIRE を率いるのは、未来エージェンシー株式会社 代表の多田朱利。建築CGの世界に30年近く身を置いてきた。手描きパースの時代に仕事を始め、CGが現れるとすぐにそちらへ移り、日本の建築CGを先頭で引っぱってきた。受賞歴も数多い。そしてAIが登場した今、いち早く自分の仕事に取り入れている。手描きからCGへ、CGからAIへ。二度の大転換を最前線でくぐってきた目で、建築とAIのこれからを発信する。</p></div>
   <h2>ジャンル</h2>${genreGrid()}
   <h2>読み方</h2>
   <ul><li><span class="tag intl">海外・日本語まとめ</span> 海外の情報を日本語の記事にまとめたもの。元の記事へのリンク付き</li><li><span class="tag jp">日本</span> 日本の情報</li><li><span class="tag yt">動画</span> YouTubeの動画</li><li><span class="tag new">NEW</span> 掲載から3日以内</li><li><span class="tag kind">記事の種類</span> 新サービス、アップデート、事例、調査・レポート、未来予測など</li><li>記事の最後の <b>WHAT CHANGES</b> は、そのニュースで仕事の何が変わるのかを編集部が書いた欄です</li></ul>
   <h2>運営者・お問い合わせ</h2>
-  <div class="box"><dl><dt>サイト名</dt><dd>${esc(SITE.name)}</dd><dt>運営</dt><dd>${esc(SITE.operator)}（CG/AI部門）</dd><dt>記事</dt><dd>${esc(SITE.author)}</dd><dt>お問い合わせ</dt><dd>${contactHtml()}</dd></dl></div>
+  <div class="box"><dl><dt>サイト名</dt><dd>${esc(SITE.name)}</dd><dt>運営</dt><dd>${esc(SITE.operator)}（CG/AI部門）</dd><dt>編集長</dt><dd>多田朱利（未来エージェンシー株式会社 代表）</dd><dt>記事</dt><dd>${esc(SITE.author)}</dd><dt>お問い合わせ</dt><dd>${contactHtml()}</dd></dl></div>
   <p>掲載内容・画像についてのご連絡（削除や修正のご依頼を含む）は、上のお問い合わせ先までお寄せください。確認のうえ、すみやかに対応します。</p></div></div>`;
 }
 function curRoute(){
