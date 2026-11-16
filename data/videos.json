@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "id": "lCyQ717DuzQ",
+  "region": "intl",
+  "date": "2026-11-16",
+  "ch": "DesignCode",
+  "genre": "diy",
+  "orig": "Create 3D with Claude AI with Blender MCP - Full 26-min Tutorial",
+  "t": "ClaudeとBlenderをつないで、家を一軒建てるまで。26分の通しチュートリアル",
+  "note": "Blender MCPのアドオンを入れてClaudeとつなぎ、簡単な家のモデルをつくり、ライトとマテリアルを足して、Three.jsに書き出すまでを26分で通して見せる動画です。2025年3月の公開ですが、つなぎ方の基本は今も同じ。最初の一本として、手元で一緒に動かしながら見るのがいちばん早い。",
+  "impact": "文章で頼んだ家が、目の前のBlenderに立ち上がる。この感覚を一度体験すると、モデリングの考え方が変わります。"
+ },
+ {
+  "id": "p9hiM6i6J1U",
+  "region": "intl",
+  "date": "2026-11-16",
+  "ch": "BIM Pure",
+  "genre": "diy",
+  "orig": "Revit + Claude AI Connector with NonicaTab",
+  "t": "RevitとClaudeをつなぐ。BIM PureのNonicaTab連携デモ",
+  "note": "BIMの解説で知られるBIM Pureが、NonicaTabを使ってRevitとClaudeをつなぐ様子を紹介する動画です。Autodesk公式のRevit MCPサーバーとあわせて見ると、RevitにAIをつなぐ方法がいくつもあることが分かります。",
+  "impact": "Revitの中の情報を、AIに言葉で聞く。BIMを開けない人でもモデルの中身に触れられる時代の入口です。"
+ },
+ {
+  "id": "l2lSfCl3XBo",
+  "region": "intl",
+  "date": "2026-11-16",
+  "ch": "motionmediallc",
+  "genre": "viz",
+  "orig": "Veras 3.0 From Renders to Motion | AI Image to Video for Architects",
+  "t": "静止画のパースが、動き出す。Veras 3.0の画像から動画へ",
+  "note": "ChaosのAIビジュアライゼーション「Veras 3.0」の、画像から動画をつくる機能を建築家向けに紹介する動画です。カメラの動きや天気、時間帯をプロンプトで変えられる機能で、Revit・Rhino・SketchUpなどと連携します。",
+  "impact": "アニメーションは時間と予算のかかる特別なもの、という常識はもう古い。一枚のパースから、提案用の動画がすぐに出てきます。"
+ },
+ {
+  "id": "HQrnROCUjBQ",
+  "region": "intl",
+  "date": "2026-11-16",
+  "ch": "Upstairs",
+  "genre": "future",
+  "orig": "The Future of Architecture: A look beyond the AI hype",
+  "t": "AIブームの、その先へ。建築の未来を考える",
+  "note": "建築の未来を、AIの熱狂の向こう側から見つめるという動画です。ツールの紹介ではなく、建築家という仕事がこれからどうなるかを考えたい人に。",
+  "impact": "道具の話の次に来るのは、仕事そのものの話。何を手放し、何を自分の価値として残すかを考えるきっかけになります。"
+ }
+]
