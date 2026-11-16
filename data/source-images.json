@@ -150,14 +150,15 @@
   "checkedAt": "2026-11-16T02:59:39+00:00"
  },
  "mcp-becomes-aec-standard-2026": {
-  "ok": true,
+  "ok": false,
   "imageUrl": "https://blog.cadalyst.com/hubfs/Editorial%20-%20Misc/2026_Cadalyst/2026-07_MCP4AEC%20article/AdobeStock_1580608026-600.jpeg",
-  "file": "images/src/mcp-becomes-aec-standard-2026.jpg",
   "cropped": false,
   "ogCard": true,
   "kind": "article",
   "sourcePageUrl": "https://blog.cadalyst.com/architecture-infrastructure-construction-solutions/mcp-a-new-standard-for-connecting-ai-to-aec-software",
   "sourceName": "Cadalyst（Lara Sheridan）",
-  "checkedAt": "2026-11-16T02:59:40+00:00"
+  "checkedAt": "2026-11-16T02:59:40+00:00",
+  "manualBlock": true,
+  "reason": "Adobe Stock のストック写真のため外した"
  }
 }
