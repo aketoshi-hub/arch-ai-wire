@@ -278,8 +278,7 @@ function genrePage(k){
 }
 function videosPage(){
   return `<div class="in"><section class="blk"><div class="sh"><h2>動画</h2><p>海外と日本のYouTubeから、AIで変わる建築の今が見える動画を選んでいます。</p></div>
-  <h3 class="subh"><span class="tag intl">海外</span></h3><div class="grid">${VIDEOS.filter(v=>v.region==="intl").sort(byDate).map(vidCard).join("")}</div>
-  <h3 class="subh"><span class="tag jp">日本</span></h3><div class="grid">${VIDEOS.filter(v=>v.region==="jp").sort(byDate).map(vidCard).join("")}</div></section></div>`;
+  ${["intl","jp"].map(r=>{const vs=VIDEOS.filter(v=>v.region===r).sort(byDate); return vs.length?`<h3 class="subh">${r==="jp"?'<span class="tag jp">日本</span>':'<span class="tag intl">海外</span>'}</h3><div class="grid">${vs.map(vidCard).join("")}</div>`:"";}).join("")}</section></div>`;
 }
 function articlePage(a){
   const rel=ARTICLES.filter(x=>gOf(x)===gOf(a)&&x.id!==a.id).sort(byDate).slice(0,3);
