@@ -1,5 +1,27 @@
 [
  {
+  "id": "QUuXUrpZvJU",
+  "region": "intl",
+  "date": "2026-11-16",
+  "ch": "LandSpace Architecture",
+  "genre": "viz",
+  "orig": "Free AI tool Gemini (Nano Banana) for Architecture Conceptual Design — Full Workflow Tutorial",
+  "t": "SketchUpの素のモデルから、パース・断面・アイソメ・プレゼンボードまで。無料のNano Banana通し実演",
+  "note": "テクスチャも貼っていないSketchUpのモデルを、GeminiのNano Bananaでパースにし、鳥瞰、平面図をもとにしたプロンプト、ダイアグラム、断面、アイソメ、ロビーの内観、プレゼンボードへと広げていく流れを見せる動画です。分解図のような図ではAIの間違いも出ていて、どこまで任せられるかの見極めにも役立ちます。",
+  "impact": "コンセプト段階の資料一式が、無料のAIでひと通りつくれる。レンダリングの順番待ちという工程そのものが消えます。"
+ },
+ {
+  "id": "csTvyHB_tNs",
+  "region": "intl",
+  "date": "2026-11-16",
+  "ch": "Emunarq",
+  "genre": "viz",
+  "orig": "Model & Animate Architecture with Rhino + AI (Nano Banana & Kling)",
+  "t": "Rhinoでつくった形を、Nano BananaとKlingで絵と動画にする",
+  "note": "Rhinoで建築のモデルをつくり、Nano Bananaでビジュアルに、Klingでアニメーションに仕上げる流れを紹介する動画です。モデリングは形を決めるところまでにとどめ、質感と動きはAIに渡すという分担が見えます。",
+  "impact": "形はRhino、絵と動きはAI。この分担に変えるだけで、プレゼン動画をつくる手間が大きく減ります。"
+ },
+ {
   "id": "lCyQ717DuzQ",
   "region": "intl",
   "date": "2026-11-16",
