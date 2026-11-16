@@ -1,0 +1,333 @@
+[
+ {
+  "id": "enscape-4-22-veras-ai-inside",
+  "region": "intl",
+  "genre": "viz",
+  "kind": "update",
+  "date": "2026-11-16",
+  "t": "レンダラーの中にAIが住みついた。Enscape 4.22、Veras 2.0を別窓なしで呼び出せるように",
+  "lead": "リアルタイムレンダラーのEnscapeが、AIビジュアライゼーションのVeras 2.0を製品の中に取り込みました。別のウィンドウを開かずに、デザイン違いや素材・雰囲気の試し出しができます。画像から3Dの小物を作るAIも、ベータで入りました。",
+  "sections": [
+   {
+    "h": "何が入ったのか",
+    "list": [
+     "Enscape 4.22で、Veras 2.0とのつなぎ込みが深くなった。これまでのようにVerasの別ウィンドウを開く必要がない",
+     "デザインのバリエーション出し、素材や雰囲気（ムード）の試し出しをEnscapeの中で行える。新しいAI動画モデルも加わった",
+     "Chaos AI Assistant（ベータ）：作業中に製品の使い方を案内し、合いそうなアセットを勧める",
+     "Chaos Cosmos（3D素材ライブラリ）に画像検索：キーワードではなく参考画像から、見た目の近い素材を探す",
+     "AI 3D Model Generation（ベータ）：ちょうどいい素材がないとき、1枚の画像からテクスチャ付きの3Dアセットを作る。ベータ期間は無料（利用上限あり）で、Chaos Creditsも減らない"
+    ]
+   },
+   {
+    "h": "開発元の言い分",
+    "p": [
+     "ChaosのPetr Mitev氏は、AIは効率化だけでなく建築家の創造性を支える力が大きい、と話しています。Verasを普段のEnscapeの流れに近づけたことで、仕事のやり方を崩さずに可能性を広げられる、という説明です。",
+     "AI Assistantと3Dモデル生成はどちらもベータ表示で、動作環境などの細かい条件は記事に書かれていません。"
+    ]
+   }
+  ],
+  "impact": "「レンダリングしてから、別のAIで加工する」という二段構えが消えはじめた。パースは一枚を仕上げるものから、AIに何十案も出させて選ぶものへ。素材が見つからないときに画像から3Dを起こせるのも大きい。モデリングの手間そのものが、検索と生成に置き換わっていく流れです。",
+  "src": "https://aecmag.com/visualisation/chaos-brings-ai-design-exploration-into-enscape/",
+  "srcName": "AEC Magazine",
+  "lang": "英語",
+  "srcDate": "2026-11-06",
+  "sourceOgImage": "https://aecmag.com/wp-content/uploads/2026/11/Lead_01.jpg"
+ },
+ {
+  "id": "chaos-veras-included-all-renderers",
+  "region": "intl",
+  "genre": "tools",
+  "kind": "update",
+  "date": "2026-11-16",
+  "t": "AIレンダリングが「おまけ」になった日。Chaos、VerasをEnscape・V-Ray・Coronaの全プランに標準搭載",
+  "lead": "スケッチや3Dモデルから、AIがプレゼン用の画像や動画を作るVeras。Chaosはこれを、Enscape・V-Ray・Coronaのすべての版、すべてのライセンスに入れると発表しました。別売りのAIツールだったものが、レンダラーの標準機能になったわけです。",
+  "sections": [
+   {
+    "h": "発表の中身",
+    "list": [
+     "VerasをEnscape、V-Ray、Coronaの全バージョン・全ライセンス区分に標準で搭載。対応するのはSketchUp、Rhino、Archicad、Vectorworks、3ds Max、Revit",
+     "全製品を1つのインストーラーで入れられるようにした",
+     "クラウドレンダリングとAI機能を、新しいクレジット制で必要な分だけ使える仕組みを導入",
+     "Chaos Cosmosに、言葉で頼むと素材を探してくれるAI検索。Enscape、V-Ray、Coronaで使える",
+     "同じ日に出たCorona 15は、AIでのアイデア出し、写真のようなレンダリング、映像づくりを1つの環境にまとめる方向。共有リンクを送るだけで、相手がどの端末からでも3Dを動かして見られる「3D Streaming」も入った"
+    ]
+   },
+   {
+    "h": "現場の声として紹介されたこと",
+    "p": [
+     "英国の住宅会社Bellway HomesのBIMマネージャーは、RevitからEnscape、そこからVerasへ、それぞれワンクリックで進めることを評価しています。",
+     "価格はChaosの料金ページを見るよう案内されていて、発表には書かれていません。プランごとの細かな違いも示されていません。"
+    ]
+   }
+  ],
+  "impact": "AIビジュアライゼーションを「導入するかどうか」で迷う時期は終わりました。持っているレンダラーに最初から入っている。差がつくのは、ツールを持っているかではなく、AIにどんな案を出させ、どれを選ぶかの目のほうに移っています。",
+  "src": "https://www.chaos.com/press/veras-ai-architecture-enscape-vray-corona",
+  "srcName": "Chaos（プレスリリース）",
+  "lang": "英語",
+  "srcDate": "2026-05-27",
+  "sourceOgImage": null
+ },
+ {
+  "id": "au2026-forma-will-replace-revit",
+  "region": "intl",
+  "genre": "future",
+  "kind": "forecast",
+  "date": "2026-11-16",
+  "t": "「いずれ、Revitの仕事はFormaへ」。Autodesk University 2026で見えた、BIMの次の主役",
+  "lead": "米ラスベガスで開かれたAutodesk University 2026。AutodeskはクラウドのFormaを前に出し、「FormaはRevitに取って代わるのか」という問いに「時間をかけて、そうなる」と答えました。図面チェックや日報づくりを担うAIも、次々に発表されています。",
+  "sections": [
+   {
+    "h": "FormaとRevitの関係",
+    "p": [
+     "Autodeskは、今Revitで行っている仕事のうち、より多くが直接Formaで行われるようになる、と説明しています。一方で、急な乗り換えを強いることはせず、Revitへの投資も続けるとしています。",
+     "Forma Site DesignとForma Building Designは、設計の初期段階をクラウドで行い、そのデータをデスクトップのRevitに渡す道具です。土木のCivil 3Dも「Forma Connected Client」となり、初期の道路設計向けにForma Street Design（ベータ）が加わりました。"
+    ]
+   },
+   {
+    "h": "発表されたAI",
+    "list": [
+     "Project Intelligence：部屋の要素の自動補完、注記の最適化、図面作成の自動化など、プロジェクトの文脈をつかんだAI",
+     "Drawing Compliance Review：壁と壁が近すぎる、寸法が抜けている、といった問題の候補をAIが指摘。設計基準や発注者の要件をルールとして登録できる",
+     "Autodesk Assistant：図面の中を検索し、該当シートへ飛べる。次世代版は、専門のエージェントやAutodeskのツール、プロジェクト情報を束ねるAIエージェントとしてプレビュー",
+     "Drawing Change Analysis：図面の版どうしを比べて変更点を見る",
+     "Forma Bid（ベータ公開中）：入札の比較や見積との突き合わせ、範囲の抜けを見つける",
+     "Daily Log Agent：現場監督が話した内容を、スマホ上で整った日報にする"
+    ]
+   },
+   {
+    "h": "押さえておきたい点",
+    "p": [
+     "価格はどの製品にも示されていません。次世代のAutodesk Assistantはプレビュー、Forma Street Designはベータの段階です。"
+    ]
+   }
+  ],
+  "impact": "BIMの中心が、手元のソフトからクラウドへ移ると、開発元自身が言い切りました。Revitの操作に慣れることより、データをクラウドでつなぎ、AIにチェックや書類づくりを任せる組み立てを覚えるほうが先です。数年後、図面の整合チェックを人が目で追っている事務所は、それだけで遅れて見えるはずです。",
+  "src": "https://architosh.com/2026/09/au2026-autodesk-expands-forma-and-leverages-ai/",
+  "srcName": "Architosh",
+  "lang": "英語",
+  "srcDate": "2026-09-16",
+  "sourceOgImage": "https://architosh.com/wp-content/uploads/2026/09/Forma-Street-Design_Section.jpg"
+ },
+ {
+  "id": "rhinomcp-claude-pavilion-relay",
+  "region": "intl",
+  "genre": "agent",
+  "kind": "howto",
+  "date": "2026-11-16",
+  "t": "パビリオン1棟を、AIのリレーで設計。ChatGPTで形を決め、Claude＋公式RhinoMCPがGrasshopperを組んだ",
+  "lead": "Rhinoの開発元McNeelのフォーラムに、ひとつの実験が投稿されました。形のアイデアはChatGPTと画像で詰め、その先のGrasshopperの定義づくりはClaudeと公式のRhinoMCPに任せる。日射解析と最適化まで、AIエージェントが運転席に座ったまま進んだという報告です。",
+  "sections": [
+   {
+    "h": "つくったもの",
+    "p": [
+     "縦ルーバーの輪を三重に重ね、入口をずらし、高さを波のように変えたパビリオン「環循の庭」。投稿者は、出たばかりの公式RhinoMCPで、AIエージェントにどこまで設計を任せられるかを試したと書いています。"
+    ]
+   },
+   {
+    "h": "進め方",
+    "list": [
+     "上流：ChatGPTと画像でやりとりして、形と一段落の設計意図を固める",
+     "下流：Claude（Claude Code）と公式RhinoMCPがGrasshopperの定義を書く。輪1つ→データツリーで3つ→入口のずれと波→Ladybugで日射量→Wallaceiで最適化、と段階を踏んだ",
+     "最適化は50個体×30世代で1,500案。1案ごとにLadybugで年間日射量を計算し、最終案ではルーバー655枚を形にした",
+     "使った環境：Rhino 8、公式RhinoMCP、Claude Code"
+    ]
+   },
+   {
+    "h": "できたこと、止まったところ",
+    "p": [
+     "失敗すると思っていたデータツリーの扱い（グラフト・フラット）は、AIがきちんとこなしたそうです。気象データから日射メッシュまで、Ladybugの部品もつなぎ切りました。",
+     "止まったのは一か所だけ。Wallaceiの実行ボタンです。遺伝子と評価のつなぎ込みまではAIができても、プラグインの画面のボタンはRhinoMCPから押せず、人が押しました。McNeelのスタッフは、より強力な次の版がもうすぐ出ると返信しています。"
+    ]
+   }
+  ],
+  "impact": "Grasshopperのノードを一つずつ覚える時代は、もう戻ってきません。設計者の仕事は「何をつくりたいか」を言葉にして、AIが組んだ定義を判断すること。人が押したのは、ボタン一つだけでした。",
+  "src": "https://discourse.mcneel.com/t/a-pavilion-via-an-ai-relay-chatgpt-claude-official-rhinomcp/219153",
+  "srcName": "McNeel Forum（投稿：Studio.Allelishi）",
+  "lang": "英語",
+  "srcDate": "2026-05-19",
+  "sourceOgImage": "https://global.discourse-cdn.com/mcneel/uploads/default/optimized/4X/b/a/f/baf61a555b20ee8c310c8ab3fa94c506bf837135_2_1024x576.png"
+ },
+ {
+  "id": "rhinomcp-claude-code-100-models",
+  "region": "intl",
+  "genre": "diy",
+  "kind": "howto",
+  "date": "2026-11-16",
+  "t": "マウスを握らずに、Rhinoモデル100個。RhinoMCP×Claude Codeで、スマホから指示を出した記録",
+  "lead": "McNeelが2026年5月5日に公開したRhinoMCP。これとClaude Codeをつなぎ、数時間でパラメトリックなモデルを100個つくったという体験記です。自宅のPCでRhinoとClaude Codeを動かし、作業リストを渡したら、あとはスマホから舵を取るだけ。",
+  "sections": [
+   {
+    "h": "準備は3つだけ",
+    "p": [
+     "投稿者の説明では、プラグインを入れ、ポートを開き、セッションをつなぐ。必要なのはRhino 8（Rhino 7は厳しいとのこと）、Claude CodeかMCPに対応したAI、それにGitHubで公開されているRhinoMCPです。",
+     "途中はClaude Codeのリモート操作機能を使い、スマホから指示を出していました。自分の役割が「マウスを動かす人」から「方向を決める人」に変わった、と書いています。"
+    ]
+   },
+   {
+    "h": "つくった100個の中身",
+    "list": [
+     "1〜20：押し出し・回転・パイプ・ロフトなどの基本",
+     "21〜40：ボロノイ、フラクタル、Lシステムのようなパラメトリックな模様",
+     "41〜60：階段・屋根・ファサード・ルーバーなどの建築要素",
+     "61〜80：高度なサーフェスとメッシュ",
+     "81〜100：TPMS、ラティス、結晶構造などの複雑な立体",
+     "例：「20段で2回転するらせん階段」と頼んでできた階段。100個すべて、追加プラグインなしのRhinoだけで作った"
+    ]
+   },
+   {
+    "h": "読むときの注意",
+    "p": [
+     "これは投稿者本人の体験記で、失敗の割合などは書かれていません。記事の中では有料の解説ガイドも案内されています。それでも、言葉で頼んだものがRhinoの中に立ち上がるという手触りは、試す価値があります。"
+    ]
+   }
+  ],
+  "impact": "「Grasshopperもプログラミングもできないから、パラメトリックは無理」は、もう言い訳になりません。言葉で頼めばRhinoが動く。必要なのは操作の技術ではなく、欲しい形を説明できる言葉です。",
+  "src": "https://dev.to/allelishi/i-built-100-rhino-models-almost-on-autopilot-with-rhinomcp-x-claude-code-2gad",
+  "srcName": "DEV Community（Studio.Allelishi）",
+  "lang": "英語",
+  "srcDate": "2026-05-19",
+  "sourceOgImage": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fy2iqpqz28yao1nheya2r.png"
+ },
+ {
+  "id": "acimus-generative-ai-bim-seed",
+  "region": "jp",
+  "genre": "bim",
+  "kind": "funding",
+  "date": "2026-11-16",
+  "t": "「3階建てのオフィスを作成」で、BIMモデルが立ち上がる。ACIMUSが約6,500万円を調達、JR東日本スタートアップと提携",
+  "lead": "話しかけるだけで建物のBIMモデルをつくる、クラウドサービスのACIMUS。運営会社がシード資金として約6,500万円を集め、JR東日本スタートアップと資本業務提携を結びました。駅舎の簡易BIMづくりの実証では、作成時間を大きく縮められる見込みが立っています。",
+  "sections": [
+   {
+    "h": "どんなサービスか",
+    "p": [
+     "ブラウザで動き、「3階建てのオフィスを作成」のようなふだんの言葉で、生成AIがBIMモデルを作ったり直したりします。柱・壁・床には属性情報が付き、国際標準のIFC形式で書き出せるので、今あるBIMソフトにも渡せます。想定しているのは、計画やボリュームスタディ、基本設計といった初期段階です。"
+    ]
+   },
+   {
+    "h": "JR東日本との実証",
+    "p": [
+     "JR東日本は駅舎を約1,680、関連施設を含めると約24,000棟持っています。小さな駅舎でも、BIMを手作業でつくると95〜100時間ほどかかっていました。実証では、既存の駅舎の図面から維持管理用の簡易BIMをつくり、作成時間を大幅に短くできる可能性を確かめたといいます。何時間減ったかは公表されていません。"
+    ]
+   },
+   {
+    "h": "資金の使い道",
+    "list": [
+     "既存の建物をBIMに変える検証を広げる",
+     "初期設計の判断を速くする機能",
+     "条件からBIMモデル案をまとめて生成する「ACIMUS KIWARI」、構造や法規のチェック機能の開発",
+     "試しに使う段階から、本格導入への移行の支援"
+    ]
+   }
+  ],
+  "impact": "BIMは「操作を覚えた人が時間をかけてつくるもの」から、「頼んで出てきた案を直すもの」に変わりつつあります。2026年4月には国のBIM図面審査も始まりました。既存建物のBIM化が数時間で済むなら、改修や維持管理の仕事の取り方そのものが変わります。",
+  "src": "https://thebridge.jp/en/2026/10/acimus-raises-approximately-%c2%a565-million-to-develop-bim-with-generative-ai-forms-capital-and-business-alliance-with-jr-east-startup",
+  "srcName": "BRIDGE（PR TIMESより）",
+  "lang": "英語",
+  "srcDate": "2026-10-15",
+  "sourceOgImage": "https://i0.wp.com/thebridge.jp/en/wp-content/uploads/2026/10/ACIMUS.png?fit=1200%2C540&ssl=1"
+ },
+ {
+  "id": "nitto-kogyo-ibm-drawing-estimate-ai",
+  "region": "jp",
+  "genre": "agent",
+  "kind": "case",
+  "date": "2026-11-16",
+  "t": "図面を上げれば、見積に要る情報をAIが抜き出す。日東工業と日本IBM、分電盤の見積アプリを実務へ",
+  "lead": "建物の設備図面をアップロードすると、分電盤の見積に必要な回路や機器の情報、特記事項をAIが拾い出す。日東工業が日本IBMと開発したアプリが、2026年10月から全国23拠点・約50人の営業担当者のもとで動きはじめました。",
+  "sections": [
+   {
+    "h": "なぜ作ったのか",
+    "p": [
+     "分電盤の見積は、案件ごとに違う図面から法規や製品仕様を読み取る仕事です。専門の知識がいるため、特定の担当者に頼りがちでした。人手不足と、ベテランの知恵をどう引き継ぐかという課題が背景にあります。"
+    ]
+   },
+   {
+    "h": "仕組み",
+    "list": [
+     "図面の読み取りと情報の整理はAI、結果の確認と手直しは営業担当者、と役割を分けた",
+     "AIの結果と人の修正を、構造化したデータとしてためていく。個人の経験だった見積のコツを、会社の知識として受け継げるようにした",
+     "日本IBMの統合AI基盤の参照設計を使い、AIエージェントの枠組みを組み込んだ。特定のAIモデルに縛られない作り",
+     "両社は約1年半かけ、ノウハウの整理と人とAIの役割分担を決めてきた"
+    ]
+   },
+   {
+    "h": "これから",
+    "p": [
+     "現場の声をもとに読み取りの精度と使い勝手を上げ、扱える図面の種類を広げる方針です。設計・生産・保守への展開も考えているといいます。精度や削減できた時間の数字は、記事には出ていません。"
+    ]
+   }
+  ],
+  "impact": "「図面を読んで数字を拾う」仕事は、AIの得意分野に入りました。設計事務所でも、数量の拾い出しや仕様の確認はすぐに同じ形にできます。人の仕事は、AIが拾ったものをチェックして、判断の記録を残すことへ移っていきます。",
+  "src": "https://monoist.itmedia.co.jp/mn/articles/2610/22/news016.html",
+  "srcName": "MONOist（ITmedia）",
+  "lang": "日本語",
+  "srcDate": "2026-10-22",
+  "sourceOgImage": "https://image.itmedia.co.jp/mn/articles/2610/22/l_rt_20261021ibm_1_w590.jpg"
+ },
+ {
+  "id": "tekken-mode-site-ai-agent-poc",
+  "region": "jp",
+  "genre": "agent",
+  "kind": "case",
+  "date": "2026-11-16",
+  "t": "センサーとチャットを、AIエージェントが横断して読む。鉄建建設とMODE、現場の申し送りや注意喚起を自動でつくる実証",
+  "lead": "JR東日本グループのゼネコン、鉄建建設が、米MODEと組んで「現場作業示唆AI」の実証を始めました。IoTセンサーのデータと、現場チャットの会話履歴をAIエージェントがまとめて読み、現場の要約や昼夜交代の申し送りを自動でつくります。",
+  "sections": [
+   {
+    "h": "何を読み、何を出すのか",
+    "list": [
+     "読むもの：MODEのIoT基盤「BizStack」にたまった環境・機械・設備のデータ、現場向けチャット「direct」の会話、各種基準やリスクアセスメントの情報",
+     "出すもの：現場状況のまとめ、確認の優先度、昼夜交代時の申し送り、天気をふまえた注意喚起、作業への影響や引き継ぎ漏れのリスク",
+     "届け方：BizStackのダッシュボードに表示し、directにも自動で投稿する"
+    ]
+   },
+   {
+    "h": "背景",
+    "p": [
+     "進み具合や安全の情報は、口頭やチャット、点検記録に散らばりがちです。現場事務所と施工箇所が離れていたり、大きな現場で何か所も同時に動いていたりすると、管理者が全体をつかみにくい。今後はAIを使う前提でデータの形を整えていくとしています。効果の数字や実証の期間は、記事には書かれていません。"
+    ]
+   }
+  ],
+  "impact": "AIに「調べて」と頼む段階から、AIが勝手に読んで「ここを見て」と知らせてくる段階へ。設計事務所でも、メールやチャット、議事録を横断して申し送りを書かせる仕組みは、もう手の届くところにあります。",
+  "src": "https://it.impress.co.jp/articles/-/29492",
+  "srcName": "IT Leaders（インプレス）",
+  "lang": "日本語",
+  "srcDate": "2026-06-23",
+  "sourceOgImage": "https://it.impress.co.jp/mwimgs/9/c/400/img_9ceb03876ba19dbdac2a789bb7d930f5114995.jpg"
+ },
+ {
+  "id": "mlit-bim-data-review-2029",
+  "region": "jp",
+  "genre": "future",
+  "kind": "policy",
+  "date": "2026-11-16",
+  "t": "2029年春、建築確認は「BIMデータそのもの」で審査へ。国交省が基本構想、AIは審査の補助に",
+  "lead": "国土交通省は、2029年春にBIMデータ（IFC）を使って建築確認・検査を行う「BIMデータ審査」を始める計画を、基本構想にまとめました。プログラムで処理する「デジタル審査」にはAIによる審査補助も入ります。ただし、生成AIだけで判断する「自動審査」は当面検討しません。",
+  "sections": [
+   {
+    "h": "ここまでの流れ",
+    "p": [
+     "2026年4月、BIMから出した図面で確認申請を行う「BIM図面審査」が始まりました。次の段階が、図面ではなくデータそのものを審査に使う2029年春のBIMデータ審査です。"
+    ]
+   },
+   {
+    "h": "基本構想のポイント",
+    "list": [
+     "基本は「ビュー審査」：確認申請用のCDE（共通データ環境）でIFCデータを表示して審査する",
+     "加えて「デジタル審査」：IFCデータをプログラムで処理して審査する。AIによる審査補助を含む",
+     "生成AIなどで審査者の判断を通さない「自動審査」は、責任をはっきりさせる観点から当面は対象外",
+     "開始時から全規模・全用途・全構造を目指すが、審査項目は優先順位をつけて順に増やす",
+     "2026年度末までに開始時の審査方法を固める。設計者には2028年度中に社内ルールやマニュアルの整備を求めている",
+     "構造計算適合性判定、省エネ適合性判定、消防同意への適用も検討"
+    ]
+   }
+  ],
+  "impact": "確認申請が「図面を出す」から「データを出す」に変わるまで、あと2年半。IFCで正しく書き出せるBIMを持っていない事務所は、申請の入口で差がつきます。AIの審査補助が入る以上、データのつくり方そのものを今から整えておくべきです。",
+  "src": "https://www.mlit.go.jp/report/press/content/002023661.pdf",
+  "srcName": "国土交通省「建築確認・検査におけるBIMデータ審査の導入に関する基本構想」",
+  "lang": "日本語",
+  "srcDate": "2026-09",
+  "sourceOgImage": null,
+  "art": "bim"
+ }
+]
