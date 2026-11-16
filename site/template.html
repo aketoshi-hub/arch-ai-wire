@@ -278,6 +278,7 @@ function genrePage(k){
 }
 function videosPage(){
   return `<div class="in"><section class="blk"><div class="sh"><h2>動画</h2><p>海外と日本のYouTubeから、AIで変わる建築の今が見える動画を選んでいます。</p></div>
+  <div class="say" style="margin-top:0"><b>海外の動画について</b> 英語がわからない方は、YouTubeの字幕の自動翻訳が便利です。ご利用ください。（動画の「字幕」をオン →「設定（歯車）」→「字幕」→「自動翻訳」→「日本語」）</div>
   ${["intl","jp"].map(r=>{const vs=VIDEOS.filter(v=>v.region===r).sort(byDate); return vs.length?`<h3 class="subh">${r==="jp"?'<span class="tag jp">日本</span>':'<span class="tag intl">海外</span>'}</h3><div class="grid">${vs.map(vidCard).join("")}</div>`:"";}).join("")}</section></div>`;
 }
 function articlePage(a){
@@ -302,6 +303,7 @@ function videoPage(v){
   <div class="crumb"><a href="${H("home")}">ホーム</a> › <a href="${H("videos")}">動画</a></div>
   <h1>${v.t}</h1>${vidTags(v)} <span class="date">${fmt(v.date)} 掲載</span>
   ${v.img?`<div class="heroimg${v.imgNd?" nd":""}">${img(v.img,v.t,v.fb)}</div><p class="credit">${v.imgCaption?esc(v.imgCaption)+"。":""}${esc(v.imgCredit||"")}</p>`:""}
+  ${v.region==="intl"?`<div class="say"><b>海外の動画です。</b> 英語がわからない方は、YouTubeの字幕の自動翻訳が便利です。ご利用ください。（動画の「字幕」をオン →「設定（歯車）」→「字幕」→「自動翻訳」→「日本語」）</div>`:''}
   <p class="lead">${v.note}</p>
   ${v.impact?`<div class="impact"><b>WHAT CHANGES</b><p>${v.impact}</p></div>`:''}
   <div class="box"><dl><dt>チャンネル</dt><dd>${v.ch}</dd><dt>元のタイトル</dt><dd>${esc(v.orig)}</dd></dl></div>
