@@ -29,8 +29,9 @@ NODE_DUMP = """
   const out = {
     home: home(), future: genrePage("future"), g: Object.fromEntries(GKEYS.map(k=>[k, genrePage(k)])), japan: (catFilter="すべて", listPage("jp")),
     world: (catFilter="すべて", listPage("intl")), videos: videosPage(), about: aboutPage(),
-    a: {}, v: {}, img: {}
+    a: {}, v: {}, img: {}, gb: {}
   };
+  out.gb[""] = genreBar(""); for (const k of GKEYS) out.gb[k] = genreBar(k);
   for (const a of ARTICLES) { out.a[a.id] = articlePage(a); out.img[a.id] = a.img; }
   for (const v of VIDEOS) { out.v[v.id] = videoPage(v); out.img[v.id] = v.img; }
   require("fs").writeFileSync(process.env.OUT_JSON, JSON.stringify(out));
@@ -67,7 +68,7 @@ def split_shell(page_html: str) -> tuple[str, str]:
 
 
 def page(head: str, body: str, *, title: str, desc: str, url: str, image: str, og_type: str,
-         site_name: str, view: str = "", nav: str = "", noindex: bool = False, verify: str = "") -> str:
+         site_name: str, view: str = "", nav: str = "", gbar: str = "", noindex: bool = False, verify: str = "") -> str:
     meta = [
         '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
@@ -94,6 +95,8 @@ def page(head: str, body: str, *, title: str, desc: str, url: str, image: str, o
             f'<meta name="twitter:image" content="{escape(image)}">',
         ]
     b = body.replace('<main id="view"></main>', f'<main id="view">{view}</main>', 1)
+    if gbar:
+        b = b.replace('<nav class="gbar" id="gbar" aria-label="ジャンル"></nav>', f'<nav class="gbar" id="gbar" aria-label="ジャンル">{gbar}</nav>', 1)
     if nav:
         b = b.replace(f'data-r="{nav}">', f'data-r="{nav}" class="on">', 1)
     return ("<!doctype html>\n<html lang=\"ja\">\n<head>\n" + "\n".join(meta) + "\n" + head
@@ -139,6 +142,7 @@ def build_public(page_html: str, articles: list, videos: list, site: dict, root:
         dest.write_text(html_text)
 
     common = dict(site_name=name)
+    gb = rendered["gb"]
     site_img = f"{base}/og/site.jpg"
     lists = [
         ("/", "home", f"{name}｜{site['tagline']}", site["description"], "website", "home"),
@@ -152,7 +156,7 @@ def build_public(page_html: str, articles: list, videos: list, site: dict, root:
     newest = max([x["date"] for x in articles + videos] or ["2026-01-01"])
     for path, key, title, desc, typ, nav in lists:
         write(path, page(head, body, title=title, desc=desc, url=base + path, image=site_img,
-                         og_type=typ, view=rendered[key], nav=nav,
+                         og_type=typ, view=rendered[key], nav=nav, gbar=gb["future" if key == "future" else ""],
                          verify=site.get("googleVerification", "") if path == "/" else "", **common))
         sitemap.append((base + path, newest))
     genres = json.loads((root / "data" / "genres.json").read_text())
@@ -161,18 +165,18 @@ def build_public(page_html: str, articles: list, videos: list, site: dict, root:
             continue
         path = f"/genre/{k}/"
         write(path, page(head, body, title=f"{g['name']}｜{name}", desc=g["desc"], url=base + path, image=f"{base}/og/{k}.jpg" if (og_src / f"{k}.jpg").exists() else site_img,
-                         og_type="website", view=rendered["g"][k], **common))
+                         og_type="website", view=rendered["g"][k], gbar=gb[k], **common))
         sitemap.append((base + path, newest))
     for a in articles:
         path = f"/articles/{a['id']}/"
         write(path, page(head, body, title=f"{a['t']}｜{name}", desc=short(a["lead"]), url=base + path,
-                         image=og_image(a), og_type="article", view=rendered["a"][a["id"]],
+                         image=og_image(a), og_type="article", view=rendered["a"][a["id"]], gbar=gb.get(a.get("genre"), gb[""]),
                          nav="japan" if a["region"] == "jp" else "world", **common))
         sitemap.append((base + path, a["date"]))
     for v in videos:
         path = f"/videos/{v['id']}/"
         write(path, page(head, body, title=f"{v['t']}｜{name}", desc=short(v["note"]), url=base + path,
-                         image=og_image(v), og_type="article", view=rendered["v"][v["id"]], nav="videos", **common))
+                         image=og_image(v), og_type="article", view=rendered["v"][v["id"]], nav="videos", gbar=gb[""], **common))
         sitemap.append((base + path, v["date"]))
 
     # 404：存在しないURLはトップページではなく 404 を返す（Cloudflare Pages は 404.html を使う）

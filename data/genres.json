@@ -3,6 +3,10 @@
   "name": "AIビジュアライゼーション",
   "desc": "生成AIで変わる建築の表現と、その先。"
  },
+ "cg": {
+  "name": "CG×AI",
+  "desc": "3Dモデル・映像・アセットをAIが生む。CG制作そのものの変化。"
+ },
  "bim": {
   "name": "設計・BIM×AI",
   "desc": "Revit・Archicad・Rhino・生成設計。AIが入った設計とBIMの最前線。"

@@ -8,8 +8,9 @@
 - 読者：建築設計事務所、建築CG・ビジュアライゼーションの制作者、BIM担当者。プログラミングは知らない人も多い
 
 ## 1. 記事を選ぶ
-- ジャンル（`genre`）は次の6つ（`data/genres.json`）
+- ジャンル（`genre`）は次の7つ（`data/genres.json`）
   - `viz` AIビジュアライゼーション（画像・動画生成AI、AIレンダリング、ビジュアライゼーションの未来）
+  - `cg` CG×AI（画像や言葉から3Dモデルを生成、AIモデラー、AIアセット生成、AI映像・アニメーション、Gaussian Splatting など、CG制作そのものを変えるAI）
   - `bim` 設計・BIM×AI（Revit、Archicad、Rhino/Grasshopper、Forma、生成設計、BIMと制度）
   - `tools` AIツール・アドオン（AIを積んだ新サービス・プラグイン。AIと関係ないプラグインは扱わない）
   - `agent` AIエージェント・自動化（見積・図面チェック・議事録・日報など、事務所や現場の雑務をAIに任せる）

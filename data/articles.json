@@ -1,5 +1,50 @@
 [
  {
+  "id": "formas-ai-cartesian-agentic-3d-modeller",
+  "region": "intl",
+  "genre": "cg",
+  "kind": "launch",
+  "date": "2026-11-16",
+  "t": "AIの絵を、そのまま「編集できる3Dモデル」へ。Formas.AIのエージェント型モデラー「Cartesian」",
+  "lead": "AIはもう、建物や家具のそれらしい絵ならすぐ描けます。難しいのは、その絵を部材のつながりや寸法を持った3Dモデルにすること。Formas.AIの「Cartesian」は、複数のAIとエージェントを束ねて、そこを埋めにきました。写真やスケッチ、文章から始めて、チャットで部材ごとに直していけます。",
+  "sections": [
+   {
+    "h": "何ができるのか",
+    "p": [
+     "出発点は写真、スケッチ、文章の依頼書、既存のモデルのどれでもかまいません。そこから各部材をチャットで調整し、依頼書や参考資料はずっと手元に置いたまま進みます。対象は建築、インテリア、家具、プロダクトの初期設計です。",
+     "Formas.AI独自のCADカーネルの上に、AIエージェント向けのジオメトリ道具をそろえています。エージェントは使える道具を調べ、ソリッドや自由曲面をつくり、コードで形を確かめて直す。モデルは名前付きの部材・レイヤー・アセンブリで整理され、共同創業者のCarlos Bañón氏は、この関係づけが形に意味を与え、変更を重ねても設計意図を守る、と話しています。"
+    ]
+   },
+   {
+    "h": "中の仕組み",
+    "list": [
+     "複数のAIモデル（記事ではOpenAIのGPT-6 AstraとAnthropicのClaude Opus 5.5の名前が挙がっている）と、参考資料の読み取り・依頼書づくり・形づくり・チェックを分担する専門エージェントが並行して動く",
+     "並行して出た改良案は、共有モデルの上で形を確かめてから統合する",
+     "日照・影・リアルタイムの風のシミュレーションをエージェント自身が頼み、その結果を次の判断に使う",
+     "家具や層状の構造では、厚み・間隔・継ぎ手を設計条件として扱える。可動部や関節のある組み立ては対応予定"
+    ]
+   },
+   {
+    "h": "ほかのソフトとのつながり",
+    "p": [
+     "RhinoとSketchUpにライブでつながり、AutoCAD向けにDXF、BIM向けにIFCを読み書きできます。試作向けにはSTEP（対応するソリッド）とSTLを書き出せます。RhinoとBlenderとの連携もあります。"
+    ]
+   },
+   {
+    "h": "いつ使えるか",
+    "p": [
+     "デスクトップ版はmacOSとWindowsで段階的に配布され、広い提供は2026年10月31日に始まる予定と書かれています。プレビューの順番待ちに登録できます。価格は記事に出ていません。"
+    ]
+   }
+  ],
+  "impact": "モデリングは「手で形をつくる作業」から、「AIが組んだ形に注文をつける作業」に変わります。しかもIFCやRhinoにそのまま渡せる。画像生成AIで出したアイデアを、人が一から3Dに起こし直す工程は、近いうちに消えるはずです。",
+  "src": "https://learnarchitecture.net/artificial-intelligence/42356-formas-ai-cartesian-agentic-3d-modeller.html",
+  "srcName": "Learn Architecture Online（AEC Magazineの報道をもとに）",
+  "lang": "英語",
+  "srcDate": "2026-10-16",
+  "sourceOgImage": "https://learnarchitecture.net/wp-content/uploads/2026/10/learnarchitecture-formas-ai-cartesian-design-options-grid-1024x576.webp"
+ },
+ {
   "id": "enscape-4-22-veras-ai-inside",
   "region": "intl",
   "genre": "viz",
