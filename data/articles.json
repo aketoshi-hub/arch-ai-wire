@@ -1,5 +1,251 @@
 [
  {
+  "id": "max-ultra-mcp-3ds-max-ai-agents",
+  "region": "intl",
+  "genre": "diy",
+  "kind": "launch",
+  "date": "2026-11-16",
+  "t": "ChatGPT・Codex・Claude Codeが、開いている3ds Maxを直接動かす。無料の「Max Ultra MCP」",
+  "lead": "3ds Maxを立ち上げたまま、AIに「この平面図から壁を立てて」と頼む。Max Ultra MCPは、MCPに対応したAIを起動中の3ds Maxにつなぐ橋渡しの道具です。ChatGPT Desktop、Codex、Claude Codeでの使い方が案内されていて、MaxPkgでは無料で配られています。",
+  "sections": [
+   {
+    "h": "できること",
+    "list": [
+     "シーンの状態を調べる（単位、マテリアル、レンダラーの設定など）",
+     "オブジェクトの作成・選択・名前の変更・移動・複製・削除、メッシュやスプラインの作成、モディファイヤーの追加",
+     "レイヤー、カメラ、ライト、簡単なアニメーションの操作",
+     "MaxScriptを実行する",
+     "ビューポートを撮ってAIに見せ、頼んだとおりになったかをAI自身に確かめさせる",
+     "対応するレンダリングの開始・監視・中止・取り出し（CoronaとV-Ray専用の連携は準備中）"
+    ]
+   },
+   {
+    "h": "平面図から形を起こす例",
+    "p": [
+     "渡した図面をAIが読み取って寸法の表にし、その数字を確かめてから形をつくる、という例が紹介されています。読む・確かめる・つくる、を分けたやり方を記事は理にかなっていると評価していますが、どれくらい正確だったかの数字はありません。"
+    ]
+   },
+   {
+    "h": "始め方と条件",
+    "list": [
+     "Windows、3ds Max 2022〜2027。バージョン1.2.5",
+     "MaxPkg Manager、MaxPkgのサイト、または手動でMZPパッケージを入れる",
+     "Node.jsは同梱されているので、別に入れる必要も管理者権限もいらない",
+     "最初の画面から、対応するAIの設定をそのまま済ませられる"
+    ]
+   },
+   {
+    "h": "気をつけること",
+    "p": [
+     "大きな操作の前はバックアップを取るよう開発者が勧めています。任意のスクリプト実行には、AI側で承認の一手間を挟むべきだとも。通信は手元のパソコンの中で閉じていますが、クラウドのAIを使う以上、AIが求めたシーン情報やスクリーンショットは外に出ます。.maxファイルが丸ごと送られるわけではない、と開発者は説明しています。",
+     "MaxPkgでは「Production-Ready」と表示されていますが、記事は、使う3ds Max・レンダラー・プラグイン・AIの組み合わせで、本番前に必ず試すよう勧めています。ソースはGitHubで公開されていますが、商用利用の条件がはっきりしているわけではありません。"
+    ]
+   }
+  ],
+  "impact": "3ds Maxは「覚えるソフト」から「頼むソフト」に変わりはじめました。MaxScriptが書けなくても、言葉で頼めば自動化できる。まずは名前の付け直しやレイヤー整理のような地味な作業から任せてみると、効き目がすぐ分かります。",
+  "src": "https://digitalproduction.com/2026/09/14/max-ultra-mcp-puts-ai-agents-inside-3ds-max/",
+  "srcName": "DIGITAL PRODUCTION（Bela Beier）",
+  "lang": "英語",
+  "srcDate": "2026-09-14",
+  "sourceOgImage": "https://media.digitalproduction.download/2026/09/vtguvc1ate-00-01-11-3d-ground-37-ai-can-now-do-almost-anything-in-3d-max--max-ultra-mcp.png"
+ },
+ {
+  "id": "3dsmax-mcp-claude-scripting-automation",
+  "region": "intl",
+  "genre": "tools",
+  "kind": "launch",
+  "date": "2026-11-16",
+  "t": "Claudeが3ds MaxのMaxScriptを書き、動くまで直し続ける。オープンソースの「3dsmax-mcp」",
+  "lead": "3ds MaxとClaudeをつなぐオープンソースの道具、3dsmax-mcp。シーンを一からつくるより、スクリプトと自動化に向けた作りです。コードが失敗すると、AIが自分で直して、動くまで回し続けます。",
+  "sections": [
+   {
+    "h": "Claudeにできること",
+    "list": [
+     "MaxScriptとPythonのコードを書き、デバッグし、繰り返し直す",
+     "OSLシェーダーのネットワークをつくる",
+     "シーンのデータを読み、オブジェクトやプロジェクトのフォルダを整理する",
+     "ボーンのリターゲット、コントローラーの作成、パラメータの関連付け",
+     "古いスクリプトの修理"
+    ]
+   },
+   {
+    "h": "使い方の注意",
+    "p": [
+     "Claudeのサブエージェントを使ったオブジェクトの一括リネームのように、AIの利用量（トークン）を大量に使う機能もあり、限られた場面で使うよう案内されています。作者は、大がかりなシーン生成ではなく、自動化や技術的な作業に絞って慎重に使うよう勧めています。",
+     "対応バージョン、必要な環境、費用、精度の比較は記事に書かれていません。詳しくはGitHubのページを見るよう案内されています。"
+    ]
+   }
+  ],
+  "impact": "壊れた古いスクリプト、誰も触れなくなったリグ。これまでは詳しい人を探すしかなかった修理を、AIに頼めます。CGの現場で一番効くのは、派手な生成より、こういう面倒の肩代わりです。",
+  "src": "https://cgpress.org/archives/3dsmax-mcp-connects-claude-to-3ds-max.html",
+  "srcName": "CGPress（Paul Roberts）",
+  "lang": "英語",
+  "srcDate": "2026-02-09",
+  "sourceOgImage": "https://cgpress.org/wp-content/uploads/2026/02/claude-3dsMax.jpg"
+ },
+ {
+  "id": "claude-vs-codex-3d-modeling-how-to-judge",
+  "region": "intl",
+  "genre": "diy",
+  "kind": "howto",
+  "date": "2026-11-16",
+  "t": "ClaudeとCodex、3Dモデリングに強いのはどっち？ Blender・Maya・3ds Maxで「自分で確かめる方法」",
+  "lead": "ClaudeとCodexのどちらがモデリングに強いか。この記事の答えは「どのソフトでも通用する勝者はいない」です。そのかわりに、自分の仕事で公平に比べるための手順をまとめています。勝ち負けの表より、ずっと役に立ちます。",
+  "sections": [
+   {
+    "h": "AIが3Dソフトを動かす3つのやり方",
+    "list": [
+     "スクリプト支援：AIがコードを書き、人が実行する",
+     "MCP：橋渡しの道具を通して、AIが開いているシーンに直接つながる",
+     "コンピューター操作：AIが画面を見てソフトを操作する。OSやアカウント、権限によって使えるかが変わる"
+    ]
+   },
+   {
+    "h": "ソフトごとの入口",
+    "list": [
+     "Blender：Python（bpy）。コミュニティのBlender用MCPに、ClaudeとCodexの設定方法がある",
+     "Maya：maya.cmds。コミュニティのMaya MCP Serverで、Pythonの実行や出力の取得ができる",
+     "3ds Max：MAXScriptとpymxs。コミュニティの3ds Max MCPに、ClaudeとCodexの例がある。Windowsが必要",
+     "Claude CodeもCodexもMCPに対応。何ができるかは、つなぐMCPサーバーが決める"
+    ]
+   },
+   {
+    "h": "公平に比べる手順",
+    "p": [
+     "課題の範囲を決め、同じ初期シーンから始め、合格の条件を先に書いておく。採点は、正確さ、あとで編集しやすいか、安定して動くか、結果を確かめられるか、人の手間がどれだけかかったか。一度目のあとに修正を一回頼み、途中のファイルも保存しておく、とあります。",
+     "ビューポートの画像だけでは、形が閉じているか、UVが正しいか、書き出したときの縮尺が合っているかまでは確かめられない、という注意も大事です。"
+    ]
+   },
+   {
+    "h": "読むときの注意",
+    "p": [
+     "この記事は、比べ方の手引きで、実際に測った結果ではないと筆者自身が書いています。発信元のVagonはクラウドのWindowsパソコンを売る会社で、自社サービスの案内も含まれます。"
+    ]
+   }
+  ],
+  "impact": "「どのAIが一番か」という記事を探すより、自分の案件で10分テストしたほうが早い。同じ課題、同じ初期データ、合格条件を決めて比べる。この習慣がある人から、AIを道具として使いこなしていきます。",
+  "src": "https://vagon.io/blog/claude-vs.-codex-for-3d-modeling-blender-maya-3ds-max",
+  "srcName": "Vagon Blog（Mert Boz）",
+  "lang": "英語",
+  "srcDate": "2026-10-20",
+  "sourceOgImage": "https://framerusercontent.com/images/WQDQTRzMKgA9QN08rENCYOQCL4k.jpg?width=1200&height=630"
+ },
+ {
+  "id": "blender-mcp-setup-guide-jp",
+  "region": "jp",
+  "genre": "diy",
+  "kind": "howto",
+  "date": "2026-11-16",
+  "t": "ClaudeでBlenderを動かす「Blender MCP」のつなぎ方。画像から3Dまでできるが、得意なのは単品",
+  "lead": "Blender MCPを使えば、ClaudeからBlenderに直接指示できます。オブジェクトをつくる、マテリアルを貼る、シーンを調べる、画像から3Dモデルを起こす。日本語で手順をまとめた記事から、つなぎ方と、どこまでできるかを紹介します。",
+  "sections": [
+   {
+    "h": "できること",
+    "list": [
+     "3Dオブジェクトの作成・編集・削除、マテリアルの適用",
+     "シーン情報の取得、Blenderの中でPythonを実行",
+     "Poly Havenから素材を取ってくる",
+     "Hyper3D Rodinで、画像から3Dモデルを生成",
+     "ビューポートのスクリーンショット"
+    ]
+   },
+   {
+    "h": "つなぎ方",
+    "list": [
+     "必要なもの：Blender 3.0以上、Python 3.10以上、uv",
+     "GitHubにある addon.py を、Blenderのアドオン設定から入れて有効にする",
+     "Claude Code（VS Code）なら .mcp.json、Claude Desktopなら claude_desktop_config.json に、uvx blender-mcp を使う設定を書き足す",
+     "Blenderで「N」キーを押してサイドバーを開き、「BlenderMCP」タブの「Start Server」を押す"
+    ]
+   },
+   {
+    "h": "精度と限界",
+    "p": [
+     "画像からの3D化は単品向きで、込み入ったシーンは苦手。無料体験では1日の生成数に上限があり、生成後にスケールの調整が必要なこともある。複雑なポーズや細かい部分は質が落ちることがある、と書かれています。筆者は、シンプルなキャラクターのイラストなら3D化できた、複雑な構図は試してみないと分からない、と書いています。",
+     "安全上の理由で一部の操作を断られることもあり、そのときは手で操作するか、指示をもっと具体的にするよう勧めています。結論は、試作や簡単な素材づくりには十分、込み入ったモデリングにはまだ手作業が要る、です。"
+    ]
+   }
+  ],
+  "impact": "建築パースの添景や小物は、もう一から作る時代ではありません。写真やスケッチから起こして、仕上げだけ人がやる。メインの建物は人、まわりはAI。この分担を今日から試せます。",
+  "src": "https://lilting.ch/articles/blender-mcp-setup",
+  "srcName": "lilting channel（いけさん）",
+  "lang": "日本語",
+  "srcDate": "2026-01-06",
+  "sourceOgImage": "https://lilting.ch/og/images/hero/ogp.ogp.jpg"
+ },
+ {
+  "id": "claude-nine-creative-connectors",
+  "region": "intl",
+  "genre": "tools",
+  "kind": "launch",
+  "date": "2026-11-16",
+  "t": "Blender、Adobe、Fusion、SketchUp。Claudeが9つの制作ソフトに公式でつながった",
+  "lead": "Anthropicが、制作ソフト向けの公式コネクターを9つ発表しました。Blender、Adobe、Autodesk Fusion、SketchUp、Ableton、Splice など。Claudeがソフトの説明書を読み、APIを通して操作し、ソフトの中で使うスクリプトづくりを手伝います。",
+  "sections": [
+   {
+    "h": "主なコネクター",
+    "list": [
+     "Blender：Blenderの開発陣がつくったもの。BlenderのPython APIを使い、MCPの上に作られているので、Claude以外のAIからも使える。シーンの分析、設定の不具合探し、多数のオブジェクトへの一括変更スクリプト、Blenderの画面に道具を足すこともできる",
+     "Adobe：Photoshop、Premiere、Expressなど、50を超えるCreative Cloudの道具とつながる",
+     "Autodesk Fusion：会話しながら3Dモデリング",
+     "SketchUp：3Dモデルのたたき台をつくる"
+    ]
+   },
+   {
+    "h": "そのほかの動き",
+    "p": [
+     "AnthropicはBlender開発基金のパトロンにも加わりました。米ロードアイランド・スクール・オブ・デザインなど美術系の大学3校が、Claudeと新しいコネクターを使えるようになるとも書かれています。",
+     "設定の手順、必要な環境、価格、次のコネクターの時期は記事に書かれていません。性能を測った結果もありません。"
+    ]
+   }
+  ],
+  "impact": "AIは、別の窓で相談する相手から、ソフトの中で一緒に手を動かす相手になりました。BlenderもSketchUpもFusionも、使い方を調べる時間そのものが減っていきます。",
+  "src": "https://www.implicator.ai/anthropic-brings-claude-into-9-creative-tools-as-openai-and-gemini-push-images/",
+  "srcName": "Implicator.ai（Marcus Schuler）",
+  "lang": "英語",
+  "srcDate": "2026-04-28",
+  "sourceOgImage": "https://www.implicator.ai/content/images/2026/04/2026-04-28-09.40.14-claude_connectors@2x.webp"
+ },
+ {
+  "id": "gpt-6-astra-benchcad-3d-modeling",
+  "region": "intl",
+  "genre": "cg",
+  "kind": "launch",
+  "date": "2026-11-16",
+  "t": "ChatGPTの新モデルが、Blenderで家を建ててUnreal Engineで歩かせた。GPT-6 Astraの3D性能",
+  "lead": "OpenAIの新しい主力モデルGPT-6 Astraは、3Dモデリングと空間の理解を売りの一つにしています。発表のデモでは、Blenderで家をモデリングし、それをUnreal Engine 5の歩けるシーンにしてみせました。建つ前の間取りを、設計者と施主が歩いて確かめる使い方です。",
+  "sections": [
+   {
+    "h": "何を見せたのか",
+    "p": [
+     "Blenderでの住宅モデリングから、Unreal Engine 5のウォークスルーまで。デザイナーのPietro Schirano氏のデモでは、プログラミング経験のない人のために、カートレースのゲームや宇宙船の静止画を、グラフィックから動きまでつくっています。記事はこれを、AIがコンピューターを操作する能力として紹介しています。"
+    ]
+   },
+   {
+    "h": "精度の数字（OpenAIの発表）",
+    "list": [
+     "OpenAIは「BenchCAD」という試験を用意した。いくつかの角度から描いた画像をもとに、メッシュを直接つくるのではなく、CADのコードを書いて立体を再現できるかを見る",
+     "道具を使った条件で、GPT-6 Astraの一致度（ボクセルIoUの平均）は95.9%",
+     "比較として、GPT-5.6 Solは83.3%、Claude Fable 5.1は84.3%と記事に書かれている",
+     "試した設定では、APIの推定費用がSolより約43%、Fable 5.1より約86%安い、とOpenAIは報告している"
+    ]
+   },
+   {
+    "h": "使える人と、読むときの注意",
+    "p": [
+     "まず一部の組織に、その後ChatGPTのPlus、Pro、Business、Enterpriseと、OpenAI API、Microsoft Azure、AWS Bedrockへ広げるとしています。",
+     "数字はすべてOpenAI自身の発表です。試験に使ったのは写真ではなく複数の角度から描いた画像で、見出しの「写真から」とは条件が違います。実際の部品の精度に届くかどうかは、試験の点数とは別の問題だ、と記事は書いています。"
+    ]
+   }
+  ],
+  "impact": "AIが「それっぽい絵」ではなく「寸法のあるCAD」を書く段階に入りました。モデルの比較表は毎月塗り替わります。どのAIを使うかに縛られず、MCPでつなぎ替えられる組み方をしておくのが、いちばん損をしない選び方です。",
+  "src": "https://www.voxelmatters.com/gpt-6-astra-can-turn-photos-into-3d-models-and-playable-environments/",
+  "srcName": "VoxelMatters（Davide Sher）",
+  "lang": "英語",
+  "srcDate": "2026-09-11",
+  "sourceOgImage": "https://www.voxelmatters.com/wp-content/uploads/2026/09/GPT6-Astra.jpg"
+ },
+ {
   "id": "revit-public-mcp-server-ask-in-words",
   "region": "intl",
   "genre": "diy",
