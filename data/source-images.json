@@ -16,7 +16,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.chaos.com/press/veras-ai-architecture-enscape-vray-corona",
   "sourceName": "Chaos（プレスリリース）",
-  "checkedAt": "2026-11-16T02:56:16+00:00"
+  "checkedAt": "2026-11-16T02:59:46+00:00"
  },
  "au2026-forma-will-replace-revit": {
   "ok": false,
@@ -24,7 +24,7 @@
   "kind": "article",
   "sourcePageUrl": "https://architosh.com/2026/09/au2026-autodesk-expands-forma-and-leverages-ai/",
   "sourceName": "Architosh",
-  "checkedAt": "2026-11-16T02:56:18+00:00"
+  "checkedAt": "2026-11-16T02:59:47+00:00"
  },
  "rhinomcp-claude-pavilion-relay": {
   "ok": true,
@@ -87,7 +87,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.mlit.go.jp/report/press/content/002023661.pdf",
   "sourceName": "国土交通省「建築確認・検査におけるBIMデータ審査の導入に関する基本構想」",
-  "checkedAt": "2026-11-16T02:56:22+00:00"
+  "checkedAt": "2026-11-16T02:59:49+00:00"
  },
  "formas-ai-cartesian-agentic-3d-modeller": {
   "ok": true,
@@ -99,5 +99,65 @@
   "sourcePageUrl": "https://learnarchitecture.net/artificial-intelligence/42356-formas-ai-cartesian-agentic-3d-modeller.html",
   "sourceName": "Learn Architecture Online（AEC Magazineの報道をもとに）",
   "checkedAt": "2026-11-16T02:56:14+00:00"
+ },
+ "revit-public-mcp-server-ask-in-words": {
+  "ok": false,
+  "reason": "使える画像が見つからない",
+  "kind": "article",
+  "sourcePageUrl": "https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/",
+  "sourceName": "Autodesk AEC Tech Drop（Harlan Brumm）",
+  "checkedAt": "2026-11-16T02:59:25+00:00"
+ },
+ "ncircle-nvibe-aec-app-builder": {
+  "ok": true,
+  "imageUrl": "https://aecmag.com/wp-content/uploads/2026/11/nVibe2.jpg",
+  "file": "images/src/ncircle-nvibe-aec-app-builder.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://aecmag.com/automation/ncircletech-launches-nvibe-ai-app-builder/",
+  "sourceName": "AEC Magazine",
+  "checkedAt": "2026-11-16T02:59:31+00:00"
+ },
+ "claude-official-blender-sketchup-connectors": {
+  "ok": false,
+  "reason": "使える画像が見つからない",
+  "kind": "article",
+  "sourcePageUrl": "https://aiproductivity.ai/news/claude-blender-mcp-connector-3d-scenes/",
+  "sourceName": "AI Productivity",
+  "checkedAt": "2026-11-16T02:59:32+00:00"
+ },
+ "okada-kenma-claude-code-30-systems": {
+  "ok": true,
+  "imageUrl": "https://hashout.jp/wp-content/uploads/2026/11/2118401795680862664-img-1200x675.png",
+  "file": "images/src/okada-kenma-claude-code-30-systems.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://hashout.jp/ai/13968/",
+  "sourceName": "shiritomo（Hashout）／日経ビジネスの報道より",
+  "checkedAt": "2026-11-16T02:59:36+00:00"
+ },
+ "gourica-ceo-claude-code-13-apps": {
+  "ok": true,
+  "imageUrl": "https://dime.jp/wp-content/uploads/2026/07/3d46a548c170ba3731a532f1d4388608-5-770x433.jpg",
+  "file": "images/src/gourica-ceo-claude-code-13-apps.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://dime.jp/genre/2140830/",
+  "sourceName": "@DIME（小学館）",
+  "checkedAt": "2026-11-16T02:59:39+00:00"
+ },
+ "mcp-becomes-aec-standard-2026": {
+  "ok": true,
+  "imageUrl": "https://blog.cadalyst.com/hubfs/Editorial%20-%20Misc/2026_Cadalyst/2026-07_MCP4AEC%20article/AdobeStock_1580608026-600.jpeg",
+  "file": "images/src/mcp-becomes-aec-standard-2026.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://blog.cadalyst.com/architecture-infrastructure-construction-solutions/mcp-a-new-standard-for-connecting-ai-to-aec-software",
+  "sourceName": "Cadalyst（Lara Sheridan）",
+  "checkedAt": "2026-11-16T02:59:40+00:00"
  }
 }
