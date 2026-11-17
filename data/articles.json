@@ -1,5 +1,133 @@
 [
  {
+  "id": "chaos-vray-collection-mcp-ai-update",
+  "region": "intl",
+  "genre": "viz",
+  "kind": "update",
+  "date": "2026-11-18",
+  "t": "V-Rayを、ClaudeやChatGPTが外から動かす。Chaosが V-Ray CollectionにMCPとAIアシスタントを入れた",
+  "lead": "レンダラーの設定を覚える時代が終わりかけています。Chaosは11月6日、V-Ray・Vantage・Veras・Animaをまとめた「V-Ray Collection」の大型アップデートを発表しました。中心にあるのは、外のAIアシスタントがレンダラーにつながる仕組みと、レンダラーの中に入ったAIです。",
+  "sections": [
+   {
+    "h": "MCPで、外のAIがつながる",
+    "p": [
+     "V-Ray、3Dアセットライブラリの Chaos Cosmos、群衆シミュレーションの Chaos Anima に MCPサーバーが用意され、ClaudeやChatGPTのようなAIアシスタントから作業に入れるようになりました。V-RayのMCPは SketchUp版とRhino版で使えます。3ds Max向けの他社製MCPサーバーも V-Ray と組み合わせられます。Chaos Vantage への対応は準備中です。"
+    ]
+   },
+   {
+    "h": "V-Rayの中のAIアシスタント",
+    "list": [
+     "作業の状況に合わせて案内するアシスタント",
+     "Sky Match：参考画像に合わせて、シーンの光を合わせる",
+     "Render Critique：仕上がったレンダリングに講評を返す",
+     "Cosmos：参考画像1枚から独自の3Dモデルを作る。画像で3万点以上のアセットを探せる"
+    ]
+   },
+   {
+    "h": "Veras、Vantage、Animaも変わった",
+    "p": [
+     "Verasはノード式の画面になり、同じ手順を繰り返し使えるようになりました。使える生成モデルにはVeo 3.1、Gemini Omni、Grok（画像・動画）、OpenAI Images 2.0と2.5が加わりました。新しいAgentモードでは、参考画像をGPT-6 AstraかClaude Opus 5.5で3Dモデルに起こします。",
+     "Vantageは取り込んだGaussian Splatを照らし直せるようになり、Animaは坂や障害物、人の流れを読んで人や群衆の動線を決めるAIを積みました。4製品あわせて30以上の新機能です。"
+    ]
+   },
+   {
+    "h": "分かっていないこと",
+    "p": [
+     "記事には価格や提供開始日、どの機能がベータなのかは書かれていません。MCPの対応はV-RayならSketchUpとRhinoに限られ、Vantageはまだです。"
+    ]
+   }
+  ],
+  "impact": "レンダリングの腕の見せどころは、パラメーターを詰めることから、AIに何を見せてどう指示するかへ移りました。光の合わせ込みも講評も素材探しもAIが受け持つなら、人が持つべきなのは「この建物をどう見せたいか」という判断だけです。V-Rayの設定を覚え込む研修に時間を割く事務所は、そこを今すぐ見直したほうがいい。",
+  "src": "https://aecmag.com/news/chaos-brings-ai-deeper-into-v-ray-collection/",
+  "srcName": "AEC Magazine",
+  "lang": "英語",
+  "srcDate": "2026-11-06",
+  "sourceOgImage": "https://aecmag.com/wp-content/uploads/2026/11/Lead_Thumb_Image_Skyscraper_Clouds_02.jpg"
+ },
+ {
+  "id": "rhino-9-release-rhinoai-mcp",
+  "region": "intl",
+  "genre": "future",
+  "kind": "update",
+  "date": "2026-11-18",
+  "t": "Rhino 9が出た。開発者はClaudeで3倍速くなり、AIエージェントがRhinoに入る「RhinoAI」も登場",
+  "lead": "3年ぶりのRhinoは、中身よりも作り方の変化が目を引きます。McNeelは10月28日にRhino 9をWindowsとMac向けに出しました。10月のRhino World 2026では、開発者がClaudeで仕事の速さが3倍になったと話し、AIエージェントをRhinoにつなぐオープンソースのプラグイン「RhinoAI」も紹介されました。",
+  "sections": [
+   {
+    "h": "Rhino 9の中身",
+    "list": [
+     "新機能は100以上。自由曲面のモデリングと2D製図に力が入った",
+     "Grasshopper 2が同梱。Grasshopper 1も引き続き保守される",
+     "McNeelの計測では、644MBのDWGを開くのが68.2秒から11.2秒に。1,180万面のメッシュの移動は14.02秒から0.82秒に",
+     "価格とアップグレード料金は据え置き。どの旧版からでも同じ料金で、優待価格は2027年3月1日まで。Rhino 9のライセンスで6・7・8も動く"
+    ]
+   },
+   {
+    "h": "作っている側がAIで変わった",
+    "p": [
+     "開発者のSteve Baerは、Claude Opusで2割ほど速くなると思っていたが、実際は3倍近かったと話しています。2人の開発者が1日に取り込んだ修正は、2022年10月から2026年6月の平均3.3件から、8月から10月半ばには9.5件に増えました。Rhino 8で月に直した不具合も、平均15件から夏には28件に増えています。"
+    ]
+   },
+   {
+    "h": "RhinoAI：AIエージェントがRhinoを触る",
+    "p": [
+     "Callum SykesがClaude Codeで作ったオープンソースのプラグインで、MCPサーバーを通してAIエージェントとRhinoをつなぎます。Rhinoの中のパネルが、入っているClaudeやCodexなどのエージェントを見つけて使います。Rhinoの外からは、自分で選んだAIモデルをつなげます。AIの利用料は使う人の選んだモデルしだいです。"
+    ]
+   },
+   {
+    "h": "限界",
+    "p": [
+     "Rhino 9でもIFCを直接書き出す機能はありません。サーバーで動かすRhino.ComputeのLinux版（1コア1時間0.10ドル）は、記事によるとまだ本番向けではありません。RhinoAIのパネルを他の開発者が使えるようにするSDKは、これからの予定です。"
+    ]
+   }
+  ],
+  "impact": "設計ソフトを作る側が、AIで3倍の速さを手に入れました。ソフトの進化はこれから一気に速くなり、年1回のバージョンアップを待つ感覚はもう通用しません。RhinoAIのような入口が公式の集まりで紹介された以上、Rhinoを使う事務所は、モデリングをAIに頼む前提で手順を組み直すときです。",
+  "src": "https://aecmag.com/cad/rhino-world-2026-mcneel-lets-ai-in/",
+  "srcName": "AEC Magazine",
+  "lang": "英語",
+  "srcDate": "2026-11-12",
+  "sourceOgImage": "https://aecmag.com/wp-content/uploads/2026/11/RhinoAI.jpg"
+ },
+ {
+  "id": "kenchiku-chino-house-estimate-ai-beta",
+  "region": "jp",
+  "genre": "agent",
+  "kind": "launch",
+  "date": "2026-11-18",
+  "t": "図面PDFを上げて3〜5分、木造住宅一棟の積算明細が出る。「建築知能 住宅積算AI」が11月30日まで無料β",
+  "lead": "住宅の積算で一番時間を食う拾い出しを、AIが受け持ちます。アーキロイドとウッドステーションは11月17日、図面PDFから木造住宅一棟を積算するクラウドサービス「建築知能 住宅積算AI」のβテストを発表しました。11月30日まで無料で、全機能を使えます。",
+  "sections": [
+   {
+    "h": "何ができるのか",
+    "p": [
+     "CADから書き出した意匠図PDF（各階平面図と4面立面図）を上げると、画像解析AIが図面を読み、面積・長さ・個数など80種類以上の数量を拾います。そこに一般的な住宅の標準仕様と単価を当てはめ、基礎から付帯工事まで29工種・228行の明細にまとめます。1件あたり3〜5分です。",
+     "数量ごとに「何をもとにどう数えたか」の根拠が出るので、自社の拾い出しと並べて漏れを確かめる使い方を想定しています。数量や単価を自社の値に書き換えると、図面を読み直さずに積算し直します。明細はCSVと見積書PDF、数量はJSONで書き出せます。"
+    ]
+   },
+   {
+    "h": "対応する範囲",
+    "list": [
+     "在来木造軸組工法の住宅、2階建てまで、一棟。屋根は寄棟・切妻・片流れなど単純な形",
+     "CADから出力したPDFのみ。スキャンした図面は不可。平面図に寸法の数値が入っていること",
+     "斜めや曲線の壁、屋根伏図・配置図、小屋裏・ロフト、複数棟は非対応",
+     "構造材の本数や金物、建材の品番、設備の機種、地域ごとの単価は図面から読まず、標準仕様で補う"
+    ]
+   },
+   {
+    "h": "料金と今後",
+    "p": [
+     "βの間は登録だけで無料、解析は月50回まで。12月1日からは月額10,000円（税抜、月50回まで）で提供する予定で、βで作ったアカウントとデータはそのまま使えます。出力は標準仕様による概算で、本見積の代わりにはならないと明記されています。"
+    ]
+   }
+  ],
+  "impact": "積算担当が一棟の数量を拾う時間は、確かめる時間に変わります。2025年12月に全面施行された改正建設業法で工種別の内訳を出す見積が求められるいま、拾い出しを人の手でやり続ける理由は薄い。まだ単純な木造2階建てまでですが、無料のうちに自社の物件で試し、どこまで任せられるかを測っておくべきです。",
+  "src": "https://prtimes.jp/main/html/rd/p/000000006.000061789.html",
+  "srcName": "PR TIMES（アーキロイド）",
+  "lang": "日本語",
+  "srcDate": "2026-11-17",
+  "sourceOgImage": "https://prcdn.freetls.fastly.net/release_image/61789/6/61789-6-571e7d8d4c2e9ef789cbdd0ae70975ed-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+ },
+ {
   "id": "autom8labs-mcp-skills-aec",
   "region": "intl",
   "genre": "agent",
