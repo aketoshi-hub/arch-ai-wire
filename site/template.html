@@ -75,6 +75,35 @@ section.blk{padding-block:24px}
 .card p{margin:0;font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .card .src{margin-top:auto;font-size:12px;color:var(--muted)}
 .card.noimg .b{padding-top:20px;border-top:4px solid var(--accent)}
+.card{position:relative}
+.fav{position:absolute;top:8px;right:8px;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:20px;line-height:38px;text-align:center;cursor:pointer;padding:0}
+.fav.on{color:#FFC93C}
+.card.noimg .fav{background:var(--accent-soft);color:var(--muted)}
+.card.noimg .fav.on{color:#E0A100}
+.fav.big{position:static;display:inline-flex;align-items:center;justify-content:center;gap:6px;width:auto;height:auto;padding:6px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:14px;line-height:1.4;margin:10px 0 0}
+.fav.big.on{color:var(--ink);border-color:#E0A100;background:#FFF4D6}
+@media (prefers-color-scheme: dark){.fav.big.on{background:#3A2F12}}
+.fav.big .s{font-size:18px;color:#E0A100}
+.sv{position:absolute;top:8px;right:52px;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
+.sv svg{width:18px;height:18px}
+.sv.on{color:var(--volt)}
+.card.noimg .sv{background:var(--accent-soft);color:var(--muted)}
+.card.noimg .sv.on{color:var(--accent)}
+.sv.big{position:static;display:inline-flex;gap:6px;width:auto;height:auto;padding:6px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:14px;line-height:1.4;margin:10px 0 0 8px}
+.sv.big svg{color:var(--accent)}
+.sv.big.on{border-color:var(--accent);background:var(--accent-soft)}
+.savedlist{display:grid;gap:14px}
+.saved{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.saved summary{cursor:pointer;list-style:none}
+.saved summary::-webkit-details-marker{display:none}
+.saved summary h3{margin:4px 0 2px;font-size:16px;line-height:1.55}
+.saved .meta{font-size:12px;color:var(--muted)}
+.saved .body{border-top:1px solid var(--line);margin-top:12px;padding-top:4px}
+.saved .body h2{font-family:var(--display);font-size:17px;margin:18px 0 6px;padding-left:10px;border-left:3px solid var(--accent)}
+.saved .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.sbtn{font:inherit;font-size:13px;padding:5px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;text-decoration:none}
+.sbtn.del{color:var(--jp)}
+.backup{margin-top:24px}
 .play{position:absolute;left:50%;top:50%;width:56px;height:40px;margin:-20px 0 0 -28px;border-radius:10px;background:var(--yt);opacity:.92}
 .play::after{content:"";position:absolute;left:23px;top:12px;border-left:14px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
 .tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
@@ -164,6 +193,8 @@ footer .logo{font-size:18px}
     <a href="#japan" data-r="japan">日本</a>
     <a href="#world" data-r="world">海外</a>
     <a href="#videos" data-r="videos">動画</a>
+    <a href="#favs" data-r="favs">★ いいね</a>
+    <a href="#saved" data-r="saved">保存した記事</a>
     <a href="#about" data-r="about">このサイトについて</a>
   </nav>
 </div></header>
@@ -227,11 +258,93 @@ const regionTag = r => r==="jp" ? '<span class="tag jp">日本</span>' : '<span 
 const img = (src,alt="",fb="") => src ? `<img src="${esc(src)}" alt="${esc(alt)}"${fb&&fb!==src?` data-g="${fb}"`:""} loading="lazy" referrerpolicy="no-referrer" onerror="noImg(this)">` : "";
 window.noImg = el => { if(!el.dataset.fb && el.dataset.g){ el.dataset.fb=1; el.src=el.dataset.g; return; } const card = el.closest(".card,.mini"); const par = el.parentElement; if(par.classList.contains("th")) par.remove(); else el.remove(); if(card) card.classList.add("noimg"); };
 
+/* お気に入り：この端末のブラウザにだけ保存（ログイン不要）。保存できない環境では何もしない */
+const FAV_KEY="archaiwire-likes";
+function getFavs(){ try{ const v=JSON.parse(localStorage.getItem(FAV_KEY)||"[]"); return Array.isArray(v)?v:[]; }catch(e){ return []; } }
+function setFavs(v){ try{ localStorage.setItem(FAV_KEY, JSON.stringify(v)); }catch(e){} }
+const isFav = k => getFavs().includes(k);
+function favBtn(k, big){ const on=isFav(k); return big
+  ? `<button type="button" class="fav big${on?' on':''}" data-fav="${k}" aria-pressed="${on}" onclick="toggleFav(event)"><span class="s">${on?'★':'☆'}</span><span class="l">${on?'いいね済み':'いいね'}</span></button>`
+  : `<button type="button" class="fav${on?' on':''}" data-fav="${k}" aria-pressed="${on}" aria-label="いいね" onclick="toggleFav(event)">${on?'★':'☆'}</button>`; }
+window.toggleFav = ev => {
+  ev.preventDefault(); ev.stopPropagation();
+  const k=ev.currentTarget.dataset.fav; let v=getFavs();
+  v = v.includes(k) ? v.filter(x=>x!==k) : [k, ...v];
+  setFavs(v);
+  if(curRoute()==="favs"){ route(); return; }
+  const on=v.includes(k);
+  document.querySelectorAll(`[data-fav="${k}"]`).forEach(b=>{
+    b.classList.toggle("on",on); b.setAttribute("aria-pressed",on);
+    if(b.classList.contains("big")){ b.querySelector(".s").textContent=on?'★':'☆'; b.querySelector(".l").textContent=on?'いいね済み':'いいね'; }
+    else b.textContent=on?'★':'☆';
+  });
+};
+/* 保存：記事の本文ごとこの端末に保存する（元の記事がサイトから消えても読める）。書き出し・読み込みで別の端末に移せる */
+const SAVE_KEY="archaiwire-saved";
+function getSaved(){ try{ const v=JSON.parse(localStorage.getItem(SAVE_KEY)||"[]"); return Array.isArray(v)?v.filter(x=>x&&x.k&&x.d):[]; }catch(e){ return []; } }
+function setSaved(v){ try{ localStorage.setItem(SAVE_KEY, JSON.stringify(v)); return true; }catch(e){ return false; } }
+const isSaved = k => getSaved().some(x=>x.k===k);
+const BM_OFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
+const BM_ON='<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
+function saveBtn(k, big){ const on=isSaved(k); return big
+  ? `<button type="button" class="sv big${on?' on':''}" data-sv="${k}" aria-pressed="${on}" onclick="toggleSave(event)">${on?BM_ON:BM_OFF}<span class="l">${on?'保存済み':'保存'}</span></button>`
+  : `<button type="button" class="sv${on?' on':''}" data-sv="${k}" aria-pressed="${on}" aria-label="保存" onclick="toggleSave(event)">${on?BM_ON:BM_OFF}</button>`; }
+function snapshot(k){
+  const t=k.slice(0,1), id=k.slice(2), x=(t==="a"?ARTICLES:VIDEOS).find(y=>y.id===id); if(!x) return null;
+  const keep=t==="a"?["id","region","genre","kind","date","t","lead","sections","view","impact","src","srcName","lang","srcDate"]:["id","region","genre","date","t","note","impact","ch","orig"];
+  const d={}; keep.forEach(f=>{ if(x[f]!==undefined) d[f]=x[f]; });
+  return {k, savedAt:new Date().toISOString(), d};
+}
+window.toggleSave = ev => {
+  ev.preventDefault(); ev.stopPropagation();
+  const k=ev.currentTarget.dataset.sv; let v=getSaved();
+  if(v.some(x=>x.k===k)) v=v.filter(x=>x.k!==k); else { const s=snapshot(k); if(s) v=[s,...v]; }
+  if(!setSaved(v)){ alertBox("この端末では保存できませんでした（プライベートブラウズなど）。"); return; }
+  try{ navigator.storage&&navigator.storage.persist&&navigator.storage.persist(); }catch(e){}
+  if(curRoute()==="saved"){ route(); return; }
+  const on=v.some(x=>x.k===k);
+  document.querySelectorAll(`[data-sv="${k}"]`).forEach(b=>{
+    b.classList.toggle("on",on); b.setAttribute("aria-pressed",on);
+    b.innerHTML = (on?BM_ON:BM_OFF) + (b.classList.contains("big")?`<span class="l">${on?'保存済み':'保存'}</span>`:'');
+  });
+};
+function alertBox(msg){ const el=document.getElementById("svmsg"); if(el){ el.textContent=msg; } }
+window.removeSaved = k => { setSaved(getSaved().filter(x=>x.k!==k)); route(); };
+window.exportSaved = () => {
+  const blob=new Blob([JSON.stringify({site:"arch-ai-wire",exportedAt:new Date().toISOString(),saved:getSaved(),likes:getFavs()},null,1)],{type:"application/json"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=`archaiwire-saved-${new Date().toISOString().slice(0,10)}.json`; document.body.appendChild(a); a.click(); a.remove();
+};
+window.importSaved = ev => {
+  const f=ev.target.files&&ev.target.files[0]; if(!f) return;
+  const r=new FileReader();
+  r.onload=()=>{ try{
+    const j=JSON.parse(r.result); const inS=Array.isArray(j.saved)?j.saved.filter(x=>x&&x.k&&x.d):[]; const inL=Array.isArray(j.likes)?j.likes.filter(x=>typeof x==="string"):[];
+    const cur=getSaved(); const have=new Set(cur.map(x=>x.k)); setSaved([...cur,...inS.filter(x=>!have.has(x.k))]);
+    const fl=getFavs(); setFavs([...fl,...inL.filter(x=>!fl.includes(x))]);
+    route(); alertBox(`読み込みました（保存 ${inS.length}件・いいね ${inL.length}件）。`);
+  }catch(e){ alertBox("読み込めませんでした。書き出したファイルを選んでください。"); } };
+  r.readAsText(f);
+};
+function savedPage(){
+  const items=getSaved();
+  const fmtAt=s=>{ const d=new Date(s); return isNaN(d)?"":`${d.getFullYear()}年${d.getMonth()+1}月${d.getDate()}日`; };
+  const one=x=>{ const d=x.d, isA=x.k[0]==="a", live=(isA?ARTICLES:VIDEOS).some(y=>y.id===d.id);
+    const body=isA
+      ? `<p class="lead">${d.lead||""}</p>${(d.sections||[]).map(s=>`<h2>${s.h}</h2>${(s.p||[]).map(p=>`<p>${p}</p>`).join("")}${s.list?`<ul>${s.list.map(l=>`<li>${l}</li>`).join("")}</ul>`:''}`).join("")}${viewHtml(d.view)}${d.impact?`<div class="impact"><b>WHAT CHANGES</b><p>${d.impact}</p></div>`:""}<p class="meta">発信元：${d.srcName||""}（${d.srcDate||""}）</p>`
+      : `<p class="lead">${d.note||""}</p>${d.impact?`<div class="impact"><b>WHAT CHANGES</b><p>${d.impact}</p></div>`:""}<p class="meta">チャンネル：${d.ch||""}</p>`;
+    return `<details class="saved"><summary>${isA?'':'<span class="tag yt">動画</span> '}<h3>${d.t}</h3><span class="meta">${fmt(d.date)} 掲載 ・ ${fmtAt(x.savedAt)} に保存</span></summary>
+    <div class="body">${body}<div class="acts">${live?`<a class="sbtn" href="${H((isA?"a-":"v-")+d.id)}">記事ページを開く</a>`:''}<a class="sbtn" href="${esc(isA?d.src:ytUrl(d.id))}" target="_blank" rel="noopener">${isA?'元の記事':'YouTube'} ↗</a><button type="button" class="sbtn del" onclick="removeSaved('${x.k}')">保存をやめる</button></div></div></details>`; };
+  return `<div class="in"><section class="blk"><div class="sh"><h2>保存した記事</h2><p>記事や動画の保存ボタンを押すと、本文ごとこの端末に残ります。サイトから記事がなくなっても、ここで読めます。タイトルを押すと本文が開きます。</p></div>
+  ${items.length?`<div class="savedlist">${items.map(one).join("")}</div>`:`<div class="box">まだ保存した記事はありません。記事の右上やページ内の保存ボタンを押してみてください。</div>`}
+  <div class="box backup"><b>バックアップと引っ越し</b><br>保存といいねは、このブラウザの中にあります。ブラウザのデータを消すと一緒に消えるので、ときどき書き出しておくと安心です。書き出したファイルを別のスマホやパソコンで読み込めば、同じ一覧を使えます。
+  <div class="acts"><button type="button" class="sbtn" onclick="exportSaved()">書き出す</button><label class="sbtn">読み込む<input type="file" accept="application/json,.json" onchange="importSaved(event)" hidden></label></div><p id="svmsg" class="meta" role="status"></p></div>
+  </section></div>`;
+}
 function artTags(a){return `<span class="tags">${isNew(a.date)?'<span class="tag new">NEW</span>':''}${regionTag(a.region)}${genreTag(a)}${a.kind&&KIND[a.kind]?`<span class="tag kind">${KIND[a.kind]}</span>`:''}</span>`;}
 function vidTags(v){return `<span class="tags">${isNew(v.date)?'<span class="tag new">NEW</span>':''}<span class="tag yt">動画</span>${v.region==="jp"?'<span class="tag jp">日本</span>':'<span class="tag intl">海外</span>'}${genreTag(v)}</span>`;}
 
-function artCard(a){return `<a class="card${a.img?'':' noimg'}" href="${H("a-"+a.id)}">${a.img?`<div class="th">${img(a.img,a.t,a.fb)}</div>`:''}<div class="b">${artTags(a)}<h3>${a.t}</h3><p>${a.lead}</p><span class="src">${a.srcName} ・ ${fmt(a.date)}</span></div></a>`;}
-function vidCard(v){return `<a class="card${v.img?'':' noimg'}" href="${H("v-"+v.id)}">${v.img?`<div class="th${v.imgNd?' nd':''}">${img(v.img,v.t,v.fb)}<span class="play"></span></div>`:''}<div class="b">${vidTags(v)}<h3>${v.t}</h3><span class="src">${v.ch} ・ ${fmt(v.date)}</span></div></a>`;}
+function artCard(a){return `<a class="card${a.img?'':' noimg'}" href="${H("a-"+a.id)}">${favBtn("a:"+a.id)}${saveBtn("a:"+a.id)}${a.img?`<div class="th">${img(a.img,a.t,a.fb)}</div>`:''}<div class="b">${artTags(a)}<h3>${a.t}</h3><p>${a.lead}</p><span class="src">${a.srcName} ・ ${fmt(a.date)}</span></div></a>`;}
+function vidCard(v){return `<a class="card${v.img?'':' noimg'}" href="${H("v-"+v.id)}">${favBtn("v:"+v.id)}${saveBtn("v:"+v.id)}${v.img?`<div class="th${v.imgNd?' nd':''}">${img(v.img,v.t,v.fb)}<span class="play"></span></div>`:''}<div class="b">${vidTags(v)}<h3>${v.t}</h3><span class="src">${v.ch} ・ ${fmt(v.date)}</span></div></a>`;}
 const anyCard = x => x.k==="v" ? vidCard(x) : artCard(x);
 const allItems = () => [...ARTICLES.map(a=>({...a,k:"a"})),...VIDEOS.map(v=>({...v,k:"v"}))].sort(byDate);
 
@@ -282,6 +395,11 @@ function genrePage(k){
   <div class="grid">${items.map(anyCard).join("")||'<p>記事を準備中です。</p>'}</div></section>
   <section class="blk"><div class="sh"><h2>ほかのジャンル</h2></div>${genreGrid()}</section></div>`;
 }
+function favsPage(){
+  const items=getFavs().map(k=>{ const [t,id]=[k.slice(0,1),k.slice(2)]; const x=(t==="a"?ARTICLES:VIDEOS).find(y=>y.id===id); return x?{...x,k:t}:null; }).filter(Boolean);
+  return `<div class="in"><section class="blk"><div class="sh"><h2>★ いいね</h2><p>記事や動画の ☆ を押すと、ここに集まります。新しくいいねしたものが上です。本文ごと残したい記事は、保存ボタンで「保存した記事」へ。</p></div>
+  ${items.length?`<div class="grid">${items.map(x=>anyCard(x)).join("")}</div>`:`<div class="box">まだいいねした記事はありません。気になった記事の右上にある ☆ を押してみてください。</div>`}</section></div>`;
+}
 function videosPage(){
   return `<div class="in"><section class="blk"><div class="sh"><h2>動画</h2><p>海外と日本のYouTubeから、AIで変わる建築の今が見える動画を選んでいます。</p></div>
   <div class="say" style="margin-top:0"><b>海外の動画について</b> 英語がわからない方は、YouTubeの字幕の自動翻訳が便利です。ご利用ください。（動画の「字幕」をオン →「設定（歯車）」→「字幕」→「自動翻訳」→「日本語」）</div>
@@ -292,7 +410,7 @@ function articlePage(a){
   const rel=ARTICLES.filter(x=>gOf(x)===gOf(a)&&x.id!==a.id).sort(byDate).slice(0,3);
   return `<div class="in"><div class="art">
   <div class="crumb"><a href="${H("home")}">ホーム</a> › <a href="${H(gOf(a)==="future"?"future":"g-"+gOf(a))}">${GENRES[gOf(a)].name}</a></div>
-  <h1>${a.t}</h1>${artTags(a)} <span class="date">${fmt(a.date)} 掲載 ・ 文：${esc(a.author||SITE.author)}</span>
+  <h1>${a.t}</h1>${artTags(a)} <span class="date">${fmt(a.date)} 掲載 ・ 文：${esc(a.author||SITE.author)}</span><br>${favBtn("a:"+a.id,true)}${saveBtn("a:"+a.id,true)}
   ${a.img?`<div class="heroimg${a.imgNd?" nd":""}">${img(a.img,a.t,a.fb)}</div><p class="credit">${a.imgCaption?esc(a.imgCaption)+"。":""}${esc(a.imgCredit||"")}${a.imgSource?` ／ <a href="${esc(a.imgSource)}" target="_blank" rel="noopener">画像の出典ページ</a>`:""}</p>`:''}
   ${a.region==="intl"?`<div class="say"><b>海外の記事を日本語でまとめました。</b> 元の記事は${a.lang}です。正確な内容は元の記事で確認してください。</div>`:''}
   <p class="lead">${a.lead}</p>
@@ -309,7 +427,7 @@ function videoPage(v){
   const rel=VIDEOS.filter(x=>x.id!==v.id).sort(byDate).slice(0,3);
   return `<div class="in"><div class="art">
   <div class="crumb"><a href="${H("home")}">ホーム</a> › <a href="${H("videos")}">動画</a></div>
-  <h1>${v.t}</h1>${vidTags(v)} <span class="date">${fmt(v.date)} 掲載</span>
+  <h1>${v.t}</h1>${vidTags(v)} <span class="date">${fmt(v.date)} 掲載</span><br>${favBtn("v:"+v.id,true)}${saveBtn("v:"+v.id,true)}
   ${v.img?`<div class="heroimg${v.imgNd?" nd":""}">${img(v.img,v.t,v.fb)}</div><p class="credit">${v.imgCaption?esc(v.imgCaption)+"。":""}${esc(v.imgCredit||"")}</p>`:""}
   ${v.region==="intl"?`<div class="say"><b>海外の動画です。</b> 英語がわからない方は、YouTubeの字幕の自動翻訳が便利です。ご利用ください。（動画の「字幕」をオン →「設定（歯車）」→「字幕」→「自動翻訳」→「日本語」）</div>`:''}
   <p class="lead">${v.note}</p>
@@ -356,6 +474,8 @@ function route(first){
   else if(h==="japan") html=listPage("jp");
   else if(h==="world") html=listPage("intl");
   else if(h==="videos") html=videosPage();
+  else if(h==="favs") html=favsPage();
+  else if(h==="saved") html=savedPage();
   else if(h==="about") html=aboutPage();
   else {html=home(); r="home";}
   document.getElementById("view").innerHTML=html;

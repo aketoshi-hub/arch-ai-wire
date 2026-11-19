@@ -1,7 +1,7 @@
 """一般公開用のサイト（public/）を書き出す。build.py --public から呼ばれる。
 
 - 記事・動画・一覧・このサイトについて、それぞれに本当のURLのページを作る
-  /articles/<id>/ /videos/<id>/ /genre/<key>/ /future/ /japan/ /world/ /videos/ /about/ /
+  /articles/<id>/ /videos/<id>/ /genre/<key>/ /future/ /japan/ /world/ /videos/ /favs/ /saved/ /about/ /
 - 各ページの HTML には、JavaScript を読む前から本文・title・説明・canonical・OGP が入っている
   （ページの中身はテンプレートの表示用 JavaScript を Node で実行して作る。見た目は試作ページと同じ）
 - robots.txt / sitemap.xml / 404.html も作る
@@ -28,7 +28,7 @@ NODE_DUMP = """
 ;(() => {
   const out = {
     home: home(), future: genrePage("future"), g: Object.fromEntries(GKEYS.map(k=>[k, genrePage(k)])), japan: (catFilter="すべて", listPage("jp")),
-    world: (catFilter="すべて", listPage("intl")), videos: videosPage(), about: aboutPage(),
+    world: (catFilter="すべて", listPage("intl")), videos: videosPage(), favs: favsPage(), saved: savedPage(), about: aboutPage(),
     a: {}, v: {}, img: {}, gb: {}
   };
   out.gb[""] = genreBar(""); for (const k of GKEYS) out.gb[k] = genreBar(k);
@@ -38,7 +38,7 @@ NODE_DUMP = """
 })();
 """
 
-NAV = {"home": "/", "future": "/future/", "japan": "/japan/", "world": "/world/", "videos": "/videos/", "about": "/about/"}
+NAV = {"home": "/", "future": "/future/", "japan": "/japan/", "world": "/world/", "videos": "/videos/", "favs": "/favs/", "saved": "/saved/", "about": "/about/"}
 
 
 def prerender(page_html: str) -> dict:
@@ -159,6 +159,11 @@ def build_public(page_html: str, articles: list, videos: list, site: dict, root:
                          og_type=typ, view=rendered[key], nav=nav, gbar=gb["future" if key == "future" else ""],
                          verify=site.get("googleVerification", "") if path == "/" else "", **common))
         sitemap.append((base + path, newest))
+    # いいね・保存：中身は見る人のブラウザ（localStorage）にあるので、ページは空の枠だけ。検索には出さない
+    write("/favs/", page(head, body, title=f"いいね｜{name}", desc=site["description"], url=base + "/favs/",
+                         image=site_img, og_type="website", view=rendered["favs"], nav="favs", gbar=gb[""], noindex=True, **common))
+    write("/saved/", page(head, body, title=f"保存した記事｜{name}", desc=site["description"], url=base + "/saved/",
+                          image=site_img, og_type="website", view=rendered["saved"], nav="saved", gbar=gb[""], noindex=True, **common))
     genres = json.loads((root / "data" / "genres.json").read_text())
     for k, g in genres.items():
         if k == "future":
