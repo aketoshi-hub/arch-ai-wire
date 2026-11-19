@@ -136,6 +136,12 @@ section.blk{padding-block:24px}
 .impact{background:#0E1116;color:#fff;border-radius:10px;padding:16px 18px;margin:24px 0}
 .impact b{display:block;font-family:var(--latin);color:var(--volt);font-size:12px;letter-spacing:.12em;margin-bottom:4px}
 .impact p{margin:0}
+.view{margin:32px 0 8px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--volt);border-radius:10px;padding:18px 20px 8px}
+.view .vk{display:block;font-family:var(--latin);color:var(--volt-ink);font-size:12px;letter-spacing:.12em}
+.art .view .vh{font-size:20px;margin:2px 0 4px;padding:0;border:0}
+.view .vn{font-size:12px;color:var(--muted);margin:0 0 10px}
+.view h3{font-size:18px;line-height:1.5;margin:12px 0 10px;color:var(--ink)}
+.view p{margin:0 0 14px}
 .box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:14px}
 .box dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0}
 .box dt{color:var(--muted)} .box dd{margin:0;overflow-wrap:anywhere}
@@ -281,6 +287,7 @@ function videosPage(){
   <div class="say" style="margin-top:0"><b>海外の動画について</b> 英語がわからない方は、YouTubeの字幕の自動翻訳が便利です。ご利用ください。（動画の「字幕」をオン →「設定（歯車）」→「字幕」→「自動翻訳」→「日本語」）</div>
   ${["intl","jp"].map(r=>{const vs=VIDEOS.filter(v=>v.region===r).sort(byDate); return vs.length?`<h3 class="subh">${r==="jp"?'<span class="tag jp">日本</span>':'<span class="tag intl">海外</span>'}</h3><div class="grid">${vs.map(vidCard).join("")}</div>`:"";}).join("")}</section></div>`;
 }
+function viewHtml(v){ return v?`<section class="view"><span class="vk">ANALYSIS</span><h2 class="vh">編集長の分析</h2><p class="vn">ARCH AI WIRE 編集長・多田朱利の視点で、このニュースを読み解きます。</p>${v.h?`<h3>${v.h}</h3>`:""}${(v.p||[]).map(x=>`<p>${x}</p>`).join("")}</section>`:""; }
 function articlePage(a){
   const rel=ARTICLES.filter(x=>gOf(x)===gOf(a)&&x.id!==a.id).sort(byDate).slice(0,3);
   return `<div class="in"><div class="art">
@@ -290,6 +297,7 @@ function articlePage(a){
   ${a.region==="intl"?`<div class="say"><b>海外の記事を日本語でまとめました。</b> 元の記事は${a.lang}です。正確な内容は元の記事で確認してください。</div>`:''}
   <p class="lead">${a.lead}</p>
   ${a.sections.map(s=>`<h2>${s.h}</h2>${(s.p||[]).map(p=>`<p>${p}</p>`).join("")}${s.list?`<ul>${s.list.map(l=>`<li>${l}</li>`).join("")}</ul>`:''}`).join("")}
+  ${viewHtml(a.view)}
   ${a.impact?`<div class="impact"><b>WHAT CHANGES</b><p>${a.impact}</p></div>`:''}
   <h2>情報源</h2>
   <div class="box"><dl><dt>発信元</dt><dd>${a.srcName}</dd><dt>元の言語</dt><dd>${a.lang}</dd><dt>元の掲載</dt><dd>${a.srcDate}</dd>${a.kind&&KIND[a.kind]?`<dt>記事の種類</dt><dd>${KIND[a.kind]}</dd>`:''}</dl></div>
