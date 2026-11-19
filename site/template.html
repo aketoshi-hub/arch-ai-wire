@@ -287,7 +287,7 @@ function videosPage(){
   <div class="say" style="margin-top:0"><b>海外の動画について</b> 英語がわからない方は、YouTubeの字幕の自動翻訳が便利です。ご利用ください。（動画の「字幕」をオン →「設定（歯車）」→「字幕」→「自動翻訳」→「日本語」）</div>
   ${["intl","jp"].map(r=>{const vs=VIDEOS.filter(v=>v.region===r).sort(byDate); return vs.length?`<h3 class="subh">${r==="jp"?'<span class="tag jp">日本</span>':'<span class="tag intl">海外</span>'}</h3><div class="grid">${vs.map(vidCard).join("")}</div>`:"";}).join("")}</section></div>`;
 }
-function viewHtml(v){ return v?`<section class="view"><span class="vk">ANALYSIS</span><h2 class="vh">編集長の分析</h2><p class="vn">ARCH AI WIRE 編集長・多田朱利の視点で、このニュースを読み解きます。</p>${v.h?`<h3>${v.h}</h3>`:""}${(v.p||[]).map(x=>`<p>${x}</p>`).join("")}</section>`:""; }
+function viewHtml(v){ return v?`<section class="view"><span class="vk">ANALYSIS</span><h2 class="vh">この編集局の見解</h2><p class="vn">ARCH AI WIRE 編集局として、このニュースを読み解きます。</p>${v.h?`<h3>${v.h}</h3>`:""}${(v.p||[]).map(x=>`<p>${x}</p>`).join("")}</section>`:""; }
 function articlePage(a){
   const rel=ARTICLES.filter(x=>gOf(x)===gOf(a)&&x.id!==a.id).sort(byDate).slice(0,3);
   return `<div class="in"><div class="art">
