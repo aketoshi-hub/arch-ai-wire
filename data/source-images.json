@@ -16,7 +16,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.chaos.com/press/veras-ai-architecture-enscape-vray-corona",
   "sourceName": "Chaos（プレスリリース）",
-  "checkedAt": "2026-11-26T22:19:03+00:00"
+  "checkedAt": "2026-11-27T22:17:53+00:00"
  },
  "au2026-forma-will-replace-revit": {
   "ok": true,
@@ -90,7 +90,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.mlit.go.jp/report/press/content/002023661.pdf",
   "sourceName": "国土交通省「建築確認・検査におけるBIMデータ審査の導入に関する基本構想」",
-  "checkedAt": "2026-11-26T22:19:05+00:00"
+  "checkedAt": "2026-11-27T22:17:55+00:00"
  },
  "formas-ai-cartesian-agentic-3d-modeller": {
   "ok": true,
@@ -109,7 +109,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/",
   "sourceName": "Autodesk AEC Tech Drop（Harlan Brumm）",
-  "checkedAt": "2026-11-26T22:19:00+00:00"
+  "checkedAt": "2026-11-27T22:17:51+00:00"
  },
  "ncircle-nvibe-aec-app-builder": {
   "ok": true,
@@ -128,7 +128,7 @@
   "kind": "article",
   "sourcePageUrl": "https://aiproductivity.ai/news/claude-blender-mcp-connector-3d-scenes/",
   "sourceName": "AI Productivity",
-  "checkedAt": "2026-11-26T22:19:01+00:00"
+  "checkedAt": "2026-11-27T22:17:52+00:00"
  },
  "okada-kenma-claude-code-30-systems": {
   "ok": true,
@@ -226,7 +226,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.voxelmatters.com/gpt-6-astra-can-turn-photos-into-3d-models-and-playable-environments/",
   "sourceName": "VoxelMatters（Davide Sher）",
-  "checkedAt": "2026-11-26T22:18:59+00:00"
+  "checkedAt": "2026-11-27T22:17:49+00:00"
  },
  "lCyQ717DuzQ": {
   "ok": true,
@@ -531,7 +531,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.cgchannel.com/?p=180392",
   "sourceName": "CG Channel",
-  "checkedAt": "2026-11-26T22:18:57+00:00"
+  "checkedAt": "2026-11-27T22:17:48+00:00"
  },
  "aec-incumbents-plateau-agentic-pricing": {
   "ok": true,
@@ -719,5 +719,38 @@
   "sourcePageUrl": "https://built.itmedia.co.jp/bt/articles/2611/26/news059.html",
   "sourceName": "BUILT（ITmedia）",
   "checkedAt": "2026-11-26T22:18:12+00:00"
+ },
+ "revizto-mcp-server-bim-data-any-llm": {
+  "ok": true,
+  "imageUrl": "https://architosh.com/wp-content/uploads/2026/08/Revizto-MCP.jpg",
+  "file": "images/src/revizto-mcp-server-bim-data-any-llm.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://architosh.com/2026/08/revizto-adds-platform-connections-with-ai-mcp-integration/",
+  "sourceName": "Architosh",
+  "checkedAt": "2026-11-27T22:17:41+00:00"
+ },
+ "au2026-autodesk-assistant-agentic-orchestrator-2027": {
+  "ok": true,
+  "imageUrl": "https://architosh.com/wp-content/uploads/2026/10/10_Assistant-image-4.jpg",
+  "file": "images/src/au2026-autodesk-assistant-agentic-orchestrator-2027.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://architosh.com/2026/10/au2026-autodesk-shifts-ai-from-chatbots-to-agentic-ecosystems/",
+  "sourceName": "Architosh",
+  "checkedAt": "2026-11-27T22:17:43+00:00"
+ },
+ "nishimatsu-edgelab-forma-takkun-ai-site-knowhow": {
+  "ok": true,
+  "imageUrl": "https://image.itmedia.co.jp/bt/articles/2611/27/cover_news081.jpg",
+  "file": "images/src/nishimatsu-edgelab-forma-takkun-ai-site-knowhow.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://built.itmedia.co.jp/bt/articles/2611/27/news081.html",
+  "sourceName": "BUILT",
+  "checkedAt": "2026-11-27T22:17:46+00:00"
  }
 }
