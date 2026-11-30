@@ -820,15 +820,16 @@
   "checkedAt": "2026-11-29T22:18:00+00:00"
  },
  "autodesk-assistant-revit-what-it-does-well-how-to-check": {
-  "ok": true,
+  "ok": false,
   "imageUrl": "https://www.revit.news/wp-content/uploads/2026/11/cover-hd-category-ai.webp",
-  "file": "images/src/autodesk-assistant-revit-what-it-does-well-how-to-check.jpg",
   "cropped": false,
   "ogCard": true,
   "kind": "article",
   "sourcePageUrl": "https://www.revit.news/2026/11/autodesk-assistant-prompt-to-practice/",
   "sourceName": "revit.news",
-  "checkedAt": "2026-11-30T22:18:30+00:00"
+  "checkedAt": "2026-11-30T22:18:30+00:00",
+  "manualBlock": true,
+  "reason": "revit.newsのAIカテゴリ共通カバー画像で記事固有ではない"
  },
  "aec-pilot-revit-ai-chat-mcp-nine-autodesk-apps": {
   "ok": true,
