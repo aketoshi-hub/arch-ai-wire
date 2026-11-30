@@ -16,7 +16,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.chaos.com/press/veras-ai-architecture-enscape-vray-corona",
   "sourceName": "Chaos（プレスリリース）",
-  "checkedAt": "2026-11-29T22:18:06+00:00"
+  "checkedAt": "2026-11-30T22:18:50+00:00"
  },
  "au2026-forma-will-replace-revit": {
   "ok": true,
@@ -90,7 +90,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.mlit.go.jp/report/press/content/002023661.pdf",
   "sourceName": "国土交通省「建築確認・検査におけるBIMデータ審査の導入に関する基本構想」",
-  "checkedAt": "2026-11-29T22:18:08+00:00"
+  "checkedAt": "2026-11-30T22:18:51+00:00"
  },
  "formas-ai-cartesian-agentic-3d-modeller": {
   "ok": true,
@@ -109,7 +109,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/",
   "sourceName": "Autodesk AEC Tech Drop（Harlan Brumm）",
-  "checkedAt": "2026-11-29T22:18:04+00:00"
+  "checkedAt": "2026-11-30T22:18:47+00:00"
  },
  "ncircle-nvibe-aec-app-builder": {
   "ok": true,
@@ -128,7 +128,7 @@
   "kind": "article",
   "sourcePageUrl": "https://aiproductivity.ai/news/claude-blender-mcp-connector-3d-scenes/",
   "sourceName": "AI Productivity",
-  "checkedAt": "2026-11-29T22:18:05+00:00"
+  "checkedAt": "2026-11-30T22:18:48+00:00"
  },
  "okada-kenma-claude-code-30-systems": {
   "ok": true,
@@ -226,7 +226,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.voxelmatters.com/gpt-6-astra-can-turn-photos-into-3d-models-and-playable-environments/",
   "sourceName": "VoxelMatters（Davide Sher）",
-  "checkedAt": "2026-11-29T22:18:03+00:00"
+  "checkedAt": "2026-11-30T22:18:46+00:00"
  },
  "lCyQ717DuzQ": {
   "ok": true,
@@ -531,7 +531,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.cgchannel.com/?p=180392",
   "sourceName": "CG Channel",
-  "checkedAt": "2026-11-29T22:18:01+00:00"
+  "checkedAt": "2026-11-30T22:18:44+00:00"
  },
  "aec-incumbents-plateau-agentic-pricing": {
   "ok": true,
@@ -787,20 +787,26 @@
   "checkedAt": "2026-11-28T22:18:13+00:00"
  },
  "raya-revit-plugin-cloud-ai-render-video": {
-  "ok": false,
-  "reason": "使える画像が見つからない",
+  "ok": true,
+  "imageUrl": "https://www.revit.news/wp-content/uploads/2026/11/cover-c-raya-revit-ai-rendering.webp",
+  "file": "images/src/raya-revit-plugin-cloud-ai-render-video.jpg",
+  "cropped": false,
+  "ogCard": true,
   "kind": "article",
   "sourcePageUrl": "https://www.revit.news/2026/11/raya-revit-ai-rendering/",
   "sourceName": "revit.news",
-  "checkedAt": "2026-11-29T22:17:56+00:00"
+  "checkedAt": "2026-11-30T22:18:38+00:00"
  },
  "model-mcp-free-open-source-revit-claude-79-tools": {
-  "ok": false,
-  "reason": "使える画像が見つからない",
+  "ok": true,
+  "imageUrl": "https://www.revit.news/wp-content/uploads/2026/11/cover-3.jpg",
+  "file": "images/src/model-mcp-free-open-source-revit-claude-79-tools.jpg",
+  "cropped": false,
+  "ogCard": true,
   "kind": "article",
   "sourcePageUrl": "https://www.revit.news/2026/11/tool-of-the-day-model-mcp/",
   "sourceName": "revit.news",
-  "checkedAt": "2026-11-29T22:17:57+00:00"
+  "checkedAt": "2026-11-30T22:18:40+00:00"
  },
  "kencopa-ai-ekoutei-drawing-powerpoint": {
   "ok": true,
@@ -812,5 +818,38 @@
   "sourcePageUrl": "https://built.itmedia.co.jp/bt/articles/2611/25/news071.html",
   "sourceName": "BUILT",
   "checkedAt": "2026-11-29T22:18:00+00:00"
+ },
+ "autodesk-assistant-revit-what-it-does-well-how-to-check": {
+  "ok": true,
+  "imageUrl": "https://www.revit.news/wp-content/uploads/2026/11/cover-hd-category-ai.webp",
+  "file": "images/src/autodesk-assistant-revit-what-it-does-well-how-to-check.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://www.revit.news/2026/11/autodesk-assistant-prompt-to-practice/",
+  "sourceName": "revit.news",
+  "checkedAt": "2026-11-30T22:18:30+00:00"
+ },
+ "aec-pilot-revit-ai-chat-mcp-nine-autodesk-apps": {
+  "ok": true,
+  "imageUrl": "https://www.revit.news/wp-content/uploads/2026/11/cover-c-aec-pilot-revit-ai-mcp.webp",
+  "file": "images/src/aec-pilot-revit-ai-chat-mcp-nine-autodesk-apps.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://www.revit.news/2026/11/aec-pilot-revit-ai-mcp/",
+  "sourceName": "revit.news",
+  "checkedAt": "2026-11-30T22:18:32+00:00"
+ },
+ "andpad-housing-management-ai-agents": {
+  "ok": true,
+  "imageUrl": "https://image.itmedia.co.jp/bt/articles/2611/26/cover_news069.jpg",
+  "file": "images/src/andpad-housing-management-ai-agents.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://built.itmedia.co.jp/bt/articles/2611/26/news069.html",
+  "sourceName": "BUILT",
+  "checkedAt": "2026-11-30T22:18:35+00:00"
  }
 }
