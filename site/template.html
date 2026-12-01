@@ -195,6 +195,7 @@ footer .logo{font-size:18px}
     <a href="#videos" data-r="videos">動画</a>
     <a href="#favs" data-r="favs">★ いいね</a>
     <a href="#saved" data-r="saved">保存した記事</a>
+    <a href="#tools" data-r="tools">AIツール地図</a>
     <a href="#about" data-r="about">このサイトについて</a>
   </nav>
 </div></header>
@@ -446,6 +447,18 @@ function contactHtml(){
   const href=/^https?:/.test(c)?c:"mailto:"+c;
   return `<a href="${esc(href)}">${esc(c.replace(/^mailto:/,""))}</a>`;
 }
+function toolsPage(){
+  const byId=Object.fromEntries(ARTICLES.map(a=>[a.id,a]));
+  const n=TOOLS.reduce((s,c)=>s+c.items.length,0);
+  return `<div class="in"><div class="art" style="max-width:none">
+  <div class="crumb"><a href="${H("home")}">ホーム</a> › AIツール地図</div>
+  <h1>建築AIツール地図</h1>
+  <p class="lead">建築CG・設計・BIMの仕事で、いま使えるAIの道具を用途別に並べました。${n}の道具を、このサイトで取り上げた記事とつないでいます。新しい道具を記事にするたびに、この地図も書き足していきます。</p>
+  <div class="chips">${TOOLS.map(c=>`<a class="chip" href="#t-${c.key}">${c.name}（${c.items.length}）</a>`).join("")}</div>
+  ${TOOLS.map(c=>`<h2 id="t-${c.key}">${c.name}</h2><p>${c.desc}</p><div class="box"><dl>${c.items.map(([name,what,id])=>{const a=byId[id];return `<dt>${a?`<a href="${H("a-"+id)}">${esc(name)}</a>`:esc(name)}</dt><dd>${esc(what)}${a?`<span style="color:var(--muted);font-size:12px"> ・ ${fmt(a.date)}</span>`:""}</dd>`;}).join("")}</dl></div>`).join("")}
+  <p style="font-size:13px;color:var(--muted);margin-top:20px">価格や提供状況は変わります。導入の前に、各社の公式情報で確かめてください。掲載してほしい道具の情報は、このサイトについてのお問い合わせ先へ。</p>
+  </div></div>`;
+}
 function aboutPage(){
   return `<div class="in"><div class="art"><h1>このサイトについて</h1>
   <p class="lead">AIで、建築のつくり方と見せ方は変わった。ARCH AI WIRE は、その先を読むためのサイトです。昔ながらのモデリングやレンダリングの手順は載せません。何が変わり、次に何が来るのかだけを、海外と日本から日本語で届けます。</p>
@@ -479,6 +492,7 @@ function route(first){
   else if(h==="videos") html=videosPage();
   else if(h==="favs") html=favsPage();
   else if(h==="saved") html=savedPage();
+  else if(h==="tools") html=toolsPage();
   else if(h==="about") html=aboutPage();
   else {html=home(); r="home";}
   document.getElementById("view").innerHTML=html;
