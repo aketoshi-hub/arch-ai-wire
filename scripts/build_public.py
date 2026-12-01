@@ -28,7 +28,7 @@ NODE_DUMP = """
 ;(() => {
   const out = {
     home: home(), future: genrePage("future"), g: Object.fromEntries(GKEYS.map(k=>[k, genrePage(k)])), japan: (catFilter="すべて", listPage("jp")),
-    world: (catFilter="すべて", listPage("intl")), videos: videosPage(), favs: favsPage(), saved: savedPage(), about: aboutPage(),
+    world: (catFilter="すべて", listPage("intl")), videos: videosPage(), favs: favsPage(), saved: savedPage(), about: aboutPage(), tools: toolsPage(),
     a: {}, v: {}, img: {}, gb: {}
   };
   out.gb[""] = genreBar(""); for (const k of GKEYS) out.gb[k] = genreBar(k);
@@ -38,7 +38,7 @@ NODE_DUMP = """
 })();
 """
 
-NAV = {"home": "/", "future": "/future/", "japan": "/japan/", "world": "/world/", "videos": "/videos/", "favs": "/favs/", "saved": "/saved/", "about": "/about/"}
+NAV = {"tools": "/tools/", "home": "/", "future": "/future/", "japan": "/japan/", "world": "/world/", "videos": "/videos/", "favs": "/favs/", "saved": "/saved/", "about": "/about/"}
 
 
 def prerender(page_html: str) -> dict:
@@ -174,6 +174,7 @@ def build_public(page_html: str, articles: list, videos: list, site: dict, root:
         ("/japan/", "japan", f"日本の記事｜{name}", "日本の建築×AIの新サービス・企業の動き・行政の動き。", "website", "japan"),
         ("/world/", "world", f"海外の記事｜{name}", "海外の建築×AIの最新情報を、日本語の記事にまとめています。", "website", "world"),
         ("/videos/", "videos", f"動画｜{name}", "AIで変わる建築の今が見える動画。", "website", "videos"),
+        ("/tools/", "tools", f"建築AIツール地図｜{name}", "建築CG・設計・BIMで使えるAIの道具を、AIレンダリング、BIM、図面チェック、積算・工程、MCP、社内ツール自作の用途別にまとめた地図。", "website", "tools"),
         ("/about/", "about", f"このサイトについて｜{name}", f"{name}の考え方、ジャンル、運営者とお問い合わせ先。", "website", "about"),
     ]
     sitemap = []

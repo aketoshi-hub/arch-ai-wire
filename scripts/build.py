@@ -83,6 +83,7 @@ def main() -> None:
         f"const KIND = {json.dumps(kinds, ensure_ascii=False)};\n"
         f"const ARTICLES = {json.dumps(articles, ensure_ascii=False)};\n"
         f"const VIDEOS = {json.dumps(videos, ensure_ascii=False)};\n"
+        f"const TOOLS = {json.dumps(json.loads((ROOT / 'data' / 'tools.json').read_text()), ensure_ascii=False)};\n"
     )
     out = (ROOT / "site" / "template.html").read_text().replace("/*__DATA__*/", data)
     out = fill_site(out, site)
