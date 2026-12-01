@@ -1,0 +1,51 @@
+[
+ {"key":"render","name":"AIレンダリング・ビジュアライゼーション","desc":"モデルや下絵から、AIが短時間で見せる絵や動画をつくる道具。","items":[
+  ["Veras（Chaos）","Enscape・V-Ray・Coronaの全プランに標準搭載。レンダラーの中から呼び出せる","chaos-veras-included-all-renderers"],
+  ["Enscape 4.22","Veras 2.0を別窓なしで使えるリアルタイムレンダラー","enscape-4-22-veras-ai-inside"],
+  ["Raya","Revitの3Dビューから約1分でフォトリアル、部分修正と動画も","raya-revit-plugin-cloud-ai-render-video"],
+  ["V-Ray Collection","MCPとAIアシスタント。外のAIからV-Rayを動かせる","chaos-vray-collection-mcp-ai-update"],
+  ["Rayon V4","平面図から90秒で3Dの建物、AIレンダリング付きのインテリアCAD","rayon-v4-3d-agent-ai-render"]]},
+ {"key":"bim","name":"AIでBIMを組む・BIMの中のAI","desc":"言葉・スケッチ・2D図面からBIMを立ち上げる道具と、BIMソフトに入ったAI。","items":[
+  ["Autodesk Assistant（Revit）","Revitの中の公式AI。得意な6つの仕事と確かめ方","autodesk-assistant-revit-what-it-does-well-how-to-check"],
+  ["Archicad（AI前提の上位プラン）","MCPサーバーとAI Spacesで基準書や法規をモデルに当てる","archicad-max-mcp-ai-spaces-ocp-claude"],
+  ["Snaptrude Agent","敷地からLoD 400と図面一式まで、AIが計画を出して人が承認","snaptrude-agent-massing-to-lod400"],
+  ["Qonic AI","BIMモデルの中で、言葉だけで探して直す","qonic-ai-agents-inside-bim-mcp"],
+  ["Nemetschek Creator","条件を満たす案をAIが並べる、AI前提の設計基盤","nemetschek-creator-intent-based-agentic-bim"],
+  ["Allplan Max","構造設計ソフト群にAIが横串、MCPで外のエージェントとも","allplan-max-2027-engineering-ai"],
+  ["Motif × BHoM","AIが意図を読み、計算は決まった手順で回す構造BIM","motif-buro-happold-bhom-agent-native-bim"],
+  ["Pliera","写真1枚からパラメトリックな窓をつくるブラウザBIM","pliera-neobim-browser-bim-ai"],
+  ["KIWARI（ACIMUS）","手書きスケッチや建物写真からBIMモデル","acimus-kiwari-bim-from-sketch"],
+  ["国産建設AI（KKG）","2D図面からIFCのBIMと見積書","kkg-domestic-construction-ai-2d-to-bim-estimate"],
+  ["Ishigaki-BIM（ONESTRUCTION）","要件と図面から国産AIがBIMを組む（β）","onestruction-ishigaki-bim-beta"],
+  ["Scan2BIM（skyACE）","スマホで現況スキャン、AIがレイアウトを3案","skyace-vinacad-scan2bim-ai-layout"]]},
+ {"key":"check","name":"図面チェック・法規・品質管理","desc":"図面やモデルの不備・食い違い・法規違反をAIが見つけ、直すところまで進む道具。","items":[
+  ["Nomic","指摘だけでなく作図も。RevitとAutoCADの中に入る","nomic-ai-agent-cad-drafting-revit-autocad"],
+  ["Pirros QMS／Mira","Revitモデルの中で不備を見つけ、AIエージェントが直す","pirros-qms-mira-agent-fixes-revit"],
+  ["Kestrel Labs","Formaとつながり、法規チェックをブラウザの3Dで","kestrel-labs-forma-code-check-3d-portal"],
+  ["Archiboost","図面チェックから「変更がどこに響くか」へ","archiboost-62m-document-check-connected-model"],
+  ["建築図面照合AI（フィーチャ）","意匠・構造・設備の食い違いを洗い出す","feature-drawing-crosscheck-ai"]]},
+ {"key":"estimate","name":"積算・見積・工程","desc":"図面から数量と金額を拾い、工程表を描くAI。","items":[
+  ["CRASFL（LIXIL）","図面から部屋と建材を拾うAI見積、積算40分を15分へ","lixil-crasfl-ai-estimate"],
+  ["建築知能 住宅積算AI","図面PDFから3〜5分で木造住宅の積算明細","kenchiku-chino-house-estimate-ai-beta"],
+  ["Kencopa工程AIエージェント","自社の歩掛を学んで工程表、絵工程もパワポで","kencopa-ai-ekoutei-drawing-powerpoint"],
+  ["BIM LENS（direct）","IFCから概算と工程表","lisb-direct-genba-os-bim-lens-cost-schedule"],
+  ["ANDPAD 住宅経営AI","現場写真と工程表から粗利の落ち込みを先に見つける","andpad-housing-management-ai-agents"]]},
+ {"key":"mcp","name":"MCP：使い慣れたAIで設計ソフトを動かす","desc":"ClaudeやChatGPTから、Revit・Rhino・3ds Max・Blenderなどを直接操作するつなぎ口。","items":[
+  ["Revit Public MCP Server（Autodesk公式）","Claudeがモデルを直接読んで、言葉で答える","revit-public-mcp-server-ask-in-words"],
+  ["Model MCP","無料・オープンソース、79の道具でRevitを読んで直す","model-mcp-free-open-source-revit-claude-79-tools"],
+  ["AEC Pilot","AIチャットとMCPでAutodeskの9つのソフトを開く","aec-pilot-revit-ai-chat-mcp-nine-autodesk-apps"],
+  ["RhinoMCP／RhinoAI","Rhino 9の公式AI連携、Grasshopperも組む","rhino-9-release-rhinoai-mcp"],
+  ["3ds Max 2027.3","公式AIとMCP、Gaussian Splat表示","3ds-max-2027-3-assistant-mcp-4dgs"],
+  ["Max Ultra MCP","ChatGPT・Codex・Claude Codeが開いている3ds Maxを動かす（無料）","max-ultra-mcp-3ds-max-ai-agents"],
+  ["Cinema 4D MCP（Maxon）","本体に内蔵、AIの操作はUndoと記録に残る","maxon-cinema-4d-mcp-server"],
+  ["Blender MCP","つなぎ方の日本語ガイド","blender-mcp-setup-guide-jp"],
+  ["Claude 公式コネクタ","Blender・Adobe・Fusion・SketchUpなど9つの制作ソフト","claude-nine-creative-connectors"],
+  ["Revizto MCP","BIM調整ソフトの中身に、使い慣れたAIから聞ける","revizto-mcp-server-bim-data-any-llm"],
+  ["Autom8Labs MCPスキル","建設向けのスキル22本を無料公開","autom8labs-mcp-skills-aec"]]},
+ {"key":"diy","name":"社内ツールをAIで自作する","desc":"プログラマーでなくても、AIで業務アプリや道具をつくる実例と道具。","items":[
+  ["Claude Code（町工場の30本）","外注なら1億円の業務システムを30万円で","okada-kenma-claude-code-30-systems"],
+  ["Claude Code（社長の13本）","エンジニアではない社長が1か月で社内アプリ13本","gourica-ceo-claude-code-13-apps"],
+  ["nVibe（nCircle Tech）","話すだけで建設向けアプリができる","ncircle-nvibe-aec-app-builder"],
+  ["自作アプリの線引き（AMC Bridge）","AIで作った社内ツールは誰が責任を持つか","amc-bridge-vibe-coded-tools-governance"],
+  ["Ishigaki-AEC","建設専門の日本語AI、9B版は無料・APIはOpenAI互換","onestruction-ishigaki-aec-api"]]}
+]
