@@ -17,7 +17,8 @@
   ["KIWARI（ACIMUS）","手書きスケッチや建物写真からBIMモデル","acimus-kiwari-bim-from-sketch"],
   ["国産建設AI（KKG）","2D図面からIFCのBIMと見積書","kkg-domestic-construction-ai-2d-to-bim-estimate"],
   ["Ishigaki-BIM（ONESTRUCTION）","要件と図面から国産AIがBIMを組む（β）","onestruction-ishigaki-bim-beta"],
-  ["Scan2BIM（skyACE）","スマホで現況スキャン、AIがレイアウトを3案","skyace-vinacad-scan2bim-ai-layout"]]},
+  ["Scan2BIM（skyACE）","スマホで現況スキャン、AIがレイアウトを3案","skyace-vinacad-scan2bim-ai-layout"],
+  ["Loopi（EDC Tech）","Revit 2026/2027に英語で頼む。50要素超の変更は先に確認","loopi-revit-plain-english-ai-assistant"]]},
  {"key":"check","name":"図面チェック・法規・品質管理","desc":"図面やモデルの不備・食い違い・法規違反をAIが見つけ、直すところまで進む道具。","items":[
   ["Nomic","指摘だけでなく作図も。RevitとAutoCADの中に入る","nomic-ai-agent-cad-drafting-revit-autocad"],
   ["Pirros QMS／Mira","Revitモデルの中で不備を見つけ、AIエージェントが直す","pirros-qms-mira-agent-fixes-revit"],
@@ -47,5 +48,6 @@
   ["Claude Code（社長の13本）","エンジニアではない社長が1か月で社内アプリ13本","gourica-ceo-claude-code-13-apps"],
   ["nVibe（nCircle Tech）","話すだけで建設向けアプリができる","ncircle-nvibe-aec-app-builder"],
   ["自作アプリの線引き（AMC Bridge）","AIで作った社内ツールは誰が責任を持つか","amc-bridge-vibe-coded-tools-governance"],
-  ["Ishigaki-AEC","建設専門の日本語AI、9B版は無料・APIはOpenAI互換","onestruction-ishigaki-aec-api"]]}
+  ["Ishigaki-AEC","建設専門の日本語AI、9B版は無料・APIはOpenAI互換","onestruction-ishigaki-aec-api"],
+  ["ShadowGrid（Black Grid）","AIに書かせたPythonの道具をRevitのリボンで使い回す。A$249","shadowgrid-revit-ai-written-python-tools"]]}
 ]
