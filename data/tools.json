@@ -1,11 +1,13 @@
 [
  {"key":"render","name":"AIレンダリング・ビジュアライゼーション","desc":"モデルや下絵から、AIが短時間で見せる絵や動画をつくる道具。","items":[
+  ["おうちメーカー by SUUMO","好きな画像を選ぶと注文住宅の外観・内観・間取りを約3分で（iOS）","suumo-ouchi-maker-nano-banana-2-home-plan-ai"],
   ["Veras（Chaos）","Enscape・V-Ray・Coronaの全プランに標準搭載。レンダラーの中から呼び出せる","chaos-veras-included-all-renderers"],
   ["Enscape 4.22","Veras 2.0を別窓なしで使えるリアルタイムレンダラー","enscape-4-22-veras-ai-inside"],
   ["Raya","Revitの3Dビューから約1分でフォトリアル、部分修正と動画も","raya-revit-plugin-cloud-ai-render-video"],
   ["V-Ray Collection","MCPとAIアシスタント。外のAIからV-Rayを動かせる","chaos-vray-collection-mcp-ai-update"],
   ["Rayon V4","平面図から90秒で3Dの建物、AIレンダリング付きのインテリアCAD","rayon-v4-3d-agent-ai-render"]]},
  {"key":"bim","name":"AIでBIMを組む・BIMの中のAI","desc":"言葉・スケッチ・2D図面からBIMを立ち上げる道具と、BIMソフトに入ったAI。","items":[
+  ["Arkio 3.0","スケッチや平面図からブラウザでAIが3Dのボリューム案を組む","arkio-3-browser-ai-design-agent-mcp"],
   ["Autodesk Assistant（Revit）","Revitの中の公式AI。得意な6つの仕事と確かめ方","autodesk-assistant-revit-what-it-does-well-how-to-check"],
   ["Archicad（AI前提の上位プラン）","MCPサーバーとAI Spacesで基準書や法規をモデルに当てる","archicad-max-mcp-ai-spaces-ocp-claude"],
   ["Snaptrude Agent","敷地からLoD 400と図面一式まで、AIが計画を出して人が承認","snaptrude-agent-massing-to-lod400"],
@@ -32,6 +34,7 @@
   ["BIM LENS（direct）","IFCから概算と工程表","lisb-direct-genba-os-bim-lens-cost-schedule"],
   ["ANDPAD 住宅経営AI","現場写真と工程表から粗利の落ち込みを先に見つける","andpad-housing-management-ai-agents"]]},
  {"key":"mcp","name":"MCP：使い慣れたAIで設計ソフトを動かす","desc":"ClaudeやChatGPTから、Revit・Rhino・3ds Max・Blenderなどを直接操作するつなぎ口。","items":[
+  ["Aircad","ブラウザCADの中のAIエージェント。MCPで外のAIからも図面を動かせる","aircad-browser-cad-ai-agent-ask-mcp"],
   ["Revit Public MCP Server（Autodesk公式）","Claudeがモデルを直接読んで、言葉で答える","revit-public-mcp-server-ask-in-words"],
   ["Model MCP","無料・オープンソース、79の道具でRevitを読んで直す","model-mcp-free-open-source-revit-claude-79-tools"],
   ["AEC Pilot","AIチャットとMCPでAutodeskの9つのソフトを開く","aec-pilot-revit-ai-chat-mcp-nine-autodesk-apps"],
