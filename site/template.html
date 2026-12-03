@@ -163,6 +163,10 @@ section.blk{padding-block:24px}
 .art ul{padding-left:1.2em}
 .art li{margin:4px 0}
 .impact{background:#0E1116;color:#fff;border-radius:10px;padding:16px 18px;margin:24px 0}
+.cta{border:2px solid var(--accent);border-radius:12px;padding:18px 20px;margin:28px 0;background:var(--surface)}
+.cta b.k{display:block;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:6px}
+.cta p{margin:4px 0}
+.cta .btn{margin-top:12px}
 .impact b{display:block;font-family:var(--latin);color:var(--volt);font-size:12px;letter-spacing:.12em;margin-bottom:4px}
 .impact p{margin:0}
 .view{margin:32px 0 8px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--volt);border-radius:10px;padding:18px 20px 8px}
@@ -196,6 +200,7 @@ footer .logo{font-size:18px}
     <a href="#favs" data-r="favs">★ いいね</a>
     <a href="#saved" data-r="saved">保存した記事</a>
     <a href="#tools" data-r="tools">AIツール地図</a>
+    <a href="#work" data-r="work">制作のご相談</a>
     <a href="#about" data-r="about">このサイトについて</a>
   </nav>
 </div></header>
@@ -420,6 +425,7 @@ function articlePage(a){
   ${a.sections.map(s=>`<h2>${s.h}</h2>${(s.p||[]).map(p=>`<p>${p}</p>`).join("")}${s.list?`<ul>${s.list.map(l=>`<li>${l}</li>`).join("")}</ul>`:''}`).join("")}
   ${viewHtml(a.view)}
   ${a.impact?`<div class="impact"><b>WHAT CHANGES</b><p>${a.impact}</p></div>`:''}
+  ${workCta()}
   <h2>情報源</h2>
   <div class="box"><dl><dt>発信元</dt><dd>${a.srcName}</dd><dt>元の言語</dt><dd>${a.lang}</dd><dt>元の掲載</dt><dd>${a.srcDate}</dd>${a.kind&&KIND[a.kind]?`<dt>記事の種類</dt><dd>${KIND[a.kind]}</dd>`:''}</dl></div>
   <a class="btn" href="${esc(a.src)}" target="_blank" rel="noopener">元の記事を読む ↗</a>
@@ -459,6 +465,34 @@ function toolsPage(){
   <p style="font-size:13px;color:var(--muted);margin-top:20px">価格や提供状況は変わります。導入の前に、各社の公式情報で確かめてください。掲載してほしい道具の情報は、このサイトについてのお問い合わせ先へ。</p>
   </div></div>`;
 }
+function workMail(){
+  const c=(SITE.contact||"").replace(/^mailto:/,"");
+  const sub=encodeURIComponent("【ARCH AI WIRE】制作・AI活用のご相談");
+  const body=encodeURIComponent("会社名：\nお名前：\nご相談の種類（建築CG・動画／AIビジュアライズ／AI活用の相談／その他）：\n物件や用途：\nご希望の納期：\nご予算の目安（未定でも可）：\n内容：\n");
+  return `mailto:${c}?subject=${sub}&body=${body}`;
+}
+function workCta(){
+  return `<div class="cta"><b class="k">FOR YOUR PROJECT</b><p><b>この技術を、自分の案件で使いたい。</b></p><p>ARCH AI WIRE を運営する未来エージェンシーのCG/AI部門が、建築CG・動画とAIを組み合わせた制作を受けています。読んで終わりにせず、次の物件で試してください。</p><a class="btn" href="${H("work")}">制作のご相談はこちら →</a></div>`;
+}
+function workPage(){
+  return `<div class="in"><div class="art">
+  <div class="crumb"><a href="${H("home")}">ホーム</a> › 制作のご相談</div>
+  <h1>建築CG・AI制作のご相談</h1>
+  <p class="lead">このサイトで追いかけている建築×AIの技術を、実際の案件で使う。それを請け負っているのが、運営元の未来エージェンシー株式会社 CG/AI部門です。手描きパースの時代から30年近く建築CGをつくってきたチームが、AIを道具に加えて仕事をしています。</p>
+  <h2>お受けしていること</h2>
+  <div class="box"><dl>
+  <dt>建築CGパース・動画</dt><dd>外観・内観のパース、ウォークスルー動画。設計段階から販売用まで。</dd>
+  <dt>AIを使ったビジュアライズ</dt><dd>スケッチや簡単なモデルからのイメージ展開、案の出し分け、短い納期での見せ方づくり。</dd>
+  <dt>AI活用のご相談</dt><dd>設計事務所・工務店・デベロッパーで、CGとAIをどう仕事に入れるかのご相談。</dd>
+  </dl></div>
+  <h2>ご相談の流れ</h2>
+  <ol><li>下のボタンからメールで、物件や用途、ご希望の納期をお知らせください（ひな形が入ります）</li><li>内容を確認し、進め方とお見積もりをご連絡します</li><li>ご納得いただいてから制作に入ります</li></ol>
+  <a class="btn" href="${esc(workMail())}">メールで相談する →</a>
+  <p style="font-size:13px;color:var(--muted);margin-top:16px">メールが開かない場合は ${contactHtml()} へ直接お送りください。</p>
+  <h2>運営</h2>
+  <div class="box"><dl><dt>会社</dt><dd>${esc(SITE.operator)}（CG/AI部門）</dd><dt>代表</dt><dd>多田朱利</dd></dl></div>
+  </div></div>`;
+}
 function aboutPage(){
   return `<div class="in"><div class="art"><h1>このサイトについて</h1>
   <p class="lead">AIで、建築のつくり方と見せ方は変わった。ARCH AI WIRE は、その先を読むためのサイトです。昔ながらのモデリングやレンダリングの手順は載せません。何が変わり、次に何が来るのかだけを、海外と日本から日本語で届けます。</p>
@@ -494,6 +528,7 @@ function route(first){
   else if(h==="saved") html=savedPage();
   else if(h==="tools") html=toolsPage();
   else if(h==="about") html=aboutPage();
+  else if(h==="work") html=workPage();
   else {html=home(); r="home";}
   document.getElementById("view").innerHTML=html;
   const gb=document.getElementById("gbar"); if(gb){ const ag=h.startsWith("a-")?ARTICLES.find(x=>x.id===h.slice(2)):null; gb.innerHTML=genreBar(h==="future"?"future":h.startsWith("g-")?h.slice(2):ag?gOf(ag):""); }
