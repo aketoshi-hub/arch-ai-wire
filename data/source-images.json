@@ -931,15 +931,16 @@
   "checkedAt": "2026-12-03T22:17:20+00:00"
  },
  "automep-chatgpt-claude-dwg-revit-plain-english-edits": {
-  "ok": true,
+  "ok": false,
   "imageUrl": "https://www.revit.news/wp-content/uploads/2026/11/cover-hd-category-ai.webp",
-  "file": "images/src/automep-chatgpt-claude-dwg-revit-plain-english-edits.jpg",
   "cropped": false,
   "ogCard": true,
   "kind": "article",
   "sourcePageUrl": "https://www.revit.news/2026/12/automep-chatgpt-claude/",
   "sourceName": "revit.news",
-  "checkedAt": "2026-12-03T22:17:22+00:00"
+  "checkedAt": "2026-12-03T22:17:22+00:00",
+  "manualBlock": true,
+  "reason": "revit.news のAIカテゴリ共通カバーで記事固有の画像ではない"
  },
  "mitsubishi-jisho-home-andpad-9000-manuals-ai-search": {
   "ok": true,
