@@ -965,15 +965,16 @@
   "checkedAt": "2026-12-04T22:17:33+00:00"
  },
  "autodesk-assistant-revit-generally-available-cannot-disable": {
-  "ok": true,
+  "ok": false,
   "imageUrl": "https://www.revit.news/wp-content/uploads/2026/11/cover-hd-category-ai.webp",
-  "file": "images/src/autodesk-assistant-revit-generally-available-cannot-disable.jpg",
   "cropped": false,
   "ogCard": true,
   "kind": "article",
   "sourcePageUrl": "https://www.revit.news/2026/12/autodesk-assistant-generally-available/",
   "sourceName": "revit.news",
-  "checkedAt": "2026-12-04T22:17:34+00:00"
+  "checkedAt": "2026-12-04T22:17:34+00:00",
+  "manualBlock": true,
+  "reason": "revit.news のAIカテゴリ共通カバーで記事固有の画像ではない"
  },
  "frenz-bim-studio-revit-hand-sketch-to-41-sheets-claude-mcp": {
   "ok": true,
