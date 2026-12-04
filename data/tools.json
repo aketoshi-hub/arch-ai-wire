@@ -7,6 +7,7 @@
   ["V-Ray Collection","MCPとAIアシスタント。外のAIからV-Rayを動かせる","chaos-vray-collection-mcp-ai-update"],
   ["Rayon V4","平面図から90秒で3Dの建物、AIレンダリング付きのインテリアCAD","rayon-v4-3d-agent-ai-render"]]},
  {"key":"bim","name":"AIでBIMを組む・BIMの中のAI","desc":"言葉・スケッチ・2D図面からBIMを立ち上げる道具と、BIMソフトに入ったAI。","items":[
+  ["BIMスタジオ Revit版（FRENZ）","手描きプランから法規・構造チェックを経てRevitの図面41枚（壁式RC、検証中）","frenz-bim-studio-revit-hand-sketch-to-41-sheets-claude-mcp"],
   ["Arkio 3.0","スケッチや平面図からブラウザでAIが3Dのボリューム案を組む","arkio-3-browser-ai-design-agent-mcp"],
   ["Autodesk Assistant（Revit）","Revitの中の公式AI。得意な6つの仕事と確かめ方","autodesk-assistant-revit-what-it-does-well-how-to-check"],
   ["Archicad（AI前提の上位プラン）","MCPサーバーとAI Spacesで基準書や法規をモデルに当てる","archicad-max-mcp-ai-spaces-ocp-claude"],
