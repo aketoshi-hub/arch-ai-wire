@@ -7,6 +7,7 @@
   ["V-Ray Collection","MCPとAIアシスタント。外のAIからV-Rayを動かせる","chaos-vray-collection-mcp-ai-update"],
   ["Rayon V4","平面図から90秒で3Dの建物、AIレンダリング付きのインテリアCAD","rayon-v4-3d-agent-ai-render"]]},
  {"key":"bim","name":"AIでBIMを組む・BIMの中のAI","desc":"言葉・スケッチ・2D図面からBIMを立ち上げる道具と、BIMソフトに入ったAI。","items":[
+  ["JustAsk","Revitの中のAIエージェント。段取りを見せてから元に戻せる形で実行（月29ドル〜、無料枠あり）","justask-revit-ai-agent-117-tools-plan-before-change"],
   ["BIMスタジオ Revit版（FRENZ）","手描きプランから法規・構造チェックを経てRevitの図面41枚（壁式RC、検証中）","frenz-bim-studio-revit-hand-sketch-to-41-sheets-claude-mcp"],
   ["Arkio 3.0","スケッチや平面図からブラウザでAIが3Dのボリューム案を組む","arkio-3-browser-ai-design-agent-mcp"],
   ["Autodesk Assistant（Revit）","Revitの中の公式AI。得意な6つの仕事と確かめ方","autodesk-assistant-revit-what-it-does-well-how-to-check"],
@@ -29,12 +30,14 @@
   ["Archiboost","図面チェックから「変更がどこに響くか」へ","archiboost-62m-document-check-connected-model"],
   ["建築図面照合AI（フィーチャ）","意匠・構造・設備の食い違いを洗い出す","feature-drawing-crosscheck-ai"]]},
  {"key":"estimate","name":"積算・見積・工程","desc":"図面から数量と金額を拾い、工程表を描くAI。","items":[
+  ["Contex（ONESTRUCTION）","図面から数量拾いと3Dモデル、見積比較から発注まで（試行中）","onestruction-contex-drawings-to-quantities-3d-model-quotes"],
   ["CRASFL（LIXIL）","図面から部屋と建材を拾うAI見積、積算40分を15分へ","lixil-crasfl-ai-estimate"],
   ["建築知能 住宅積算AI","図面PDFから3〜5分で木造住宅の積算明細","kenchiku-chino-house-estimate-ai-beta"],
   ["Kencopa工程AIエージェント","自社の歩掛を学んで工程表、絵工程もパワポで","kencopa-ai-ekoutei-drawing-powerpoint"],
   ["BIM LENS（direct）","IFCから概算と工程表","lisb-direct-genba-os-bim-lens-cost-schedule"],
   ["ANDPAD 住宅経営AI","現場写真と工程表から粗利の落ち込みを先に見つける","andpad-housing-management-ai-agents"]]},
  {"key":"mcp","name":"MCP：使い慣れたAIで設計ソフトを動かす","desc":"ClaudeやChatGPTから、Revit・Rhino・3ds Max・Blenderなどを直接操作するつなぎ口。","items":[
+  ["Model MCP 3.0","AIで作ったRevitの道具をツールパックのファイルでチームに配る","model-mcp-3-revit-shareable-ai-tool-packs-design-kit"],
   ["AutoMEP","DWGやRVTをChatGPT・Claudeに上げ、言葉で設備図を直させて持ち帰る","automep-chatgpt-claude-dwg-revit-plain-english-edits"],
   ["Aircad","ブラウザCADの中のAIエージェント。MCPで外のAIからも図面を動かせる","aircad-browser-cad-ai-agent-ask-mcp"],
   ["Revit Public MCP Server（Autodesk公式）","Claudeがモデルを直接読んで、言葉で答える","revit-public-mcp-server-ask-in-words"],
