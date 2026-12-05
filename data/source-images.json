@@ -999,15 +999,16 @@
   "checkedAt": "2026-12-05T22:17:04+00:00"
  },
  "model-mcp-3-revit-shareable-ai-tool-packs-design-kit": {
-  "ok": true,
+  "ok": false,
   "imageUrl": "https://www.revit.news/wp-content/uploads/2026/11/cover-hd-category-releases.webp",
-  "file": "images/src/model-mcp-3-revit-shareable-ai-tool-packs-design-kit.jpg",
   "cropped": false,
   "ogCard": true,
   "kind": "article",
   "sourcePageUrl": "https://www.revit.news/2026/12/model-mcp-3-0-revit-tool-packs/",
   "sourceName": "revit.news",
-  "checkedAt": "2026-12-05T22:17:06+00:00"
+  "checkedAt": "2026-12-05T22:17:06+00:00",
+  "manualBlock": true,
+  "reason": "revit.news のカテゴリ共通カバー（Releases & Updates）で記事固有の画像ではないため"
  },
  "onestruction-contex-drawings-to-quantities-3d-model-quotes": {
   "ok": true,
