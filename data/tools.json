@@ -5,7 +5,9 @@
   ["Enscape 4.22","Veras 2.0を別窓なしで使えるリアルタイムレンダラー","enscape-4-22-veras-ai-inside"],
   ["Raya","Revitの3Dビューから約1分でフォトリアル、部分修正と動画も","raya-revit-plugin-cloud-ai-render-video"],
   ["V-Ray Collection","MCPとAIアシスタント。外のAIからV-Rayを動かせる","chaos-vray-collection-mcp-ai-update"],
-  ["Rayon V4","平面図から90秒で3Dの建物、AIレンダリング付きのインテリアCAD","rayon-v4-3d-agent-ai-render"]]},
+  ["Rayon V4","平面図から90秒で3Dの建物、AIレンダリング付きのインテリアCAD","rayon-v4-3d-agent-ai-render"],
+  ["Splat Walkthrough","3DGSのスキャンをスマホで歩いて撮ったような動画に。Claude Code向けの無料スキル","splat-walkthrough-claude-code-skill-handheld-phone-video"],
+  ["Rendery（SAMURAI ARCHITECTS）","建築特化の画像生成AI。模型の写真や線画から案の画像・完成イメージへ","samurai-architects-live-build-rendery-site-to-image"]]},
  {"key":"bim","name":"AIでBIMを組む・BIMの中のAI","desc":"言葉・スケッチ・2D図面からBIMを立ち上げる道具と、BIMソフトに入ったAI。","items":[
   ["JustAsk","Revitの中のAIエージェント。段取りを見せてから元に戻せる形で実行（月29ドル〜、無料枠あり）","justask-revit-ai-agent-117-tools-plan-before-change"],
   ["BIMスタジオ Revit版（FRENZ）","手描きプランから法規・構造チェックを経てRevitの図面41枚（壁式RC、検証中）","frenz-bim-studio-revit-hand-sketch-to-41-sheets-claude-mcp"],
