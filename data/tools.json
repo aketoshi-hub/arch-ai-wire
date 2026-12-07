@@ -9,6 +9,7 @@
   ["Splat Walkthrough","3DGSのスキャンをスマホで歩いて撮ったような動画に。Claude Code向けの無料スキル","splat-walkthrough-claude-code-skill-handheld-phone-video"],
   ["Rendery（SAMURAI ARCHITECTS）","建築特化の画像生成AI。模型の写真や線画から案の画像・完成イメージへ","samurai-architects-live-build-rendery-site-to-image"]]},
  {"key":"bim","name":"AIでBIMを組む・BIMの中のAI","desc":"言葉・スケッチ・2D図面からBIMを立ち上げる道具と、BIMソフトに入ったAI。","items":[
+  ["That Open Platform","ブラウザのBIM一式。自分のClaudeやOpenAIをつないで図面を組ませる（従量のクレジット制）","that-open-platform-browser-bim-ai-agent-16-sheets-credits"],
   ["JustAsk","Revitの中のAIエージェント。段取りを見せてから元に戻せる形で実行（月29ドル〜、無料枠あり）","justask-revit-ai-agent-117-tools-plan-before-change"],
   ["BIMスタジオ Revit版（FRENZ）","手描きプランから法規・構造チェックを経てRevitの図面41枚（壁式RC、検証中）","frenz-bim-studio-revit-hand-sketch-to-41-sheets-claude-mcp"],
   ["Arkio 3.0","スケッチや平面図からブラウザでAIが3Dのボリューム案を組む","arkio-3-browser-ai-design-agent-mcp"],
@@ -32,6 +33,7 @@
   ["Archiboost","図面チェックから「変更がどこに響くか」へ","archiboost-62m-document-check-connected-model"],
   ["建築図面照合AI（フィーチャ）","意匠・構造・設備の食い違いを洗い出す","feature-drawing-crosscheck-ai"]]},
  {"key":"estimate","name":"積算・見積・工程","desc":"図面から数量と金額を拾い、工程表を描くAI。","items":[
+  ["Pick Buddy（パナソニックEW）","PDF平面図から電設記号をAIで拾い集計、独自記号も1回で覚える（月5,000円〜）","panasonic-pick-buddy-ai-electrical-symbol-takeoff-44-percent"],
   ["Contex（ONESTRUCTION）","図面から数量拾いと3Dモデル、見積比較から発注まで（試行中）","onestruction-contex-drawings-to-quantities-3d-model-quotes"],
   ["CRASFL（LIXIL）","図面から部屋と建材を拾うAI見積、積算40分を15分へ","lixil-crasfl-ai-estimate"],
   ["建築知能 住宅積算AI","図面PDFから3〜5分で木造住宅の積算明細","kenchiku-chino-house-estimate-ai-beta"],
