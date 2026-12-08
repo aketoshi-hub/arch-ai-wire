@@ -16,7 +16,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.chaos.com/press/veras-ai-architecture-enscape-vray-corona",
   "sourceName": "Chaos（プレスリリース）",
-  "checkedAt": "2026-12-07T22:18:33+00:00"
+  "checkedAt": "2026-12-08T22:17:25+00:00"
  },
  "au2026-forma-will-replace-revit": {
   "ok": true,
@@ -90,7 +90,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.mlit.go.jp/report/press/content/002023661.pdf",
   "sourceName": "国土交通省「建築確認・検査におけるBIMデータ審査の導入に関する基本構想」",
-  "checkedAt": "2026-12-07T22:18:35+00:00"
+  "checkedAt": "2026-12-08T22:17:26+00:00"
  },
  "formas-ai-cartesian-agentic-3d-modeller": {
   "ok": true,
@@ -109,7 +109,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/",
   "sourceName": "Autodesk AEC Tech Drop（Harlan Brumm）",
-  "checkedAt": "2026-12-07T22:18:30+00:00"
+  "checkedAt": "2026-12-08T22:17:17+00:00"
  },
  "ncircle-nvibe-aec-app-builder": {
   "ok": true,
@@ -128,7 +128,7 @@
   "kind": "article",
   "sourcePageUrl": "https://aiproductivity.ai/news/claude-blender-mcp-connector-3d-scenes/",
   "sourceName": "AI Productivity",
-  "checkedAt": "2026-12-07T22:18:31+00:00"
+  "checkedAt": "2026-12-08T22:17:18+00:00"
  },
  "okada-kenma-claude-code-30-systems": {
   "ok": true,
@@ -226,7 +226,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.voxelmatters.com/gpt-6-astra-can-turn-photos-into-3d-models-and-playable-environments/",
   "sourceName": "VoxelMatters（Davide Sher）",
-  "checkedAt": "2026-12-07T22:18:29+00:00"
+  "checkedAt": "2026-12-08T22:17:15+00:00"
  },
  "lCyQ717DuzQ": {
   "ok": true,
@@ -531,7 +531,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.cgchannel.com/?p=180392",
   "sourceName": "CG Channel",
-  "checkedAt": "2026-12-07T22:18:27+00:00"
+  "checkedAt": "2026-12-08T22:17:14+00:00"
  },
  "aec-incumbents-plateau-agentic-pricing": {
   "ok": true,
@@ -1097,5 +1097,38 @@
   "sourcePageUrl": "https://built.itmedia.co.jp/bt/articles/2612/07/news072.html",
   "sourceName": "BUILT",
   "checkedAt": "2026-12-07T22:17:40+00:00"
+ },
+ "snaptrude-agents-hok-hospital-4-days-1500-dollars-pricing": {
+  "ok": true,
+  "imageUrl": "https://aecmag.com/wp-content/uploads/2026/11/Snaptrude-1.jpg",
+  "file": "images/src/snaptrude-agents-hok-hospital-4-days-1500-dollars-pricing.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit/",
+  "sourceName": "AEC Magazine",
+  "checkedAt": "2026-12-08T22:17:08+00:00"
+ },
+ "tripo-h3-5-image-to-mesh-5-million-faces-print-ready": {
+  "ok": true,
+  "imageUrl": "https://framerusercontent.com/images/q8rcUSlgUYCrXEt1JfpJuloak.jpg?width=1920&height=1080",
+  "file": "images/src/tripo-h3-5-image-to-mesh-5-million-faces-print-ready.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://radiancefields.com/tripo-h3-5-generates-print-ready-meshes-up-to-5m-faces",
+  "sourceName": "Radiance Fields",
+  "checkedAt": "2026-12-08T22:17:09+00:00"
+ },
+ "hitachi-solutions-ai-document-transcription-evidence-trail": {
+  "ok": true,
+  "imageUrl": "https://image.itmedia.co.jp/bt/articles/2612/07/l_is20261205hysol02_w390.jpg",
+  "file": "images/src/hitachi-solutions-ai-document-transcription-evidence-trail.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://built.itmedia.co.jp/bt/articles/2612/07/news046.html",
+  "sourceName": "BUILT（ITmedia）",
+  "checkedAt": "2026-12-08T22:17:12+00:00"
  }
 }
