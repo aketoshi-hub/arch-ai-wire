@@ -1,5 +1,16 @@
 [
  {
+  "id": "j1RypPwwYoQ",
+  "region": "intl",
+  "date": "2026-12-10",
+  "ch": "PixarsRenderMan",
+  "genre": "cg",
+  "orig": "RenderMan 28 Feature Reel",
+  "t": "ピクサーRenderMan 28の新機能リール。Gaussian Splatのスキャンがそのまま本番レンダーに入る",
+  "note": "RenderMan 28の公開日に出た新機能紹介の映像です。Radiance Fieldsの記事によると、Houdini Solarisで読み込んだランプのスキャンと、室内を撮った2つ目のスキャンが映っています。説明文は読めていないため、内容はタイトルと記事から分かる範囲です。",
+  "impact": "敷地や既存建物のスキャンが、背景合成ではなく本番の制作データとして扱われる時代に入りました。"
+ },
+ {
   "id": "x9Mh7KK3BFg",
   "region": "jp",
   "date": "2026-12-07",
