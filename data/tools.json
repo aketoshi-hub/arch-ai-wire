@@ -34,6 +34,7 @@
   ["Archiboost","図面チェックから「変更がどこに響くか」へ","archiboost-62m-document-check-connected-model"],
   ["建築図面照合AI（フィーチャ）","意匠・構造・設備の食い違いを洗い出す","feature-drawing-crosscheck-ai"]]},
  {"key":"estimate","name":"積算・見積・工程","desc":"図面から数量と金額を拾い、工程表を描くAI。","items":[
+  ["Alice Agent","P6／MS Projectの工程表を言葉で一括修正、変更案を人が承認してから反映（Alice Optimize契約者は追加料金なし）","alice-agent-edits-construction-schedules-from-prompts-approval"],
   ["ANDPAD 積算AI-BPO","住宅の図面を預けるとAIの拾い出し＋プロの確認で見積書・実行予算書まで代行","andpad-estimate-ai-bpo-drawing-ai-takeoff-pro-check"],
   ["Pick Buddy（パナソニックEW）","PDF平面図から電設記号をAIで拾い集計、独自記号も1回で覚える（月5,000円〜）","panasonic-pick-buddy-ai-electrical-symbol-takeoff-44-percent"],
   ["Contex（ONESTRUCTION）","図面から数量拾いと3Dモデル、見積比較から発注まで（試行中）","onestruction-contex-drawings-to-quantities-3d-model-quotes"],
@@ -43,6 +44,7 @@
   ["BIM LENS（direct）","IFCから概算と工程表","lisb-direct-genba-os-bim-lens-cost-schedule"],
   ["ANDPAD 住宅経営AI","現場写真と工程表から粗利の落ち込みを先に見つける","andpad-housing-management-ai-agents"]]},
  {"key":"mcp","name":"MCP：使い慣れたAIで設計ソフトを動かす","desc":"ClaudeやChatGPTから、Revit・Rhino・3ds Max・Blenderなどを直接操作するつなぎ口。","items":[
+  ["Unreal MCP（UE 5.9、実験機能）","エディタ起動と同時に立ち上がり、Claude CodeやCursorからUnrealを操作","unreal-engine-5-9-experimental-gaussian-splats-ply-spz-mcp"],
   ["HP Skills＋Fusion MCP","HPのZ2 Mini／ZBook Ultra G3aで、Fusionを手元のAIから言葉で操作（スケッチ→3Dなど）","hp-z2-mini-zbook-ultra-g3a-192gb-local-ai-fusion-mcp-skills"],
   ["Model MCP 3.0","AIで作ったRevitの道具をツールパックのファイルでチームに配る","model-mcp-3-revit-shareable-ai-tool-packs-design-kit"],
   ["AutoMEP","DWGやRVTをChatGPT・Claudeに上げ、言葉で設備図を直させて持ち帰る","automep-chatgpt-claude-dwg-revit-plain-english-edits"],

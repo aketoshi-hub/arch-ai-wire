@@ -1,5 +1,16 @@
 [
  {
+  "id": "0alOH42V_WU",
+  "region": "intl",
+  "date": "2026-12-12",
+  "ch": "Radiance Fields (Gaussian Splatting, NeRF, & More)",
+  "genre": "cg",
+  "orig": "PICO Space Pro Launches With 4DGS, Postshot Comes to Mac",
+  "t": "Gaussian Splattingの週刊ニュース第16回。PICO Space Proの4DGSと、Postshotのmac対応",
+  "note": "Radiance Fieldsが12月7日に出したGaussian Splattingのニュース番組です。説明文は読めていないため、内容はタイトルから分かる範囲です。PICO Space Proが4DGS（動くスプラット）に対応して登場したこと、PostshotがMacで使えるようになったことを取り上げています。",
+  "impact": "スプラットを作る道具がMacにも広がり、撮って見せる流れが設計事務所の手元の機材で回るようになってきました。"
+ },
+ {
   "id": "j1RypPwwYoQ",
   "region": "intl",
   "date": "2026-12-10",
