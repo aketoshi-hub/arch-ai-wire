@@ -1,5 +1,6 @@
 [
  {"key":"render","name":"AIレンダリング・ビジュアライゼーション","desc":"モデルや下絵から、AIが短時間で見せる絵や動画をつくる道具。","items":[
+  ["World Labs Atlas（Darkroom／Splat Lens）","言葉で空間の画像を作って3Dにし、スプラットの中でカメラを構えて静止画・動画を撮る（料金未公開）","world-labs-atlas-darkroom-splat-lens-prompt-to-3d-camera"],
   ["おうちメーカー by SUUMO","好きな画像を選ぶと注文住宅の外観・内観・間取りを約3分で（iOS）","suumo-ouchi-maker-nano-banana-2-home-plan-ai"],
   ["Veras（Chaos）","Enscape・V-Ray・Coronaの全プランに標準搭載。レンダラーの中から呼び出せる","chaos-veras-included-all-renderers"],
   ["Enscape 4.22","Veras 2.0を別窓なしで使えるリアルタイムレンダラー","enscape-4-22-veras-ai-inside"],
@@ -34,6 +35,8 @@
   ["Archiboost","図面チェックから「変更がどこに響くか」へ","archiboost-62m-document-check-connected-model"],
   ["建築図面照合AI（フィーチャ）","意匠・構造・設備の食い違いを洗い出す","feature-drawing-crosscheck-ai"]]},
  {"key":"estimate","name":"積算・見積・工程","desc":"図面から数量と金額を拾い、工程表を描くAI。","items":[
+  ["ウェッブアイ AI工程表","PDFの全体工程表をデータ化し、設備の詳細工程を階ごとに生成、無理な計画や試験の抜けを指摘（価格未発表）","webbai-orario-pdf-schedule-ai-mep-detail-schedule-check"],
+  ["Buildots Enterprise","全案件の進捗実績を同じ物差しでそろえ、AIのDotに遅れや協力会社の成績を質問","buildots-enterprise-portfolio-ai-dot-production-benchmarks"],
   ["Alice Agent","P6／MS Projectの工程表を言葉で一括修正、変更案を人が承認してから反映（Alice Optimize契約者は追加料金なし）","alice-agent-edits-construction-schedules-from-prompts-approval"],
   ["ANDPAD 積算AI-BPO","住宅の図面を預けるとAIの拾い出し＋プロの確認で見積書・実行予算書まで代行","andpad-estimate-ai-bpo-drawing-ai-takeoff-pro-check"],
   ["Pick Buddy（パナソニックEW）","PDF平面図から電設記号をAIで拾い集計、独自記号も1回で覚える（月5,000円〜）","panasonic-pick-buddy-ai-electrical-symbol-takeoff-44-percent"],
