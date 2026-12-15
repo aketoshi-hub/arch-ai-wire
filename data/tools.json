@@ -7,6 +7,7 @@
   ["Raya","Revitの3Dビューから約1分でフォトリアル、部分修正と動画も","raya-revit-plugin-cloud-ai-render-video"],
   ["V-Ray Collection","MCPとAIアシスタント。外のAIからV-Rayを動かせる","chaos-vray-collection-mcp-ai-update"],
   ["Rayon V4","平面図から90秒で3Dの建物、AIレンダリング付きのインテリアCAD","rayon-v4-3d-agent-ai-render"],
+  ["Gaussian XR（SpAItial Echo-3クラウド）","Steam Frameで撮った空間をPCなしでクラウドに送り、実寸のSplatと当たり判定メッシュで戻す無料ビューア（処理は実費、金額未公表）","gaussian-xr-spaitial-echo-3-cloud-splat-headset-only"],
   ["Bake to Splat","Blender 5.3のシーンをボタン一つでGaussian Splatに焼き、ブラウザ用の1ページで渡せる（4.99ドル、動きは焼けない）","bake-to-splat-blender-5-3-scene-to-gaussian-splat-one-button"],
   ["Splat Walkthrough","3DGSのスキャンをスマホで歩いて撮ったような動画に。Claude Code向けの無料スキル","splat-walkthrough-claude-code-skill-handheld-phone-video"],
   ["Rendery（SAMURAI ARCHITECTS）","建築特化の画像生成AI。模型の写真や線画から案の画像・完成イメージへ","samurai-architects-live-build-rendery-site-to-image"]]},
