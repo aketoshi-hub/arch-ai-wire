@@ -12,6 +12,7 @@
   ["Splat Walkthrough","3DGSのスキャンをスマホで歩いて撮ったような動画に。Claude Code向けの無料スキル","splat-walkthrough-claude-code-skill-handheld-phone-video"],
   ["Rendery（SAMURAI ARCHITECTS）","建築特化の画像生成AI。模型の写真や線画から案の画像・完成イメージへ","samurai-architects-live-build-rendery-site-to-image"]]},
  {"key":"bim","name":"AIでBIMを組む・BIMの中のAI","desc":"言葉・スケッチ・2D図面からBIMを立ち上げる道具と、BIMソフトに入ったAI。","items":[
+  ["ARES Neo（Graebert）","RevitやIFCのモデルからビュー・シート・寸法・注記を事務所の基準で自動作図、AIがシートごとに直しを提案（価格・提供時期未発表）","ares-neo-revit-auto-drawings-sheets-annotations-ai"],
   ["Finch（Chaos）","ボリュームに事務所の過去プランから間取りを自動で敷く。LOD 300まで、BIMへ書き出し（無料版あり、Basic月79ユーロ）","chaos-acquires-finch-generative-floor-plans-enscape-2027"],
   ["That Open Platform","ブラウザのBIM一式。自分のClaudeやOpenAIをつないで図面を組ませる（従量のクレジット制）","that-open-platform-browser-bim-ai-agent-16-sheets-credits"],
   ["JustAsk","Revitの中のAIエージェント。段取りを見せてから元に戻せる形で実行（月29ドル〜、無料枠あり）","justask-revit-ai-agent-117-tools-plan-before-change"],
@@ -49,6 +50,7 @@
   ["BIM LENS（direct）","IFCから概算と工程表","lisb-direct-genba-os-bim-lens-cost-schedule"],
   ["ANDPAD 住宅経営AI","現場写真と工程表から粗利の落ち込みを先に見つける","andpad-housing-management-ai-agents"]]},
  {"key":"mcp","name":"MCP：使い慣れたAIで設計ソフトを動かす","desc":"ClaudeやChatGPTから、Revit・Rhino・3ds Max・Blenderなどを直接操作するつなぎ口。","items":[
+  ["Commonplace Kernel","建築向けの無償の形状カーネル（実験版v0.1）。同梱のMCPで、AIから35の道具でモデリング・折り・ブーリアン","commonplace-kernel-ai-built-architecture-geometry-kernel-mcp"],
   ["Unreal MCP（UE 5.9、実験機能）","エディタ起動と同時に立ち上がり、Claude CodeやCursorからUnrealを操作","unreal-engine-5-9-experimental-gaussian-splats-ply-spz-mcp"],
   ["HP Skills＋Fusion MCP","HPのZ2 Mini／ZBook Ultra G3aで、Fusionを手元のAIから言葉で操作（スケッチ→3Dなど）","hp-z2-mini-zbook-ultra-g3a-192gb-local-ai-fusion-mcp-skills"],
   ["Model MCP 3.0","AIで作ったRevitの道具をツールパックのファイルでチームに配る","model-mcp-3-revit-shareable-ai-tool-packs-design-kit"],
