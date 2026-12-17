@@ -1,5 +1,16 @@
 [
  {
+  "id": "vXq-GPqvE64",
+  "region": "intl",
+  "date": "2026-12-18",
+  "ch": "Radiance Fields",
+  "genre": "cg",
+  "orig": "Gaussian Splats Ship in Unreal Engine and Pixar's RenderMan",
+  "t": "Gaussian SplatがUnreal EngineとPixarのRenderManに入った",
+  "note": "Radiance Fieldsの週次ニュース番組。タイトルのとおり、Gaussian SplattingがUnreal EngineとRenderManという制作の本流のソフトに入ったことを扱う回です（説明文は未確認）。",
+  "impact": "スプラットは実験的な表現ではなく、映像とゲームの本流のソフトで扱うデータになりました。建築CGでも、スキャンした現況をそのまま普段のレンダラーに入れる前提で段取りを考えてください。"
+ },
+ {
   "id": "0alOH42V_WU",
   "region": "intl",
   "date": "2026-12-12",
