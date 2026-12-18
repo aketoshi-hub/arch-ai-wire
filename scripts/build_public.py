@@ -211,7 +211,7 @@ def build_public(page_html: str, articles: list, videos: list, site: dict, root:
 
     for a in articles:
         path = f"/articles/{a['id']}/"
-        write(path, page(head, body, title=f"{a['t']}｜{name}", desc=short(a["lead"]), url=base + path,
+        write(path, page(head, body, title=f"{a.get('st') or a['t']}｜{name}", desc=short(a["lead"]), url=base + path,
                          image=og_image(a), og_type="article", view=rendered["a"][a["id"]], ld=article_ld(a), gbar=gb.get(a.get("genre"), gb[""]),
                          nav="japan" if a["region"] == "jp" else "world", **common))
         sitemap.append((base + path, a["date"]))
