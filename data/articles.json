@@ -6,6 +6,7 @@
   "kind": "launch",
   "date": "2026-12-18",
   "t": "PDF図面84枚からBIMを自動生成、作成時間300時間を24時間に。建設特化AI「KKG ONE」が汎用AIの3倍超の再現度を自社ベンチマークで示す",
+  "st": "KKG ONEとは｜PDF図面からBIM自動生成、300時間を24時間に",
   "lead": "KK Generationが、BIM生成から検図、積算、設計変更、施工図までをAIエージェントでつなぐ統合BIMプラットフォーム「KKG ONE」を、12月2〜4日の「第11回 JAPAN BUILD TOKYO」で紹介しました。BUILTが12月17日に伝えています。11月のJAPAN BUILD OSAKAで紹介されたツール群を、統合基盤としてまとめ直した続報です。",
   "sections": [
    {
@@ -68,6 +69,7 @@
   "kind": "launch",
   "date": "2026-12-18",
   "t": "スマホで部屋を撮るだけで、家具が動いて倒れる「物理つきの3D空間」に。SpAItialのProxima-1、Blender・Unreal向けGLBも無料で書き出し",
+  "st": "SpAItial Proxima-1｜スマホ撮影から物理つき3D空間、GLB無料書き出し",
   "lead": "SpAItialが、手持ちのスマホ動画から実寸の3D空間を作り、そこに物理の性質まで与えるモデル「Proxima-1」を公開しました。Radiance Fieldsが12月16日に伝えています。",
   "sections": [
    {
@@ -129,6 +131,7 @@
   "kind": "howto",
   "date": "2026-12-18",
   "t": "Claude CodeやCodexがDWGを直接描く。ARES CommanderのMCP連携で、2D図面から自転車の3Dモデルを約20分、衛星写真から敷地測量図を約40分",
+  "st": "ARES Commander MCP｜Claude Code・CodexがDWG図面を描く",
   "lead": "ドイツのCADメーカーGraebertが、AIアシスタントにDWG図面を操作させる7つの実例を見せました。CAD「ARES Commander」のデスクトップ版MCPコネクターを使ったものです。Architoshが12月8日に伝えています。",
   "sections": [
    {
@@ -183,6 +186,7 @@
   "kind": "launch",
   "date": "2026-12-17",
   "t": "図面化は設計時間の2〜4割。Graebertの「ARES Neo」は、Revitのモデルからビュー・シート・寸法・注記を事務所の基準で自動で起こし、AIがシートごとに直しを提案する",
+  "st": "ARES Neo｜RevitからAIで図面・シート・寸法を自動作成",
   "lead": "DWG互換CAD「ARES」で知られるドイツのGraebertが、Revit向けの自動作図ツール「ARES Neo」を見せました。クラウドのアプリとRevitプラグインの両方で動き、BIMモデルから図面一式を起こします。Architoshが12月15日、同社CTOのロバート・グレーバート氏による実演を動画つきで伝えています。",
   "sections": [
    {
@@ -239,6 +243,7 @@
   "kind": "case",
   "date": "2026-12-17",
   "t": "元SketchUp責任者が、AIエージェントと1年でCADの心臓部を一人で作った。建築向けの形状カーネル「Commonplace Kernel」を無償公開、MCPでAIからも動かせる",
+  "st": "Commonplace Kernel｜元SketchUp責任者が無償公開したCAD形状カーネル",
   "lead": "SketchUpのプロダクトマネージャーを18年務めたジョン・バカス氏が、建築向けの形状カーネル「Commonplace Kernel」を実験版v0.1としてGitHubに公開しました。ほぼ一人で、AIのコーディングエージェントと約1年かけて作ったものです。AEC Magazineが12月9日に伝えています。",
   "sections": [
    {
@@ -296,6 +301,7 @@
   "kind": "funding",
   "date": "2026-12-17",
   "t": "自動倉庫は「建てる前に仮想空間で回してみる」へ。スペースデータと霞ヶ関キャピタルが、フィジカルAIと空間知能で物流施設の設計・運用を検証、冷凍自動倉庫など3拠点で",
+  "st": "物流倉庫のデジタルツイン｜スペースデータ×霞ヶ関キャピタルのフィジカルAI",
   "lead": "スペースデータと霞ヶ関キャピタルが、フィジカルAIと空間知能を使って物流施設の設計と運用を高度化する共同検討を始めたと、11月20日に発表しました。建物、自動化設備、作業者、荷物の流れをデジタルツインにし、開業前にロボットやコンベヤーの配置を試します。BUILTが12月16日に伝えています。",
   "sections": [
    {
@@ -351,6 +357,7 @@
   "kind": "case",
   "date": "2026-12-16",
   "t": "「木、茂み」と打てばAIが切り分ける。英国の邸宅を、植栽とガラスはSplat、壁と石はメッシュで撮り分け、Unreal Engineで照明をかけ直せる3Dにした",
+  "st": "Gaussian Splatとメッシュの撮り分け｜Unreal Engineで照明を変えられる3D",
   "lead": "英国のVisualskiesが、歴史的建築グッドウッド・ハウスを使った新しい3D化の手順と白書を11月30日に公開しました。苦手な部分だけをAIで見つけてGaussian Splatに回し、残りはフォトグラメトリのメッシュで作る。そのうえで照明を自由にかけ直せるようにしたものです。Radiance Fieldsが12月14日に伝えています。",
   "sections": [
    {
@@ -410,6 +417,7 @@
   "kind": "update",
   "date": "2026-12-16",
   "t": "パソコンなしで、ヘッドセットで撮って、その場で歩ける3Dに。無料ビューア「Gaussian XR」がAIモデルSpAItial Echo-3のクラウド処理に対応",
+  "st": "Gaussian XR｜ヘッドセットで撮ってその場で歩ける3D、SpAItial Echo-3対応",
   "lead": "ValveのヘッドセットSteam Frame向けの無料Gaussian Splatビューア「Gaussian XR」が、SpAItialのモデル「Echo-3」によるクラウドでの3D化に対応しました。ヘッドセットで撮り、そのままアップロードし、できた空間がヘッドセットに戻ってきます。Radiance Fieldsが12月14日に伝えています。",
   "sections": [
    {
@@ -473,6 +481,7 @@
   "kind": "launch",
   "date": "2026-12-16",
   "t": "現場の見回りを4足歩行ロボが代わる。清水建設の「Robo Buddy Crew」は施工・安全管理の要領を学んだAIで状況を読み、平面図とデジタルツインで報告",
+  "st": "Robo Buddy Crew｜清水建設の4足歩行ロボが現場巡視をAIで代行",
   "lead": "清水建設が、京都大学発のフィジカルAIスタートアップXNOVAの協力で、4足歩行の自律巡回ロボ「Robo Buddy Crew」を開発しました。12月1日の発表で、BUILTが12月11日に伝えています。導入費用は1体あたり月額30万円程度の見通しです。",
   "sections": [
    {
@@ -527,6 +536,7 @@
   "kind": "launch",
   "date": "2026-12-15",
   "t": "Blenderのシーンが、ボタン一つでGaussian Splatに。4.99ドルのアドオン「Bake to Splat」で、CGパースがそのまま歩ける3Dとしてブラウザに出せる",
+  "st": "Bake to Splat｜BlenderのシーンをGaussian Splatに変換するアドオン",
   "lead": "Oculis Studioが、Blender 5.3向けのアドオン「Bake to Splat 1.0.0」を出しました。作ったシーンを自動でレンダリングし、その場でGaussian Splatに学習させます。Radiance Fieldsが12月13日に伝えています。",
   "sections": [
    {
@@ -585,6 +595,7 @@
   "kind": "report",
   "date": "2026-12-15",
   "t": "設備設計（MEP）がAIエージェントに飲み込まれ始めた。AECOMの買収、a16zの出資、電気ルーティング8.5倍速。時間単価の設備設計料が揺らぐ",
+  "st": "設備設計（MEP）×AIエージェント｜AECOM買収・a16z出資で何が変わるか",
   "lead": "AEC Magazineのマーティン・デイ氏が、電気・空調・給排水の設備設計（MEP）をAIで自動化しようとする会社を一覧で整理しました。12月8日の記事です。資金、エージェント、物理計算エンジンが、設備コンサルの時間単価とデスクトップBIMの仕事の仕方を揺さぶっている、という見立てです。",
   "sections": [
    {
@@ -645,6 +656,7 @@
   "kind": "case",
   "date": "2026-12-15",
   "t": "現場の粉じんを生成AIがカメラで見て、散水を自動で始めて止める。東洋建設が「見て判断して機械を動かす」AIを実証",
+  "st": "東洋建設｜生成AIが粉じんを見て散水を自動制御する実証",
   "lead": "東洋建設が、カメラの映像から生成AIが粉じんの出方を判定し、散水装置を自動で動かすシステムを開発しました。12月3日の発表を、BUILT（ITmedia）が12月11日に伝えています。",
   "sections": [
    {
@@ -700,6 +712,7 @@
   "kind": "report",
   "date": "2026-12-14",
   "t": "AIの差は、倉庫に眠る過去案件で決まる。設計・施工会社の8割超にファイルの中央管理がないという寄稿",
+  "st": "建設AIの差は過去データで決まる｜8割超がファイル中央管理なし",
   "lead": "建築・建設会社がAIで先を行く材料は、新しいツールより、片付けてしまった過去の案件データにある。AEC Magazineに12月9日、ストレージ会社Nasuniの技術責任者ベンジャミン・フラー氏がこう主張する寄稿を載せました。",
   "sections": [
    {
@@ -764,6 +777,7 @@
   "kind": "launch",
   "date": "2026-12-14",
   "t": "動く3Dスキャンを、Blenderのタイムラインでそのまま再生。4Dガウシアンスプラットのアドオン「Cumuli」が24ドルで",
+  "st": "Cumuli｜4DガウシアンスプラットをBlenderで再生するアドオン",
   "lead": "動きのあるGaussian Splat（4DGS）の映像を、Blender 5.3のタイムラインで再生できるアドオン「Cumuli」が出ました。Solipsist Studiosの製品で、Radiance Fieldsが12月11日に伝えています。価格は24ドルです。",
   "sections": [
    {
@@ -826,6 +840,7 @@
   "kind": "case",
   "date": "2026-12-14",
   "t": "月8時間のビルのエネルギー報告が5分に。竹中工務店とDATAFLUCTが、ビルOSのデータをAIエージェントに読ませる実証",
+  "st": "竹中工務店×DATAFLUCT｜ビルのエネルギー報告をAIエージェントで5分に",
   "lead": "竹中工務店とDATAFLUCTが、竹中工務店東京本店で、ビルの設備データをAIエージェントに分析させる実証を行いました。12月1日の発表を、BUILT（ITmedia）が12月10日に伝えています。",
   "sections": [
    {
@@ -880,6 +895,7 @@
   "kind": "update",
   "date": "2026-12-13",
   "t": "言葉で描いた部屋が、そのまま歩き回れる3Dに。World Labs Atlasに、空間を描くDarkroomとカメラを構えるSplat Lens",
+  "st": "World Labs Atlas｜テキストから歩ける3D空間、Darkroom・Splat Lens",
   "lead": "空間生成AIのWorld Labsが、ウェブアプリ「Atlas」に新しい道具を二つ加えました。Radiance Fieldsが12月11日に伝えています。言葉から空間の画像を作って3Dへ持ち込む「Darkroom」と、Gaussian Splatの中に仮想カメラを入れて静止画や動画を撮る「Splat Lens」です。",
   "sections": [
    {
@@ -926,6 +942,7 @@
   "kind": "launch",
   "date": "2026-12-13",
   "t": "現場ごとの「経験」を会社の資産に。Buildots Enterpriseで、全案件の進み具合をAIに聞ける",
+  "st": "Buildots Enterprise｜全現場の進捗をAIに聞ける建設管理",
   "lead": "建設現場の進捗をAIで測るBuildotsが、案件をまたいで使える「Buildots Enterprise」を出しました。AEC Magazineが12月8日に伝えています。現場ごとに散らばっていた実績データを同じ物差しでそろえ、生成AIのアナリスト「Dot」に会社全体の案件について質問できるようにしたものです。",
   "sections": [
    {
@@ -982,6 +999,7 @@
   "kind": "launch",
   "date": "2026-12-13",
   "t": "PDFの全体工程表から、設備の詳細工程までAIが起こす。ウェッブアイが無理な計画や試験の抜けまで指摘",
+  "st": "ウェッブアイ｜PDF工程表から設備の詳細工程をAIが作成",
   "lead": "工程管理ソフト「工程's Orario」のウェッブアイが、PDFの工程表をAIでデータにし、設備工事の詳細工程を作る仕組みを発表しました。BUILT（ITmedia）が12月11日に伝えています。東京ビッグサイトの「建設DX展［東京］」（12月2〜4日）で展示されたものです。",
   "sections": [
    {
@@ -1036,6 +1054,7 @@
   "kind": "update",
   "date": "2026-12-12",
   "t": "Unreal Engine 5.9が、Gaussian Splatをそのままレベルに置けるように。スキャンした敷地が、ドラッグ一つで制作の素材になる",
+  "st": "Unreal Engine 5.9｜Gaussian Splatをレベルに直接配置できるように",
   "lead": "Epic GamesがUnreal Engine 5.9を公開し、Gaussian Splatの読み込みを実験機能として入れました。Radiance Fieldsが12月10日に伝えています。PLYかSPZのファイルをコンテンツブラウザにドラッグすれば、ほかのアセットと並べてレベルに置けます。同じ5.9では、エディタと一緒に立ち上がるUnreal MCPも実験機能として入りました。",
   "sections": [
    {
@@ -1092,6 +1111,7 @@
   "kind": "update",
   "date": "2026-12-12",
   "t": "工程表の手直しを、言葉で頼んで承認するだけに。Alice Agentが「答えるAI」から「書き換えるAI」へ",
+  "st": "Alice Agent｜工程表をAIが言葉の指示で書き換える",
   "lead": "生成型の工程計画ソフトを開発するAlice Technologiesが、AIアシスタント「Alice Agent」を強化しました。AEC Magazineが12月9日に伝えています。これまでは工程表について質問に答えるだけでしたが、言葉での指示から一括の変更案を作り、担当者が承認すると反映するようになりました。",
   "sections": [
    {
@@ -1149,6 +1169,7 @@
   "kind": "case",
   "date": "2026-12-12",
   "t": "梓設計とオートデスクが覚書2.0。BIMを全社に広げ、たまった設計データをAIに使える資産にする",
+  "st": "梓設計×オートデスク覚書2.0｜BIM全社展開と設計データのAI活用",
   "lead": "オートデスクと梓設計が12月1日、設計データを土台に仕事を変えるための新しい覚書（MOU2.0）を結びました。ITmedia BUILTが12月10日に伝えています。2023年の最初の覚書を引き継ぎ、RevitとAutodesk Formaを使って、BIMを全部門の共通言語にし、ためたBIMデータをAIに生かすところまで踏み込みます。",
   "sections": [
    {
@@ -1198,6 +1219,7 @@
   "kind": "funding",
   "date": "2026-12-11",
   "t": "V-RayのChaosが、ボリュームに間取りを自動で敷くAI「Finch」を買収。見せる会社が、設計の上流を取りにきた",
+  "st": "ChaosがFinchを買収｜V-Ray開発元が間取り自動生成AIを取り込む",
   "lead": "Enscape、V-Ray、Coronaで知られるChaosが、スウェーデン・マルメの生成設計ソフトFinchを買収しました。AEC Magazineが12月9日に伝えています。金額は公表されていません。EnscapeとのつなぎこみはQ2 2027が目標です。",
   "sections": [
    {
@@ -1255,6 +1277,7 @@
   "kind": "launch",
   "date": "2026-12-11",
   "t": "HPが社内で回すAIワークステーションを拡充。メモリ192GBで3,000億パラメータ級まで手元で動かし、FusionをMCPで言葉で操る",
+  "st": "HP AIワークステーション｜メモリ192GB、FusionをMCPで操作",
   "lead": "HPが、AMD Ryzen AI Max PRO 400シリーズを積んだ小型デスクトップZ2 Mini G3aと、14インチのZBook Ultra G3aを発表しました。設計データをクラウドに出さずにAIを動かしたい事務所向けです。AEC Magazineが12月9日に伝えています。",
   "sections": [
    {
@@ -1303,6 +1326,7 @@
   "kind": "launch",
   "date": "2026-12-11",
   "t": "住宅の積算を図面ごと丸投げ。アンドパッドが、図面特化AIの拾い出しにプロのチェックを付けて見積書まで返す代行を開始",
+  "st": "アンドパッド積算代行｜図面AIの拾い出し＋プロのチェックで見積書まで",
   "lead": "アンドパッドが12月3日、住宅会社や工務店向けの「ANDPAD 積算AI-BPOサービス」を始めました。図面をアップロードすると、AIが数量を拾い、積算の経験者が全件を確かめて、見積書まで仕上げて返します。BUILTが12月10日に伝えています。",
   "sections": [
    {
@@ -1351,6 +1375,7 @@
   "kind": "howto",
   "date": "2026-12-10",
   "t": "AIエージェント6体が4時間半で、吹き抜けのある8階建てオフィスの設備をまとめて設計。5体が描き、1体が干渉を見つけて371件を潰した",
+  "st": "AIエージェント6体で8階建てオフィスの設備設計｜干渉371件を解消",
   "lead": "空調、冷暖房、給排水、スプリンクラー、電気。8階建てオフィスの設備をまとめた総合図を、Claude Opus 5.5で動く6体のAIエージェントが描きました。発信者のSolvaix氏が12月5日にXに投稿し、AIの使い方を集めるWhat People Madeが取り上げています。",
   "sections": [
    {
@@ -1407,6 +1432,7 @@
   "kind": "update",
   "date": "2026-12-10",
   "t": "ピクサーのRenderMan 28が、Gaussian Splatをそのまま描けるようになった。スキャンした現場がポリゴンに変えずに本番レンダーへ入る",
+  "st": "RenderMan 28｜Gaussian Splatをそのままレンダリング",
   "lead": "ピクサーのレンダラーRenderMan 28が、Gaussian Splat（3DGS）をネイティブに描画できるようになりました。OpenUSDの新しい形式で読み込み、Houdini Solarisの中で点のまま編集して仕上げられます。Radiance Fieldsの12月9日の記事をもとにまとめます。",
   "sections": [
    {
@@ -1465,6 +1491,7 @@
   "kind": "case",
   "date": "2026-12-10",
   "t": "「カードをなくした」「ログインできない」に音声AIが一問一答で道案内。建設キャリアアップシステムが問い合わせの入口をAIに任せる実証",
+  "st": "建設キャリアアップシステム（CCUS）｜問い合わせを音声AIが案内する実証",
   "lead": "建設業振興基金とSORABITOが、建設キャリアアップシステム（CCUS）の問い合わせに音声AIで応える実証を始めました。カードの紛失やログインのトラブルを、話しかけるだけで正しい手続きにたどり着けるようにする試みです。BUILTの12月8日の記事をもとにまとめます。",
   "sections": [
    {
@@ -1512,6 +1539,7 @@
   "kind": "report",
   "date": "2026-12-09",
   "t": "病院1棟を白紙の敷地から4日、AI代1,200〜1,500ドル。Snaptrudeの3時間デモで見えた「描くより頼む」BIMの実力と値段",
+  "st": "Snaptrude｜病院1棟を4日で設計、AI費用1,200〜1,500ドル",
   "lead": "ブラウザBIMのSnaptrudeが、AEC Magazineの編集者Martyn Day氏に3時間の対話型デモを見せました。10月に出た万能エージェントが、建築・構造・設備・図面をまとめて組み、公開料金も示されています。12月8日掲載の記事をもとに、見えた数字と記者が残した疑問をまとめます。",
   "sections": [
    {
@@ -1577,6 +1605,7 @@
   "kind": "update",
   "date": "2026-12-09",
   "t": "画像1枚から500万面の3Dメッシュ、細い部材も開口も潰さない。Tripo H3.5が「そのまま3Dプリント」まで届いた",
+  "st": "Tripo H3.5｜画像1枚から500万面の3Dメッシュ、3Dプリント対応",
   "lead": "VASTの3D生成AI「Tripo」の新モデルH3.5が、画像や文章から最大500万面の三角形メッシュを作るようになりました。11月25日からTripo Studioでプレビューが使え、正式版は数日内とされています。Radiance Fieldsが12月8日に伝えました。",
   "sections": [
    {
@@ -1632,6 +1661,7 @@
   "kind": "launch",
   "date": "2026-12-09",
   "t": "施工計画書の転記をAIが提案、採否は人が1項目ずつ。日立ソリューションズが「根拠をたどれる」文書作成AIを12月2日に提供開始",
+  "st": "日立ソリューションズ｜施工計画書の作成を支援する根拠つき文書AI",
   "lead": "日立ソリューションズは、建設業向けAIエージェント活用ソリューションに「文書作成支援機能」を加え、12月2日から提供を始めました。複数の資料を見ながら指定の帳票へ書き写す作業をAIが手伝い、どこから写したかを後から確かめられます。JAPAN BUILD TOKYO（12月2〜4日、東京ビッグサイト）での展示をBUILTが伝えました。",
   "sections": [
    {
@@ -1692,6 +1722,7 @@
   "kind": "launch",
   "date": "2026-12-08",
   "t": "ライセンス代ではなく「使った時間」で払うブラウザBIM。自分のClaudeやOpenAIが図面16枚を約3分で組んだ「That Open Platform」",
+  "st": "That Open Platform｜従量課金のブラウザBIM、図面16枚を約3分",
   "lead": "オープンソースのIFCライブラリで知られるスペインのThat Open Companyが、12月7日にブラウザで動くBIM一式「That Open Platform」を商用で公開しました。席の料金はなく、人が使った時間などで払う前払いクレジット制です。AIは自前で抱えず、事務所がすでに契約しているClaudeやOpenAIのモデルを公開APIでつなぐ作りです。AEC Magazineが伝えました。",
   "sections": [
    {
@@ -1748,6 +1779,7 @@
   "kind": "update",
   "date": "2026-12-08",
   "t": "Gaussian Splattingの定番「Postshot」がMacで動いた。Windows機なしで現場スキャンを3D化できる",
+  "st": "Postshot Mac版｜Gaussian SplattingをMacで3D化",
   "lead": "写真や動画から3DGS（Gaussian Splatting）を学習させるJawsetのソフト「Postshot」が、Apple Silicon搭載のMacで動くようになりました。これまでは5月のV1.1を含めWindows専用でした。Radiance Fieldsが12月6日に伝えています。",
   "sections": [
    {
@@ -1789,6 +1821,7 @@
   "kind": "launch",
   "date": "2026-12-08",
   "t": "図面の電設記号の拾い出しをAIに。一度教えれば独自記号も覚えるパナソニックEW「Pick Buddy」、作業時間約44％減",
+  "st": "Pick Buddy｜パナソニックEWの電設記号拾い出しAI、作業約44％減",
   "lead": "パナソニック エレクトリックワークスが、PDFの建築平面図からコンセントや弱電の記号をAIで拾い出す「Pick Buddy（ピック バディ）」を、12月15日に提供します。電気工事会社向けのDX基盤「DEN-UP」のオプションで、月額5,000円から。12月2〜4日の建設DX展［東京］で披露され、BUILTが12月7日に伝えました。",
   "sections": [
    {
@@ -1843,6 +1876,7 @@
   "kind": "launch",
   "date": "2026-12-07",
   "t": "スキャンした現場の点群が、スマホで歩いて撮ったような動画に。Claude Codeに任せる無料スキル「Splat Walkthrough」",
+  "st": "Splat Walkthrough｜点群から歩行動画を作るClaude Code無料スキル",
   "lead": "Gaussian Splattingで取りこんだ実在の場所を、手持ちのスマホで歩きながら撮ったような動画に仕上げるスキル「Splat Walkthrough」を、Radiance Fields編集長のMichael Rubloff氏が12月4日に無料で公開しました。Claude Codeで書いてテストしたもので、ライセンスはApache 2.0です。",
   "sections": [
    {
@@ -1894,6 +1928,7 @@
   "kind": "forecast",
   "date": "2026-12-07",
   "t": "AIを使いこなす人ほど同僚と過ごす時間が長い。世界最大の設計事務所Genslerが「AIでオフィスの価値は上がる」と予測",
+  "st": "Genslerの予測｜AIでオフィスの価値は上がる",
   "lead": "世界最大の建築設計事務所とされるGenslerが「2027 Design Forecast」で、AIはオフィスをむしろ大事な場所にすると打ち出しました。Fortune（Nicholas Gordon氏、12月3日）が、同社の共同CEO2人の発言とあわせて伝えています。",
   "sections": [
    {
@@ -1942,6 +1977,7 @@
   "kind": "case",
   "date": "2026-12-07",
   "t": "敷地の写真から模型、案出し、3D、完成パースまで、人とAIがひと続きに。SAMURAI ARCHITECTSが設計の全工程を映像「THE LIVE BUILD」で公開",
+  "st": "THE LIVE BUILD｜SAMURAI ARCHITECTSが人とAIの設計全工程を公開",
   "lead": "建築特化の画像生成AI「Rendery」を手がける株式会社SAMURAI ARCHITECTSが、敷地の確認から完成イメージまでを人とAIがひと続きに進める様子を収めた約4分の映像「THE LIVE BUILD」を公開しました（PR TIMES、12月2日）。舞台は東京・銀座の旧高架「KK線」です。",
   "sections": [
    {
@@ -1990,6 +2026,7 @@
   "kind": "launch",
   "date": "2026-12-06",
   "t": "「シート番号を振り直して」と頼むと、先に段取りを見せてから元に戻せる形で実行。Revitの中のAIエージェント「JustAsk」",
+  "st": "JustAsk｜Revitの中で動くAIエージェント、操作は元に戻せる",
   "lead": "Revitの中で言葉の頼みごとを片づけるAIエージェント「JustAsk」を、revit.news（Mohamed Khettab氏、12月4日）が「今日の道具」で紹介しました。作ったのは米国のXnMakers LLC。11月に2.0が出て、12月4日更新のリリースノートでは2.0.20まで進んでいます。",
   "sections": [
    {
@@ -2039,6 +2076,7 @@
   "kind": "update",
   "date": "2026-12-06",
   "t": "AIに作らせたRevitの道具を、ファイル1つでチームに配れるように。「Model MCP 3.0」がツールパックを導入",
+  "st": "Model MCP 3.0｜AIで作ったRevitツールをファイル1つでチームに配布",
   "lead": "ClaudeなどのAIアプリと開いているRevitのモデルをつなぐ「Model MCP」が3.0になりました。revit.news（12月1日）が、GitHubのv3.0.0リリースページをもとに伝えています。",
   "sections": [
    {
@@ -2082,6 +2120,7 @@
   "kind": "launch",
   "date": "2026-12-06",
   "t": "図面43ページから部材1258個の3Dモデル、数量拾いから見積比較・発注まで。ONESTRUCTIONの建設特化AI「Contex」",
+  "st": "Contex｜ONESTRUCTIONの建設AI、図面から3Dモデル・見積・発注まで",
   "lead": "ONESTRUCTIONが、建設データ基盤と建設特化AIを組み合わせたクラウドサービス「Contex」を、第11回 JAPAN BUILD TOKYO（12月2〜4日、東京ビッグサイト）の建設DX展で展示しました。BUILT（黒岩裕子氏、12月3日）が伝えています。",
   "sections": [
    {
@@ -2135,6 +2174,7 @@
   "kind": "funding",
   "date": "2026-12-05",
   "t": "Revitのアドインをノーコードで量産、インドの住宅をAIで配置、動画からGaussian Splattingの現況。Bentley出資のアクセラレーターが選んだ建設スタートアップ7社",
+  "st": "Bentley出資アクセラレーター｜Revitノーコード・AI配置など建設スタートアップ7社",
   "lead": "AEC Magazineのイベントから生まれたアクセラレーター「NXT Activate」が、最初の支援先7社を発表しました。100社を超える応募から選ばれた顔ぶれは、建築の道具がこの先どこへ向かうかの見取り図になっています。AEC Magazine（Martyn Day氏、12月3日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -2190,6 +2230,7 @@
   "kind": "update",
   "date": "2026-12-05",
   "t": "RevitのAI助手「Autodesk Assistant」がプレビューを卒業、正式版に。インストールから外せず、Revitとは別の周期で更新される",
+  "st": "Autodesk Assistant正式版｜RevitのAIアシスタントがプレビュー卒業",
   "lead": "Revitの中で動くAutodesk公式のAI助手「Autodesk Assistant」が、テクニカルプレビューから一般提供に移ったと報じられました。revit.news（Mohamed Khettab氏、12月2日）が、CAD notesの11月30日の報道をもとに伝えています。",
   "sections": [
    {
@@ -2231,6 +2272,7 @@
   "kind": "howto",
   "date": "2026-12-05",
   "t": "手描きの間取り1枚から、法規チェック・構造チェックを通ってRevitの図面41枚まで。CAD/BIMスクールFRENZがClaudeと自作MCPで組んだ「BIMスタジオ」",
+  "st": "BIMスタジオ｜FRENZがClaudeと自作MCPで手描き間取りからRevit図面41枚",
   "lead": "CAD・BIMのスクールを運営するFRENZが、手描きプランの読み取りから図面のPDF出力までを一つの画面で進める「BIMスタジオ Revit版」をnoteで公開しました（12月2日）。裏で動くのはClaude、Revitとのつなぎは自作のMCPです。",
   "sections": [
    {
@@ -2298,6 +2340,7 @@
   "kind": "update",
   "date": "2026-12-04",
   "t": "Vectorworks 2027、AI画像はNano Bananaへ、AIアシスタントは画面の中へ。MCPサーバーはUpdate 2で早期アクセスが始まった",
+  "st": "Vectorworks 2027のAI｜Nano Banana画像生成とMCPサーバー早期アクセス",
   "lead": "Vectorworks 2027の中身を、開発陣への取材でまとめたArchitoshの特集記事（Anthony Frausto-Robledo氏、12月2日）から、AIまわりを中心に紹介します。",
   "sections": [
    {
@@ -2363,6 +2406,7 @@
   "kind": "launch",
   "date": "2026-12-04",
   "t": "DWGやRevitのファイルをチャットに上げ、言葉で直させて持ち帰る。設備図のAI「AutoMEP」がChatGPTとClaudeから使えるように",
+  "st": "AutoMEP｜ChatGPT・ClaudeからDWG・Revitの設備図をAIで修正",
   "lead": "AutoCADとRevitで設備（MEP）の作図をするAIツール「AutoMEP」が、ChatGPTの中から使えるようになり、Claudeとの接続も製品ページに載りました。revit.news（Mohamed Khettab氏、12月3日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -2415,6 +2459,7 @@
   "kind": "case",
   "date": "2026-12-04",
   "t": "熟練者の判断基準を、AIに聞けば根拠つきで返ってくる形へ。三菱地所ホームとアンドパッドが技術マニュアル約9000件のAI化に着手",
+  "st": "三菱地所ホーム×アンドパッド｜技術マニュアル約9000件をAI化",
   "lead": "三菱地所ホームが、アンドパッドと組んで、社内に散らばる約9000件の技術マニュアルや通知書をAIで探せるようにする共同プロジェクトを始めました。BUILT（12月3日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -2463,6 +2508,7 @@
   "kind": "launch",
   "date": "2026-12-03",
   "t": "スケッチや平面図を渡せば、ブラウザの中でAIが3Dの案を組む。VR設計ツール「Arkio」が3.0でWebアプリとAI設計エージェントに乗り換え",
+  "st": "Arkio 3.0｜スケッチや平面図からAIが3D案、Webアプリ化",
   "lead": "VRで建物のボリュームを検討するツールとして知られたArkioが、バージョン3.0でブラウザで動くWebアプリになり、モデリング機能の上にAIの設計エージェントを載せました。AEC Magazine（Martyn Day氏、12月2日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -2527,6 +2573,7 @@
   "kind": "launch",
   "date": "2026-12-03",
   "t": "コマンドラインに「Ask」と打てば、AIが図面を調べて直し、新しいコマンドまで書く。Higharc共同創業者がつくったブラウザCAD「Aircad」",
+  "st": "Aircad｜Higharc共同創業者のブラウザCAD、AskコマンドでAIが作図",
   "lead": "住宅メーカー向けBIMのHigharcで共同創業者・CTOだったPeter Boyer氏が、ブラウザで動く2D作図と3Dソリッドモデリングのアプリ「Aircad」をつくりました。AIエージェントを作図の中心に置いた設計です。AEC Magazine（Martyn Day氏、12月2日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -2589,6 +2636,7 @@
   "kind": "launch",
   "date": "2026-12-03",
   "t": "好きな画像を選ぶだけで、注文住宅の外観・内観・間取りが約3分で一つの家に。リクルートが「Nano Banana 2」を使うiOSアプリ「おうちメーカー by SUUMO」",
+  "st": "おうちメーカー by SUUMO｜Nano Banana 2で注文住宅の外観・間取りを約3分",
   "lead": "リクルートは11月30日、生成AIで注文住宅の外観、内観、間取りのイメージをつくれるiOSアプリ「おうちメーカー by SUUMO」の提供を始めました。BUILT（黒岩裕子氏、12月1日）の発表会の記事をもとにまとめます。",
   "sections": [
    {
@@ -2646,6 +2694,7 @@
   "kind": "launch",
   "date": "2026-12-02",
   "t": "Revitに英語で頼めば、壁も集計もシートもできる。シンガポール発のAIアドイン「Loopi」がAutodesk Marketplaceに登場、50要素を超える変更は先に確認",
+  "st": "Loopi｜Revitに英語で指示するAIアドイン、Autodesk Marketplaceに登場",
   "lead": "シンガポールのEDC Techが、Revit 2026と2027で使えるAIアシスタントのアドイン「Loopi」をAutodesk Marketplaceに出しました。ふだんの英語で頼んだことを、開いているモデルへの変更に置き換えます。revit.news（Mohamed Khettab氏、11月21日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -2709,6 +2758,7 @@
   "kind": "launch",
   "date": "2026-12-02",
   "t": "AIに書かせたPythonの道具を、Revitのリボンに並べて使い回す。豪Black Gridの「ShadowGrid」は、実行のたびにAIの料金がかからない",
+  "st": "ShadowGrid｜AIで書いたPythonツールをRevitのリボンに並べる",
   "lead": "オーストラリアのBlack Gridが、自分でつくったPythonの道具をRevitの中で動かすための有料アドイン「ShadowGrid」を出しました。道具を書くのは、使う人が選んだAIアシスタントです。revit.news（Mohamed Khettab氏、11月20日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -2768,6 +2818,7 @@
   "kind": "update",
   "date": "2026-12-02",
   "t": "朝のKY活動で、AIが危険ポイントと対策の候補を並べる。決めるのは職長。リバスタ「Buildee 電子KY」がAI機能のβ版を現場で試行",
+  "st": "Buildee 電子KY｜リバスタがKY活動にAIで危険ポイントと対策を提案",
   "lead": "リバスタが、建設現場の施工管理サービス「Buildee」のオプション「Buildee 電子KY」に、KY（危険予知）活動を支えるAI機能をβ版として加えると11月13日に発表しました。BUILT（11月30日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -2823,6 +2874,7 @@
   "kind": "update",
   "date": "2026-12-01",
   "t": "Revitの中のAIは「何でも屋」ではなく、6つの仕事の専門家になった。Autodeskが示したAssistantの得意分野と、結果の確かめ方",
+  "st": "Autodesk Assistant for Revit｜得意な6つの仕事と結果の確かめ方",
   "lead": "Autodeskが、Revitに入ったAIアシスタント「Autodesk Assistant」がいま得意な仕事と、その結果を確かめる方法をまとめました。AutodeskのAECブログに11月25日に載った連載「Prompt to Practice」の第1回で、revit.news（Mohamed Khettab氏、11月27日）が要点を紹介しています。その記事をもとにまとめます。",
   "sections": [
    {
@@ -2888,6 +2940,7 @@
   "kind": "launch",
   "date": "2026-12-01",
   "t": "Revitのアドイン集が、AIの入口に生まれ変わった。「AEC Pilot」はAIチャットとMCPサーバーで、Autodeskの9つのソフトをAIに開く",
+  "st": "AEC Pilot｜Revitアドイン集がAIチャットとMCPサーバーに",
   "lead": "エストニアの7Dimensionsが、Revit向けアドイン「HMK Tools for Revit」の名前を「AEC Pilot」に変え、AIを中心に作り直しました。Revitの中のAIチャットと、外のAIアプリからつなげるMCPサーバーを積み、AutoCADや3ds Maxなど計9つのAutodeskソフトに対応します。revit.news（Mohamed Khettab氏、11月23日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -2947,6 +3000,7 @@
   "kind": "launch",
   "date": "2026-12-01",
   "t": "現場写真と工程表から、AIが粗利の落ち込みを先に見つける。アンドパッドが住宅会社向けに「ANDPAD 住宅経営AI」を開始",
+  "st": "ANDPAD 住宅経営AI｜現場写真と工程表から粗利の悪化を予測",
   "lead": "アンドパッドが11月24日、住宅会社向けの「ANDPAD 住宅経営AI」の提供を始めました。打ち合わせからアフターサービスまでのデータを一つにまとめ、現場監督の仕事を受け持つAIエージェントと、専門チームの伴走支援を組み合わせます。BUILT（11月26日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3008,6 +3062,7 @@
   "kind": "launch",
   "date": "2026-11-30",
   "t": "Revitの3Dビューが、材質も照明も設定しないまま約1分でフォトリアルに。AIレンダリング「Raya」がRevitに入り、部分修正と動画まで出す",
+  "st": "Raya｜Revitの3Dビューを約1分でフォトリアルにするAIレンダリング",
   "lead": "AIビジュアライゼーションのサービスRayaが、Revit用のプラグインを出しました。開いている3Dビューを取り込み、欲しい雰囲気を言葉で伝えると、クラウドで画像が作られてRevitの中に戻ってきます。revit.news（Mohamed Khettab氏、11月24日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3057,6 +3112,7 @@
   "kind": "launch",
   "date": "2026-11-30",
   "t": "無料・オープンソースの「Model MCP」で、ClaudeがRevitのモデルを直接読んで直す。79の道具、読み取り専用スイッチ、取り消しの記録つき",
+  "st": "Model MCP｜無料オープンソース、ClaudeがRevitモデルを読んで直す",
   "lead": "BIMコーディネーターのDinar Sharafutdinov氏が作った無料のRevitアドイン「Model MCP」が、Autodeskのアプリストアに載りました。ClaudeなどのAIアプリを、開いているRevitのモデルにつなぎ、ふつうの言葉で問い合わせ、チェックし、編集できます。revit.news（Mohamed Khettab氏、11月25日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3112,6 +3168,7 @@
   "kind": "update",
   "date": "2026-11-30",
   "t": "若手が1日かけていた「絵工程」を、AIが図面から描く。Kencopa工程AIエージェントが建機・資材の配置まで実寸で置き、パワポで出す",
+  "st": "Kencopa工程AIエージェント｜図面から絵工程を自動作成、パワポ出力",
   "lead": "KENCOPAが11月24日、建設業務向けのAIエージェント「Kencopa工程AIエージェント」に、図面から絵工程を自動で作る機能を加えると発表しました。提供は2026年度中の予定です。BUILT（11月25日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3168,6 +3225,7 @@
   "kind": "update",
   "date": "2026-11-29",
   "t": "Archicadに「AI前提の上位プラン」ができた。MCPサーバーとAI Spacesで、事務所の基準書や法規をモデルに当てて確かめる",
+  "st": "Archicad AIプラン｜MCPサーバーとAI Spacesで基準書・法規チェック",
   "lead": "GraphisoftがIGNITE 2026で、新しいサブスクリプション「Archicad Max」を発表しました。MCPサーバー（ベータ）、強化したAIアシスタント、事務所の資料を覚えさせる「AI Spaces」をひとまとめにした、AIで仕事をする事務所向けのプランです。Architosh（Anthony Frausto-Robledo氏、10月23日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3226,6 +3284,7 @@
   "kind": "report",
   "date": "2026-11-29",
   "t": "ノートPCで120BのAIと90GBの3Dシーンが回る時代へ。SIGGRAPH 2026で見えた、建築CGの次の道具",
+  "st": "SIGGRAPH 2026まとめ｜ノートPCで120BのAI、建築CGの次の道具",
   "lead": "7月にロサンゼルスで開かれたCGの国際会議SIGGRAPH 2026を、Architoshの3D業界のベテラン編集者Akiko Ashley氏が建築・建設の目線で振り返りました。手元で動くAI、3Dの基盤モデル、Gaussian Splattingが並んだ会場の様子をまとめます（8月10日の記事）。",
   "sections": [
    {
@@ -3282,6 +3341,7 @@
   "kind": "launch",
   "date": "2026-11-29",
   "t": "BIMは「見るもの」から「積算と工程の出発点」へ。現場チャットのdirectが、IFCから概算と工程表を出す「BIM LENS」を構想",
+  "st": "BIM LENS｜directがIFCから概算と工程表を出す構想",
   "lead": "建設現場向けのビジネスチャット「direct」を手がけるL is Bが、directを自律して動く“現場OS”に育てる道筋と、グループ3社で取り組むBIMの基盤構想を発表しました。BUILT（石原忍氏、11月25日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3337,6 +3397,7 @@
   "kind": "update",
   "date": "2026-11-28",
   "t": "BIM調整ソフトの中身に、使い慣れたAIから直接聞ける。ReviztoがMCPサーバーとAPIを出した",
+  "st": "Revizto MCPサーバー｜BIM調整ソフトにAIから直接質問",
   "lead": "BIMの干渉チェックや指摘管理に使われるReviztoが、プロジェクトのデータをClaudeやChatGPT、Geminiなど好きなAIから言葉で問い合わせられるMCPサーバーを発表しました。Architosh（8月6日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3397,6 +3458,7 @@
   "kind": "forecast",
   "date": "2026-11-28",
   "t": "Autodeskの AI は「聞けば答える」から「先回りして束ねる」へ。2027年にアシスタントを独立した基盤にする",
+  "st": "Autodesk AIの方針｜2027年にアシスタントを独立した基盤へ",
   "lead": "Autodesk University 2026で、AutodeskがAIアシスタントの数年がかりの作り直しを予告しました。一つのアプリの中の質問箱から、Forma、Fusion、Flowをまたいでチームとデータと道具を束ねる役に変える計画です。Architosh（10月8日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3452,6 +3514,7 @@
   "kind": "case",
   "date": "2026-11-28",
   "t": "所長がBIMに残したひと言が、ほかの現場の若手に届く。西松建設がAutodesk FormaとAIエージェントをつないで実証",
+  "st": "西松建設｜Autodesk Forma×AIエージェントで所長の知見を共有",
   "lead": "西松建設とEdgeLabが、BIMに残された現場所長の気付きをAIでノウハウにまとめ、現場をまたいで使えるようにする実証を始めました。BUILT（11月27日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3506,6 +3569,7 @@
   "kind": "update",
   "date": "2026-11-27",
   "t": "図面を「指摘する」AIが、「直して描く」側に回った。NomicがCAD作図を始め、RevitとAutoCADの中にも入る",
+  "st": "Nomic｜図面チェックAIがRevit・AutoCAD内で作図まで",
   "lead": "図面のチェックをAIでするNomicが、CADファイルを自分で描き、指摘どおりに図面を直す機能を加えました。RevitとAutoCADのアドインも配り始めています。AEC Magazine（11月25日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3562,6 +3626,7 @@
   "kind": "launch",
   "date": "2026-11-27",
   "t": "モデルを組む前に、AIが「条件を満たす案」を並べる。Archicadの親会社が、AIありきで一から書いた設計基盤「Nemetschek Creator」",
+  "st": "Nemetschek Creator｜Archicadの親会社がAI前提で作った設計基盤",
   "lead": "Graphisoftの発表会IGNITE 2026で、Nemetschekグループの新しいクラウド設計基盤「Nemetschek Creator」が紹介されました。ChatGPTの後に、AIエージェントを前提に設計されたとされます。Architosh（Anthony Frausto-Robledo氏、10月19日）の分析記事をもとにまとめます。",
   "sections": [
    {
@@ -3617,6 +3682,7 @@
   "kind": "launch",
   "date": "2026-11-27",
   "t": "200m²のオフィスを7分でスキャン、AIがレイアウトを3案。skyACEの「Scan2BIM」は、現況調査から提案までをスマホから始める",
+  "st": "Scan2BIM｜skyACEが200m²を7分でスキャン、AIがレイアウト3案",
   "lead": "スマホでDWGのCADを編集できるアプリ「VinaCAD」に、LiDARで現況をスキャンしてBIMにし、AIがレイアウト案を出す「Scan2BIM」が加わりました。skyACEが11月24日に発表したと、BUILT（11月26日）が伝えています。",
   "sections": [
    {
@@ -3670,6 +3736,7 @@
   "kind": "update",
   "date": "2026-11-26",
   "t": "法規チェックが、Revitを開かずに回り続ける。Kestrel LabsがFormaとつながり、指摘をブラウザの3Dで見せる",
+  "st": "Kestrel Labs｜Formaと連携、Revitを開かず法規チェック",
   "lead": "Revitの中で建築基準のチェックをするKestrel Labsが、AutodeskのFormaとの連携、ブラウザで見られる3Dの指摘画面、決まった日時に自動で回るチェックを加えました。Architosh（Anthony Frausto-Robledo氏、11月25日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3725,6 +3792,7 @@
   "kind": "report",
   "date": "2026-11-26",
   "t": "Revitで壁327枚を自動で立てた。それでも本番には早い。GPT-6 AstraのBIM実験を並べて見えた、AIモデラーの実力",
+  "st": "GPT-6 AstraでRevit｜壁327枚を自動作成したBIM実験",
   "lead": "OpenAIのGPT-6 Astraが、図面や写真、指示から3Dモデルをつくれるとして、建築の実務者が次々に試しています。AEC Magazine（Martyn Day氏、10月11日）が、Revit、Rhino、Blenderなどでの実験を集め、BIMモデラーとしての実力と課題を検証しました。",
   "sections": [
    {
@@ -3777,6 +3845,7 @@
   "kind": "launch",
   "date": "2026-11-26",
   "t": "2Dの図面から、IFCのBIMと見積書が出てくる。国内の図面を数十万件学んだKKGの「国産建設AI」",
+  "st": "KKGの国産建設AI｜2D図面からIFCのBIMと見積書を作成",
   "lead": "国内の建設図面を数十万件学習したAIで、2Dの図面からBIMや見積書をつくるKK Generation（KKG）のツール群を、BUILT（宮裡將揮氏、11月25日）がJAPAN BUILD OSAKAの取材記事で紹介しました。",
   "sections": [
    {
@@ -3834,6 +3903,7 @@
   "kind": "update",
   "date": "2026-11-25",
   "t": "Cinema 4Dの雑務を、ClaudeやChatGPTに渡す。Maxonが本体にMCPサーバーを内蔵、AIの操作はすべてUndoと記録に残る",
+  "st": "Cinema 4D MCPサーバー｜MaxonがClaude・ChatGPT連携を本体に内蔵",
   "lead": "Maxonが、Cinema 4Dの最新版にMCPサーバーを組み込みました。外のAIアシスタントが、開いているCinema 4Dを公式のAPI経由で操作できます。Architosh（Anthony Frausto-Robledo氏、10月8日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3887,6 +3957,7 @@
   "kind": "launch",
   "date": "2026-11-25",
   "t": "構造設計のソフト群に、AIが横串で入る。Allplanが「Allplan Max」を発表、言葉で機能を作り、MCPで外のAIエージェントともつながる",
+  "st": "Allplan Max｜構造設計ソフトにAI、MCPで外部エージェント連携",
   "lead": "NemetschekグループのAllplanが、エンジニアリング向けのAI群「Allplan Max 2027」を発表しました。モデリングから解析、詳細図、製作まで、同社の複数の製品にAIを入れるものです。AEC Magazine（10月28日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -3934,6 +4005,7 @@
   "kind": "update",
   "date": "2026-11-25",
   "t": "現場のOJTを、動画とAIチャットで肩代わりする。ワット・コンサルティングの建設eラーニング「Construction Boarding +」",
+  "st": "Construction Boarding +｜動画とAIチャットの建設eラーニング",
   "lead": "ワット・コンサルティングが、建設業向けeラーニング「Construction Boarding」にAIチャットボットを載せた「Construction Boarding +」を2026年10月に出しました。BUILT（宮裡將揮氏、11月23日）の、JAPAN BUILD OSAKAの建設DX展での取材記事をもとにまとめます。",
   "sections": [
    {
@@ -3986,6 +4058,7 @@
   "kind": "update",
   "date": "2026-11-24",
   "t": "構造の計算はAIに任せない。MotifがBuro Happoldの「BHoM」を取り込み、AIは意図を読み、計算は決まった手順で回すBIMへ",
+  "st": "Motif×BHoM｜構造計算はAIに任せないBIM",
   "lead": "元Autodesk共同CEOのAmar Hanspal氏が率いるブラウザBIM「Motif」が、英国の構造・設備エンジニアリング会社Buro Happoldのオープンソース基盤「BHoM（Buildings and Habitats object Model）」を、形状の読み込みではなくネイティブに組み込みました。ロンドンでの実演と、同時に公開されたAPIについて、AEC Magazine（Martyn Day氏、11月23日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -4048,6 +4121,7 @@
   "kind": "update",
   "date": "2026-11-24",
   "t": "図面チェックは書き出したPDFではなくRevitモデルの中で。PirrosのAI品質管理は、見つけた不備をAIエージェント「Mira」が直接直す",
+  "st": "Pirros｜Revitモデル内でAIが図面チェック、Miraが不備を修正",
   "lead": "建築家・エンジニア向けの「AIプロジェクトハブ」を掲げるPirrosが、AIを使った品質管理システム（QMS）を追加しました。Revitのプロジェクト全体を、法規、事務所の標準、特記仕様、モデルの状態に照らして設計の途中から確認し、見つけた不備はAIエージェントに直させることもできます。AEC Magazineの記事（10月7日）をもとにまとめます。",
   "sections": [
    {
@@ -4103,6 +4177,7 @@
   "kind": "launch",
   "date": "2026-11-24",
   "t": "3DCGの技術が、ロボットを育てる仮想空間になる。積木製作が「デジタルツイン×フィジカルAI」を本格始動、廃校で計測からロボ検証まで",
+  "st": "積木製作｜デジタルツイン×フィジカルAIを本格始動、廃校で検証",
   "lead": "航空・鉄道・建設分野でxRコンテンツを10年以上つくってきた積木製作が、「デジタルツイン×フィジカルAI」事業を本格的に始めたと11月10日に発表しました。現場の3D計測から、NVIDIAの環境でのロボットシミュレーション、実機での検証までをまとめて提供し、OpenUSD形式のシーンやアセットの制作も受託します。BUILT（11月20日）の記事をもとにまとめます。",
   "sections": [
    {
@@ -4158,6 +4233,7 @@
   "kind": "launch",
   "date": "2026-11-23",
   "t": "Forma、Procore、SharePointをAIが見張り続ける。Ageiroの「Ark Watcher」は、人が各システムを見回る確認作業を置き換える",
+  "st": "Ark Watcher｜Ageiroのエージェントが Forma・Procore・SharePointを監視",
   "lead": "建設プロジェクトの情報は、Autodesk Forma、Oracle Aconex、Procore、SharePoint、Dropboxと、いくつものシステムに散らばっています。Ageiroは、それらをAIが休まず見張り、気になる変化や食い違いを担当チームに知らせる「Ark Watcher」を発表しました。AEC Magazineの記事（11月10日）をもとにまとめます。",
   "sections": [
    {
@@ -4217,6 +4293,7 @@
   "kind": "report",
   "date": "2026-11-23",
   "t": "AIで作った社内ツールは、誰が責任を持つのか。CAD連携25年のAMC Bridge社長が示す「自作アプリ」の線引き",
+  "st": "AIで作った社内ツールの責任は誰に｜AMC Bridge社長の線引き",
   "lead": "AIに頼めば、プログラミングを知らない人でも業務ツールが作れるようになりました。その結果、設計事務所や施工会社の中に、説明書も持ち主もない自作アプリが増えています。CADベンダー向けのソフト開発を25年続けるAMC BridgeのIgor Tsinman社長が、AEC Magazineのインタビュー（11月2日）でその扱い方を語りました。",
   "sections": [
    {
@@ -4283,6 +4360,7 @@
   "kind": "funding",
   "date": "2026-11-23",
   "t": "AIが画面を出て、災害現場で体を動かす。大林組と東北大が「タフ・フィジカルAI」の共創研究所を5年間設置",
+  "st": "大林組×東北大｜タフ・フィジカルAI共創研究所を設置",
   "lead": "大林組と東北大学が、東北大学タフ・サイバーフィジカルAI研究センターの中に「大林組×東北大学 次世代建設技術共創研究所」を設けました。条件の悪い現場でもロボットや自動運転の機械が自律して動く「タフ・フィジカルAI」を、研究から現場での実装まで一体で進めます。BUILTの記事（11月16日）をもとにまとめます。",
   "sections": [
    {
@@ -4340,6 +4418,7 @@
   "kind": "update",
   "date": "2026-11-22",
   "t": "3ds Maxが言葉でシーンを書き換え、外のClaudeやChatGPTも迎え入れる。2027.3で公式AIとMCP、動くスプラットまで入った",
+  "st": "3ds Max 2027.3｜公式AIとMCP、言葉でシーン編集",
   "lead": "Autodeskが3ds Max 2027.3を出しました。内蔵のAutodesk Assistantがシーンを読むだけでなく書き換えられるようになり、ClaudeやChatGPTなど外のAIからつなぐMCPサーバーも加わっています。Gaussian Splatのビューポート表示と、時間で動く4DGSの読み込みも入りました。CG Channelの記事と、Radiance Fieldsの記事（11月19日）をもとにまとめます。",
   "sections": [
    {
@@ -4400,6 +4479,7 @@
   "kind": "forecast",
   "date": "2026-11-22",
   "t": "Autodesk、Nemetschek、Trimble、Bentleyは「成熟の頂上」にいる。AIエージェントが席数ライセンスを削るという読み",
+  "st": "Autodesk・Nemetschek・Trimble・Bentley｜AIエージェントが席数ライセンスを削る",
   "lead": "建築ソフトの大手4社は製品の成熟曲線の頂点に達していて、AIは新しい成長曲線になるのか、それとも高原を延ばすだけなのか。Architoshに11月19日、BIMソフト会社NeoBIMのCPO、ビプラブ・サルカー博士の寄稿が載りました。筆者の主張と、挙げている数字をまとめます。",
   "sections": [
    {
@@ -4465,6 +4545,7 @@
   "kind": "funding",
   "date": "2026-11-22",
   "t": "創業104年の地場ゼネコンが、AIを使う側から売る側へ。静岡の橋本組がAI insideと国産LLMで新事業",
+  "st": "橋本組｜静岡の地場ゼネコンがAI insideと国産LLMで新事業",
   "lead": "静岡県焼津市の地場ゼネコン、橋本組（1922年創業）を傘下に持つ橋本ホールディングスと、AI insideが、国産LLMを使ったAIサービスの事業化に乗り出します。11月16日に共同で発表しました。建設現場を実証の場にし、2027年1月ごろからサービス提供を始める計画です。BUILTの記事（11月20日）をもとにまとめます。",
   "sections": [
    {
@@ -4532,6 +4613,7 @@
   "kind": "launch",
   "date": "2026-11-21",
   "t": "敷地からLoD 400と図面一式まで、AIが計画を出して人が承認する。Snaptrude Agentが設計の流れごと引き受けにきた",
+  "st": "Snaptrude Agent｜敷地からLoD 400と図面一式までAIが計画",
   "lead": "ブラウザで動くBIMプラットフォームのSnaptrudeが、AIエージェント「Snaptrude Agent」を出しました。敷地分析からのボリューム案出し、LoD 400のBIM化、構造と設備、事務所の基準に合わせた図面セットまで、設計の流れをまるごと手伝うといいます。AEC Magazineの記事（10月29日）をもとにまとめます。",
   "sections": [
    {
@@ -4591,6 +4673,7 @@
   "kind": "funding",
   "date": "2026-11-21",
   "t": "図面チェックAIのArchiboostが620万ドル調達。次は「この変更がどこに響くか」を答えるAIへ",
+  "st": "Archiboost｜図面チェックAIが620万ドル調達",
   "lead": "施工図書の誤りや抜け、整合の食い違いをAIで見つけるArchiboostが、620万ドル（プレシードとシード）を調達しました。次に作るのは、設計の要素と、それを縛る法規や要求、決定をつなぐ「建物情報のつながったモデル」です。AEC Magazineの記事（11月11日）をもとにまとめます。",
   "sections": [
    {
@@ -4656,6 +4739,7 @@
   "kind": "case",
   "date": "2026-11-21",
   "t": "工程表はベテランの頭の中からAIへ。錢高組が自社の歩掛を学んだ「Kencopa工程AIエージェント」を使いはじめた",
+  "st": "錢高組｜Kencopa工程AIエージェントで工程表を作成",
   "lead": "中堅ゼネコンの錢高組が、KENCOPAの建設業務特化型AIエージェント「Kencopa工程AIエージェント」の利用を始めました。図面、仕様書、見積調書を渡すと、自社の歩掛を学んだAIが工程案を出します。個人の経験に頼ってきた工程づくりを、組織の知識として残すのが狙いです。BUILTの記事（11月13日）をもとにまとめます。",
   "sections": [
    {
@@ -4713,6 +4797,7 @@
   "kind": "launch",
   "date": "2026-11-20",
   "t": "BIMモデルの中にAIが住みはじめた。Qonic AIは「防火性能のない窓を探して直して」を言葉だけで片づける",
+  "st": "Qonic AI｜BIMモデルを言葉で検索・修正",
   "lead": "クラウドで共同作業するBIMプラットフォームQonicが、モデルの中で直接動くAIエージェント群「Qonic AI」を出しました。外部のAIアシスタントからモデルを触れるMCPサーバーも同時に公開。属性の穴埋め、集計表づくり、形の編集まで、言葉で頼めるようになります。AEC Magazineの記事（11月5日）をもとにまとめます。",
   "sections": [
    {
@@ -4777,6 +4862,7 @@
   "kind": "launch",
   "date": "2026-11-20",
   "t": "ベテランの段取りをAIエージェントに残す。TrimbleがConnectにAIを組み込み「Agent Studio」を発表",
+  "st": "Trimble Agent Studio｜Connectに組み込むAIエージェント",
   "lead": "Trimbleが年次ユーザー会議Dimensionsで、共通データ環境（CDE）のTrimble ConnectにAIを組み込むと発表しました。点群からの設計案づくり、言葉からの構造モデル、音声での現場検査、契約リスクの分析まで、設計から運用までをAIでつなぐ構想です。社員の手順や知恵をAIエージェントに残す「Trimble Agent Studio」も出てきました。AEC Magazineの記事（11月10日）をもとにまとめます。",
   "sections": [
    {
@@ -4839,6 +4925,7 @@
   "kind": "forecast",
   "date": "2026-11-20",
   "t": "日建設計の次期社長が「AI徹底活用」を宣言。人に残るのは合意形成と、成果で対価を得る設計",
+  "st": "日建設計の次期社長がAI徹底活用を宣言",
   "lead": "日本最大級の組織設計事務所、日建設計の次期社長に勝山太郎氏が決まりました。2027年1月1日の就任を前に、AIを設計と価値づくりに徹底して使い、設計プロセスを変えると語っています。AIにはできない仕事として挙げたのは、多くの関係者の思いを一つにまとめる合意形成でした。BUILTのインタビュー記事（11月12日）をもとにまとめます。",
   "sections": [
    {
@@ -4903,6 +4990,7 @@
   "kind": "report",
   "date": "2026-11-19",
   "t": "AIに本物の絵筆を持たせたら。GPT-6 Astraが安いロボットアームで描いたゴールデンゲートブリッジ",
+  "st": "GPT-6 Astraがロボットアームで描いた絵",
   "lead": "机の上の小さなロボットアームに絵筆をつけ、カメラを置き、橋の写真を見せて「同じ景色を描いて」と頼む。OpenAIのGPT-6 Astraを使ったこの実験は、9月の公開直後から大きな話題になりました。サム・アルトマンCEOも「欲しい」と反応しています。誰が、何を使い、AIはどうやって描いたのか。元の情報をたどりました。",
   "sections": [
    {
@@ -4961,6 +5049,7 @@
   "kind": "launch",
   "date": "2026-11-19",
   "t": "平面図ツールが、90秒で3Dの建物を立てる。インテリア向けCAD「Rayon」V4がAIエージェントとAIレンダリングを積んだ",
+  "st": "Rayon V4｜インテリアCADが90秒で3D、AIレンダリング搭載",
   "lead": "AutoCADとSketchUpのあいだに、AI前提の道具が割り込んできました。パリ発のブラウザCAD「Rayon」が11月18日にV4を出し、3Dの画面、AIエージェント、静止画と動画をつくるAIレンダリングを一度に加えています。",
   "sections": [
    {
@@ -5013,6 +5102,7 @@
   "kind": "launch",
   "date": "2026-11-19",
   "t": "写真1枚から、AIがパラメトリックな窓をつくる。Enscapeの共同創業者が仕掛けるブラウザBIM「Pliera」",
+  "st": "Pliera｜Enscape共同創業者のブラウザBIM、写真から窓を作るAI",
   "lead": "Enscapeを生んだ人が、次はBIMそのものに手を出しました。ドイツ・カールスルーエのNeoBIMが、クラウドBIM「Pliera」を11月末のBIM World Munichで打ち出します。AEC Magazineが11月18日に中身を詳しく伝えました。",
   "sections": [
    {
@@ -5062,6 +5152,7 @@
   "kind": "launch",
   "date": "2026-11-19",
   "t": "図面を上げれば、AIが部屋と建材を拾い出す。LIXILが見積ツール「CRASFL」にAI見積、積算40分を15分へ",
+  "st": "LIXIL CRASFL｜図面からAI見積、積算40分を15分に",
   "lead": "建材メーカーが、拾い出しの手間ごとAIで引き取りに来ました。LIXILは11月17日、住宅建材の見積・提案ツール「CRASFL（クラスフル）」の新機能として「AI見積システム」の展開を始めています。",
   "sections": [
    {
@@ -5109,6 +5200,7 @@
   "kind": "update",
   "date": "2026-11-18",
   "t": "V-Rayを、ClaudeやChatGPTが外から動かす。Chaosが V-Ray CollectionにMCPとAIアシスタントを入れた",
+  "st": "V-Ray MCP｜ChaosがV-Ray CollectionにAIアシスタント",
   "lead": "レンダラーの設定を覚える時代が終わりかけています。Chaosは11月6日、V-Ray・Vantage・Veras・Animaをまとめた「V-Ray Collection」の大型アップデートを発表しました。中心にあるのは、外のAIアシスタントがレンダラーにつながる仕組みと、レンダラーの中に入ったAIです。",
   "sections": [
    {
@@ -5164,6 +5256,7 @@
   "kind": "update",
   "date": "2026-11-18",
   "t": "Rhino 9が出た。開発者はClaudeで3倍速くなり、AIエージェントがRhinoに入る「RhinoAI」も登場",
+  "st": "Rhino 9リリース｜RhinoAIでAIエージェントがRhinoに",
   "lead": "3年ぶりのRhinoは、中身よりも作り方の変化が目を引きます。McNeelは10月28日にRhino 9をWindowsとMac向けに出しました。10月のRhino World 2026では、開発者がClaudeで仕事の速さが3倍になったと話し、AIエージェントをRhinoにつなぐオープンソースのプラグイン「RhinoAI」も紹介されました。",
   "sections": [
    {
@@ -5218,6 +5311,7 @@
   "kind": "launch",
   "date": "2026-11-18",
   "t": "図面PDFを上げて3〜5分、木造住宅一棟の積算明細が出る。「建築知能 住宅積算AI」が11月30日まで無料β",
+  "st": "建築知能 住宅積算AI｜図面PDFから3〜5分で木造住宅の積算",
   "lead": "住宅の積算で一番時間を食う拾い出しを、AIが受け持ちます。アーキロイドとウッドステーションは11月17日、図面PDFから木造住宅一棟を積算するクラウドサービス「建築知能 住宅積算AI」のβテストを発表しました。11月30日まで無料で、全機能を使えます。",
   "sections": [
    {
@@ -5267,6 +5361,7 @@
   "kind": "launch",
   "date": "2026-11-17",
   "t": "AIエージェントに、ベテランの段取りを渡す。Autom8Labsが建設向け「MCPスキル」22本を無料公開",
+  "st": "Autom8Labs｜建設向けMCPスキル22本を無料公開",
   "lead": "AIをRevitや3ds Maxにつなぐ道具はそろってきました。足りなかったのは、つないだ後にどう仕事を進めるかという手順です。Autom8Labsは11月3日、経験のある実務者がたどる手順をAIエージェントに教える「MCPスキル」22本を無料で出しました。",
   "sections": [
    {
@@ -5316,6 +5411,7 @@
   "kind": "launch",
   "date": "2026-11-17",
   "t": "点群のデジタルツインに、言葉で聞く。オーストリアqaptureのAIエージェント「qentin」",
+  "st": "qentin｜点群デジタルツインに言葉で聞くAIエージェント",
   "lead": "レーザースキャンした建物は、撮った後に誰も開かないデータになりがちでした。オーストリアのスタートアップqaptureが出したAIエージェント「qentin」は、そのスキャンデータに話しかけて、設備や安全設備を探せるようにします。",
   "sections": [
    {
@@ -5366,6 +5462,7 @@
   "kind": "launch",
   "date": "2026-11-17",
   "t": "要件と図面を渡すと、国産AIがBIMを組む。ONESTRUCTION「Ishigaki-BIM(β)」がテスト参加者を募集",
+  "st": "Ishigaki-BIM(β)｜ONESTRUCTIONの国産AIがBIMを作成",
   "lead": "鳥取のONESTRUCTIONが、BIMモデルを生成するAIエージェント「Ishigaki-BIM(β)」のβテスト参加者の募集を11月4日に始めました。言葉で書いた要件や、建設図面・図表を渡すと、BIMモデルを生成します。",
   "sections": [
    {
@@ -5414,6 +5511,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "手書きスケッチ1枚、建物の写真1枚からBIMモデルが立つ。ACIMUSの建築AI「KIWARI」",
+  "st": "KIWARI｜ACIMUSの建築AI、手書きスケッチや写真からBIM",
   "lead": "図面を描き起こしてからBIMに入る、という順番が崩れはじめています。ブラウザで動くクラウドBIM「ACIMUS」が11月12日に出した「KIWARI」は、図面、手書きのスケッチ、ラフな間取り、建物の写真、文章から、編集できるBIMモデルを一気に生成します。",
   "sections": [
    {
@@ -5471,6 +5569,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "意匠・構造・設備の図面の食い違いをAIが洗い出す。フィーチャ「建築図面照合AI」が無償検証を開始",
+  "st": "建築図面照合AI｜意匠・構造・設備の食い違いをAIが検出",
   "lead": "図面チェックは、人が赤ペンで何日もかけてきた仕事です。フィーチャ株式会社は、分野も版も違う図面一式をひとつの建物として読み、食い違いの疑いがある箇所を抜き出す「建築図面照合AI」を開発し、導入前の無償検証の受付を11月16日に始めました。",
   "sections": [
    {
@@ -5522,6 +5621,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "建設専門の日本語AI「Ishigaki-AEC」、9B版は無料公開、API版はOpenAI互換で提供開始",
+  "st": "Ishigaki-AEC｜建設専門の日本語AI、9B版を無料公開",
   "lead": "ChatGPTに建設の専門用語を聞いて、的外れな答えが返ってきた経験はないでしょうか。ONESTRUCTIONは、公共工事標準仕様書や関連法令を追加で学ばせた建設特化の日本語AI「Ishigaki-AEC」のAPI提供を11月4日に発表しました。",
   "sections": [
    {
@@ -5568,6 +5668,7 @@
   "kind": "policy",
   "date": "2026-11-16",
   "t": "大学がBIMとAIエージェントを実務者に教える。工学院大学「BIM×AI建築人材養成プログラム」11月30日開講",
+  "st": "工学院大学 BIM×AI建築人材養成プログラム",
   "lead": "MCPやRAG、AIエージェントが、大学の建築の講座に並ぶようになりました。工学院大学は、建築・設計・施工・DXの実務者を対象にした「BIM×AI建築人材養成プログラム」の受講申込を始めています。",
   "sections": [
    {
@@ -5616,6 +5717,7 @@
   "kind": "report",
   "date": "2026-11-16",
   "t": "建築家はAIをどう使い、次にどこへ向かうのか。イェール大の2人が見た4つの流れ",
+  "st": "建築家のAI活用｜イェール大の2人が見た4つの流れ",
   "lead": "英国王立建築家協会の機関誌RIBA Journalに、イェール大学建築学部のフィル・バーンスタインとヴィンセント・ゲレーロが、設計・施工の実務者との対話をもとに、建築でAIが急速に伸びている領域を整理したエッセイを書いています。",
   "sections": [
    {
@@ -5667,6 +5769,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "ChatGPT・Codex・Claude Codeが、開いている3ds Maxを直接動かす。無料の「Max Ultra MCP」",
+  "st": "Max Ultra MCP｜ChatGPT・Claude Codeで3ds Maxを操作（無料）",
   "lead": "3ds Maxを立ち上げたまま、AIに「この平面図から壁を立てて」と頼む。Max Ultra MCPは、MCPに対応したAIを起動中の3ds Maxにつなぐ橋渡しの道具です。ChatGPT Desktop、Codex、Claude Codeでの使い方が案内されていて、MaxPkgでは無料で配られています。",
   "sections": [
    {
@@ -5727,6 +5830,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "Claudeが3ds MaxのMaxScriptを書き、動くまで直し続ける。オープンソースの「3dsmax-mcp」",
+  "st": "3dsmax-mcp｜ClaudeがMaxScriptを書くオープンソース",
   "lead": "3ds MaxとClaudeをつなぐオープンソースの道具、3dsmax-mcp。シーンを一からつくるより、スクリプトと自動化に向けた作りです。コードが失敗すると、AIが自分で直して、動くまで回し続けます。",
   "sections": [
    {
@@ -5771,6 +5875,7 @@
   "kind": "howto",
   "date": "2026-11-16",
   "t": "ClaudeとCodex、3Dモデリングに強いのはどっち？ Blender・Maya・3ds Maxで「自分で確かめる方法」",
+  "st": "ClaudeとCodexの3Dモデリング比較｜Blender・Maya・3ds Max",
   "lead": "ClaudeとCodexのどちらがモデリングに強いか。この記事の答えは「どのソフトでも通用する勝者はいない」です。そのかわりに、自分の仕事で公平に比べるための手順をまとめています。勝ち負けの表より、ずっと役に立ちます。",
   "sections": [
    {
@@ -5828,6 +5933,7 @@
   "kind": "howto",
   "date": "2026-11-16",
   "t": "ClaudeでBlenderを動かす「Blender MCP」のつなぎ方。画像から3Dまでできるが、得意なのは単品",
+  "st": "Blender MCPの使い方｜ClaudeでBlenderを動かすつなぎ方",
   "lead": "Blender MCPを使えば、ClaudeからBlenderに直接指示できます。オブジェクトをつくる、マテリアルを貼る、シーンを調べる、画像から3Dモデルを起こす。日本語で手順をまとめた記事から、つなぎ方と、どこまでできるかを紹介します。",
   "sections": [
    {
@@ -5881,6 +5987,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "Blender、Adobe、Fusion、SketchUp。Claudeが9つの制作ソフトに公式でつながった",
+  "st": "Claudeの公式コネクタ｜Blender・Adobe・Fusion・SketchUpなど9ソフト",
   "lead": "Anthropicが、制作ソフト向けの公式コネクターを9つ発表しました。Blender、Adobe、Autodesk Fusion、SketchUp、Ableton、Splice など。Claudeがソフトの説明書を読み、APIを通して操作し、ソフトの中で使うスクリプトづくりを手伝います。",
   "sections": [
    {
@@ -5924,6 +6031,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "ChatGPTの新モデルが、Blenderで家を建ててUnreal Engineで歩かせた。GPT-6 Astraの3D性能",
+  "st": "GPT-6 Astraの3D性能｜Blenderで家を建てUnreal Engineで歩く",
   "lead": "OpenAIの新しい主力モデルGPT-6 Astraは、3Dモデリングと空間の理解を売りの一つにしています。発表のデモでは、Blenderで家をモデリングし、それをUnreal Engine 5の歩けるシーンにしてみせました。建つ前の間取りを、設計者と施主が歩いて確かめる使い方です。",
   "sections": [
    {
@@ -5973,6 +6081,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "Revitに、言葉で質問する。Autodesk公式「Revit Public MCP Server」で、Claudeがモデルを直接読む",
+  "st": "Revit Public MCP Server｜Autodesk公式、ClaudeがRevitモデルを読む",
   "lead": "「3階の構造柱を全部出して、材質も教えて」。そう打つだけで、AIがRevitのモデルを直接調べて答える。Autodeskが、Revit 2027向けの公式MCPサーバーを技術プレビューとして公開しました。表に書き出してAIに貼り付ける手間が、まるごと消えます。",
   "sections": [
    {
@@ -6024,6 +6133,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "「こういう管理表がほしい」と話すだけで、建設向けアプリができる。nCircle Techの「nVibe」",
+  "st": "nVibe｜話すだけで建設向けアプリができるnCircle Tech",
   "lead": "現場所長やBIM担当が、ほしい業務の流れを言葉で説明する。するとAIがアプリを組み立てる。nCircle Techが、建設・建築の専門家向けのAIアプリ開発基盤「nVibe」を発表しました。RFIやLoDといった業界の言葉を最初から分かっているのが売りです。",
   "sections": [
    {
@@ -6080,6 +6190,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "「夕焼けの、ヤシの木のある浜辺」と打てば、Blenderの中に景色が立つ。Claudeの公式Blender連携",
+  "st": "Claude×Blender公式連携｜テキストから景色を作る",
   "lead": "Anthropicが、ClaudeとBlenderをつなぐ公式のMCPコネクターを出しました。文章で頼むと、見ている前でClaudeがBlenderの中にシーンを組み立てます。同じ時期にSketchUpやAdobeとの公式連携も発表されています。",
   "sections": [
    {
@@ -6128,6 +6239,7 @@
   "kind": "case",
   "date": "2026-11-16",
   "t": "外注なら1億円、かかったのは30万円。社員80人の町工場が、Claude Codeで業務システムを30本以上自作",
+  "st": "Claude Codeで業務システム30本｜社員80人の町工場、費用30万円",
   "lead": "金沢市の部品メーカー、岡田研磨。専任の開発部隊はいません。それでもこの1年ほどで、検査成績書の作成やCO2管理など30以上の業務システムをClaude Codeで自作したといいます。使ったお金は、AIの月額料金の合計30万円ほどです。",
   "sections": [
    {
@@ -6174,6 +6286,7 @@
   "kind": "case",
   "date": "2026-11-16",
   "t": "エンジニアではない社長が、1か月で社内アプリ13本。効いたのは「みんなで同じ情報を見る」アプリだった",
+  "st": "非エンジニアの社長が1か月で社内アプリ13本",
   "lead": "コニカミノルタの社内ベンチャーから生まれたGOURICA（ゴウリカ）の岡本賢祐社長は、エンジニア出身ではありません。Claude Codeにのめり込み、朝3時半に起きて1日6時間以上。1か月で13本の社内アプリをつくりました。",
   "sections": [
    {
@@ -6222,6 +6335,7 @@
   "kind": "report",
   "date": "2026-11-16",
   "t": "AIと設計ソフトをつなぐ「MCP」が業界標準に。Autodesk、Bentley、Bluebeam、SketchUpが相次いで対応",
+  "st": "MCPとは｜Autodesk・Bentley・Bluebeam・SketchUpが対応する業界標準",
   "lead": "AIに構造の荷重を聞くと、もっともらしい間違いが返ってくることがある。AIは計算ではなく予測をしているからです。MCPを通せば、AIは計算を専門のソフトに任せ、その結果を返せる。米Cadalystが、2026年半ばの建築・建設ソフト各社の対応をまとめました。",
   "sections": [
    {
@@ -6271,6 +6385,7 @@
   "kind": "launch",
   "date": "2026-11-16",
   "t": "AIの絵を、そのまま「編集できる3Dモデル」へ。Formas.AIのエージェント型モデラー「Cartesian」",
+  "st": "Cartesian｜Formas.AIのAI画像を編集できる3Dモデルにする",
   "lead": "AIはもう、建物や家具のそれらしい絵ならすぐ描けます。難しいのは、その絵を部材のつながりや寸法を持った3Dモデルにすること。Formas.AIの「Cartesian」は、複数のAIとエージェントを束ねて、そこを埋めにきました。写真やスケッチ、文章から始めて、チャットで部材ごとに直していけます。",
   "sections": [
    {
@@ -6326,6 +6441,7 @@
   "kind": "update",
   "date": "2026-11-16",
   "t": "レンダラーの中にAIが住みついた。Enscape 4.22、Veras 2.0を別窓なしで呼び出せるように",
+  "st": "Enscape 4.22｜Veras 2.0を別窓なしで呼び出し",
   "lead": "リアルタイムレンダラーのEnscapeが、AIビジュアライゼーションのVeras 2.0を製品の中に取り込みました。別のウィンドウを開かずに、デザイン違いや素材・雰囲気の試し出しができます。画像から3Dの小物を作るAIも、ベータで入りました。",
   "sections": [
    {
@@ -6370,6 +6486,7 @@
   "kind": "update",
   "date": "2026-11-16",
   "t": "AIレンダリングが「おまけ」になった日。Chaos、VerasをEnscape・V-Ray・Coronaの全プランに標準搭載",
+  "st": "Veras標準搭載｜Enscape・V-Ray・Coronaの全プランに",
   "lead": "スケッチや3Dモデルから、AIがプレゼン用の画像や動画を作るVeras。Chaosはこれを、Enscape・V-Ray・Coronaのすべての版、すべてのライセンスに入れると発表しました。別売りのAIツールだったものが、レンダラーの標準機能になったわけです。",
   "sections": [
    {
@@ -6414,6 +6531,7 @@
   "kind": "forecast",
   "date": "2026-11-16",
   "t": "「いずれ、Revitの仕事はFormaへ」。Autodesk University 2026で見えた、BIMの次の主役",
+  "st": "Autodesk University 2026まとめ｜RevitからFormaへ",
   "lead": "米ラスベガスで開かれたAutodesk University 2026。AutodeskはクラウドのFormaを前に出し、「FormaはRevitに取って代わるのか」という問いに「時間をかけて、そうなる」と答えました。図面チェックや日報づくりを担うAIも、次々に発表されています。",
   "sections": [
    {
@@ -6465,6 +6583,7 @@
   "kind": "howto",
   "date": "2026-11-16",
   "t": "パビリオン1棟を、AIのリレーで設計。ChatGPTで形を決め、Claude＋公式RhinoMCPがGrasshopperを組んだ",
+  "st": "RhinoMCP×Claude｜Grasshopperでパビリオンを設計",
   "lead": "Rhinoの開発元McNeelのフォーラムに、ひとつの実験が投稿されました。形のアイデアはChatGPTと画像で詰め、その先のGrasshopperの定義づくりはClaudeと公式のRhinoMCPに任せる。日射解析と最適化まで、AIエージェントが運転席に座ったまま進んだという報告です。",
   "sections": [
    {
@@ -6514,6 +6633,7 @@
   "kind": "howto",
   "date": "2026-11-16",
   "t": "マウスを握らずに、Rhinoモデル100個。RhinoMCP×Claude Codeで、スマホから指示を出した記録",
+  "st": "RhinoMCP×Claude Code｜スマホからRhinoモデル100個",
   "lead": "McNeelが2026年5月5日に公開したRhinoMCP。これとClaude Codeをつなぎ、数時間でパラメトリックなモデルを100個つくったという体験記です。自宅のPCでRhinoとClaude Codeを動かし、作業リストを渡したら、あとはスマホから舵を取るだけ。",
   "sections": [
    {
@@ -6565,6 +6685,7 @@
   "kind": "funding",
   "date": "2026-11-16",
   "t": "「3階建てのオフィスを作成」で、BIMモデルが立ち上がる。ACIMUSが約6,500万円を調達、JR東日本スタートアップと提携",
+  "st": "ACIMUS｜約6,500万円調達、JR東日本スタートアップと提携",
   "lead": "話しかけるだけで建物のBIMモデルをつくる、クラウドサービスのACIMUS。運営会社がシード資金として約6,500万円を集め、JR東日本スタートアップと資本業務提携を結びました。駅舎の簡易BIMづくりの実証では、作成時間を大きく縮められる見込みが立っています。",
   "sections": [
    {
@@ -6613,6 +6734,7 @@
   "kind": "case",
   "date": "2026-11-16",
   "t": "図面を上げれば、見積に要る情報をAIが抜き出す。日東工業と日本IBM、分電盤の見積アプリを実務へ",
+  "st": "日東工業×日本IBM｜分電盤見積アプリでAIが図面から情報を抽出",
   "lead": "建物の設備図面をアップロードすると、分電盤の見積に必要な回路や機器の情報、特記事項をAIが拾い出す。日東工業が日本IBMと開発したアプリが、2026年10月から全国23拠点・約50人の営業担当者のもとで動きはじめました。",
   "sections": [
    {
@@ -6661,6 +6783,7 @@
   "kind": "case",
   "date": "2026-11-16",
   "t": "センサーとチャットを、AIエージェントが横断して読む。鉄建建設とMODE、現場の申し送りや注意喚起を自動でつくる実証",
+  "st": "鉄建建設×MODE｜AIエージェントが現場の申し送りを自動作成",
   "lead": "JR東日本グループのゼネコン、鉄建建設が、米MODEと組んで「現場作業示唆AI」の実証を始めました。IoTセンサーのデータと、現場チャットの会話履歴をAIエージェントがまとめて読み、現場の要約や昼夜交代の申し送りを自動でつくります。",
   "sections": [
    {
@@ -6702,6 +6825,7 @@
   "kind": "policy",
   "date": "2026-11-16",
   "t": "2029年春、建築確認は「BIMデータそのもの」で審査へ。国交省が基本構想、AIは審査の補助に",
+  "st": "BIM確認申請｜2029年春からBIMデータで審査、国交省の基本構想",
   "lead": "国土交通省は、2029年春にBIMデータ（IFC）を使って建築確認・検査を行う「BIMデータ審査」を始める計画を、基本構想にまとめました。プログラムで処理する「デジタル審査」にはAIによる審査補助も入ります。ただし、生成AIだけで判断する「自動審査」は当面検討しません。",
   "sections": [
    {
