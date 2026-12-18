@@ -43,6 +43,7 @@
   ["ウェッブアイ AI工程表","PDFの全体工程表をデータ化し、設備の詳細工程を階ごとに生成、無理な計画や試験の抜けを指摘（価格未発表）","webbai-orario-pdf-schedule-ai-mep-detail-schedule-check"],
   ["Buildots Enterprise","全案件の進捗実績を同じ物差しでそろえ、AIのDotに遅れや協力会社の成績を質問","buildots-enterprise-portfolio-ai-dot-production-benchmarks"],
   ["Alice Agent","P6／MS Projectの工程表を言葉で一括修正、変更案を人が承認してから反映（Alice Optimize契約者は追加料金なし）","alice-agent-edits-construction-schedules-from-prompts-approval"],
+  ["Fitly AI｜拾い・積算","図面から項目と数量をAIが拾い、人が確かめて見積書に。52業種向け標準プラン初年度25万円（税別）","fitly-ai-takeoff-estimate-standard-plan-52-trades"],
   ["ANDPAD 積算AI-BPO","住宅の図面を預けるとAIの拾い出し＋プロの確認で見積書・実行予算書まで代行","andpad-estimate-ai-bpo-drawing-ai-takeoff-pro-check"],
   ["Pick Buddy（パナソニックEW）","PDF平面図から電設記号をAIで拾い集計、独自記号も1回で覚える（月5,000円〜）","panasonic-pick-buddy-ai-electrical-symbol-takeoff-44-percent"],
   ["Contex（ONESTRUCTION）","図面から数量拾いと3Dモデル、見積比較から発注まで（試行中）","onestruction-contex-drawings-to-quantities-3d-model-quotes"],
