@@ -40,6 +40,7 @@
   ["Archiboost","図面チェックから「変更がどこに響くか」へ","archiboost-62m-document-check-connected-model"],
   ["建築図面照合AI（フィーチャ）","意匠・構造・設備の食い違いを洗い出す","feature-drawing-crosscheck-ai"]]},
  {"key":"estimate","name":"積算・見積・工程","desc":"図面から数量と金額を拾い、工程表を描くAI。","items":[
+  ["ミツモリAI／ブザイAI（JAPAN AI×CONOC）","過去の見積書から根拠つきの概算を出し、請求書から単価表を作る（CONOC利用企業の一部、料金未発表）","japan-ai-conoc-mitsumori-ai-buzai-ai-renovation-estimate-agents"],
   ["ウェッブアイ AI工程表","PDFの全体工程表をデータ化し、設備の詳細工程を階ごとに生成、無理な計画や試験の抜けを指摘（価格未発表）","webbai-orario-pdf-schedule-ai-mep-detail-schedule-check"],
   ["Buildots Enterprise","全案件の進捗実績を同じ物差しでそろえ、AIのDotに遅れや協力会社の成績を質問","buildots-enterprise-portfolio-ai-dot-production-benchmarks"],
   ["Alice Agent","P6／MS Projectの工程表を言葉で一括修正、変更案を人が承認してから反映（Alice Optimize契約者は追加料金なし）","alice-agent-edits-construction-schedules-from-prompts-approval"],
@@ -53,6 +54,7 @@
   ["BIM LENS（direct）","IFCから概算と工程表","lisb-direct-genba-os-bim-lens-cost-schedule"],
   ["ANDPAD 住宅経営AI","現場写真と工程表から粗利の落ち込みを先に見つける","andpad-housing-management-ai-agents"]]},
  {"key":"mcp","name":"MCP：使い慣れたAIで設計ソフトを動かす","desc":"ClaudeやChatGPTから、Revit・Rhino・3ds Max・Blenderなどを直接操作するつなぎ口。","items":[
+  ["Blender Agent Skills","Claude Code・Codexなどに、Gaussian Splat（PLY・SPZ）の点検・読み込み・絞り込みをBlender 5.3で任せる（MIT、無料）","blender-agent-skills-gaussian-splat-inspect-filter-claude-code"],
   ["ARES Commander MCPコネクター","Claude Code・Codex・GeminiなどからDWG図面の作図を実行（デスクトップ版、開いている1枚のみ）","ares-commander-mcp-dwg-ai-workflows-claude-code-codex-gemini"],
   ["Commonplace Kernel","建築向けの無償の形状カーネル（実験版v0.1）。同梱のMCPで、AIから35の道具でモデリング・折り・ブーリアン","commonplace-kernel-ai-built-architecture-geometry-kernel-mcp"],
   ["Unreal MCP（UE 5.9、実験機能）","エディタ起動と同時に立ち上がり、Claude CodeやCursorからUnrealを操作","unreal-engine-5-9-experimental-gaussian-splats-ply-spz-mcp"],
