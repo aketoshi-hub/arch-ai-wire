@@ -1495,15 +1495,16 @@
   "checkedAt": "2026-12-18T22:18:43+00:00"
  },
  "blender-agent-skills-gaussian-splat-inspect-filter-claude-code": {
-  "ok": true,
+  "ok": false,
   "imageUrl": "https://framerusercontent.com/images/DglLFbJekuUFvWTbPxZpWjlYujo.png?width=1870&height=382",
-  "file": "images/src/blender-agent-skills-gaussian-splat-inspect-filter-claude-code.jpg",
   "cropped": false,
   "ogCard": true,
   "kind": "article",
   "sourcePageUrl": "https://radiancefields.com/blender-agent-skills-lets-coding-agents-inspect-splats",
   "sourceName": "Radiance Fields",
-  "checkedAt": "2026-12-19T22:16:54+00:00"
+  "checkedAt": "2026-12-19T22:16:54+00:00",
+  "manualBlock": true,
+  "reason": "製品名のロゴだけの細長いバナーで、記事の中身が分かる画像ではない"
  },
  "apple-flito-one-image-to-gaussian-splats-one-step": {
   "ok": true,
