@@ -1,5 +1,6 @@
 [
  {"key":"render","name":"AIレンダリング・ビジュアライゼーション","desc":"モデルや下絵から、AIが短時間で見せる絵や動画をつくる道具。","items":[
+  ["D5 Arco（D5 3.2）","会話とキャンバスで案を出し、承認した画像に合わせてD5 Renderへ素材を自動配置（連携はベータ、価格未公開）","d5-arco-ai-design-partner-canvas-auto-scene-arrangement-d5-render-3-2"],
   ["Visoid（Board／AI Agent）","背景と周辺を固定したまま、素材や光だけ変えた外観案をまとめて出して並べ比べる","visoid-board-ai-agent-fixed-context-facade-studies-heatherwick-nordic"],
   ["SpAItial Proxima-1","スマホで撮った部屋を家具ごとに分け、質量や摩擦つきの3Dに。GLBでBlender・Unrealへ（クレジット制）","spaitial-proxima-1-phone-video-to-physics-room-mujoco-isaac-glb"],
   ["World Labs Atlas（Darkroom／Splat Lens）","言葉で空間の画像を作って3Dにし、スプラットの中でカメラを構えて静止画・動画を撮る（料金未公開）","world-labs-atlas-darkroom-splat-lens-prompt-to-3d-camera"],
@@ -14,6 +15,7 @@
   ["Splat Walkthrough","3DGSのスキャンをスマホで歩いて撮ったような動画に。Claude Code向けの無料スキル","splat-walkthrough-claude-code-skill-handheld-phone-video"],
   ["Rendery（SAMURAI ARCHITECTS）","建築特化の画像生成AI。模型の写真や線画から案の画像・完成イメージへ","samurai-architects-live-build-rendery-site-to-image"]]},
  {"key":"bim","name":"AIでBIMを組む・BIMの中のAI","desc":"言葉・スケッチ・2D図面からBIMを立ち上げる道具と、BIMソフトに入ったAI。","items":[
+  ["ARCHITREND KAI（福井コンピュータアーキテクト）","住宅CADの中で、操作方法や建築法規・制度の一般的な情報をAIに対話で聞ける。整合チェック・IFC出力も（価格非公開、個別案件の適法性は判断しない）","fukui-computer-architrend-kai-ai-assistant-housing-cad-unreal-perspective"],
   ["KKG ONE","PDF図面からLOD300のBIMを自動生成し、検図・積算までAIでつなぐ（企業ごとのカスタマイズ型、価格非公開）","kkg-one-bim-generation-ai-300-to-24-hours-ifc-benchmark"],
   ["ARES Neo（Graebert）","RevitやIFCのモデルからビュー・シート・寸法・注記を事務所の基準で自動作図、AIがシートごとに直しを提案（価格・提供時期未発表）","ares-neo-revit-auto-drawings-sheets-annotations-ai"],
   ["Finch（Chaos）","ボリュームに事務所の過去プランから間取りを自動で敷く。LOD 300まで、BIMへ書き出し（無料版あり、Basic月79ユーロ）","chaos-acquires-finch-generative-floor-plans-enscape-2027"],
