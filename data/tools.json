@@ -43,6 +43,7 @@
   ["Archiboost","図面チェックから「変更がどこに響くか」へ","archiboost-62m-document-check-connected-model"],
   ["建築図面照合AI（フィーチャ）","意匠・構造・設備の食い違いを洗い出す","feature-drawing-crosscheck-ai"]]},
  {"key":"estimate","name":"積算・見積・工程","desc":"図面から数量と金額を拾い、工程表を描くAI。","items":[
+  ["現場ドック 建築積算見積（Arent）","単価の調整案と提出前チェックをAIが出し、協力会社の下見積を読み取って比較（価格未公表、数量拾いは今後）","arent-genba-dock-arch-estimate-ai-unit-price-subcontractor-quotes"],
   ["ミツモリAI／ブザイAI（JAPAN AI×CONOC）","過去の見積書から根拠つきの概算を出し、請求書から単価表を作る（CONOC利用企業の一部、料金未発表）","japan-ai-conoc-mitsumori-ai-buzai-ai-renovation-estimate-agents"],
   ["ウェッブアイ AI工程表","PDFの全体工程表をデータ化し、設備の詳細工程を階ごとに生成、無理な計画や試験の抜けを指摘（価格未発表）","webbai-orario-pdf-schedule-ai-mep-detail-schedule-check"],
   ["Buildots Enterprise","全案件の進捗実績を同じ物差しでそろえ、AIのDotに遅れや協力会社の成績を質問","buildots-enterprise-portfolio-ai-dot-production-benchmarks"],
