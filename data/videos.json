@@ -1,5 +1,16 @@
 [
  {
+  "id": "VmFwVYtMI10",
+  "region": "intl",
+  "date": "2026-12-22",
+  "ch": "AGIピル",
+  "genre": "future",
+  "orig": "OpenAIの新モデル「GPT-Ada」がヤバい",
+  "t": "OpenAIの「GPT-Ada」を22分で。Blenderを操作して作った映像から、選ばれた企業だけに渡す仕組みまで",
+  "note": "OpenAIが12月21日に発表したGPT-Adaと配布の仕組みOpenAI Voyagerを、公式発表・安全性の報告書・Axiosの報道をもとに日本語で解説した動画です。AIがBlenderを自分で操作して作ったラリーカーの映像、Epic Gamesと2週間で作った2本のゲーム、ノートPCの3D設計、マツダCX-5の空気抵抗9.3%減、ほかのAIに負けている所や報告書の危うさまで扱います。数字の多くはOpenAI自身の測定です。",
+  "impact": "AIが3Dソフトを操作して、後から直せるデータを残す段階に来ています。ただし使えるのは選ばれた企業だけ。今のAIとMCPで、言葉から3Dを組ませる段取りに慣れておいてください。"
+ },
+ {
   "id": "vXq-GPqvE64",
   "region": "intl",
   "date": "2026-12-18",
