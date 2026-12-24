@@ -1691,15 +1691,16 @@
   "checkedAt": "2026-12-24T22:17:32+00:00"
  },
  "splatfx-browser-splat-editor-rig-segment-claude-agent-sam3": {
-  "ok": true,
+  "ok": false,
   "imageUrl": "https://framerusercontent.com/images/Qi77VzwzT8VTMFE2rprmYUE3NP8.jpg?width=1200&height=630",
-  "file": "images/src/splatfx-browser-splat-editor-rig-segment-claude-agent-sam3.jpg",
   "cropped": false,
   "ogCard": true,
   "kind": "article",
   "sourcePageUrl": "https://radiancefields.com/atlux-developer-releases-splatfx-browser-splat-editor",
   "sourceName": "Radiance Fields",
-  "checkedAt": "2026-12-24T22:17:33+00:00"
+  "checkedAt": "2026-12-24T22:17:33+00:00",
+  "manualBlock": true,
+  "reason": "製品ロゴだけの画像で、記事の中身（Splat編集の画面）が分からないため外す"
  },
  "softbank-daiwa-house-construction-physical-ai-humanoid-floor-work": {
   "ok": true,
