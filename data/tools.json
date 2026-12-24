@@ -58,6 +58,7 @@
   ["BIM LENS（direct）","IFCから概算と工程表","lisb-direct-genba-os-bim-lens-cost-schedule"],
   ["ANDPAD 住宅経営AI","現場写真と工程表から粗利の落ち込みを先に見つける","andpad-housing-management-ai-agents"]]},
  {"key":"mcp","name":"MCP：使い慣れたAIで設計ソフトを動かす","desc":"ClaudeやChatGPTから、Revit・Rhino・3ds Max・Blenderなどを直接操作するつなぎ口。","items":[
+  ["Angelo（Blender分岐版）","組み込みエージェントとMCPでBlenderを操作、Splatの切り抜き・メッシュ化も（個人無料、Cloud Pro月29ドル、ローカルモデル可）","angelo-blender-fork-ai-agent-mcp-gaussian-splat-editing-local-models"],
   ["Blender Agent Skills","Claude Code・Codexなどに、Gaussian Splat（PLY・SPZ）の点検・読み込み・絞り込みをBlender 5.3で任せる（MIT、無料）","blender-agent-skills-gaussian-splat-inspect-filter-claude-code"],
   ["ARES Commander MCPコネクター","Claude Code・Codex・GeminiなどからDWG図面の作図を実行（デスクトップ版、開いている1枚のみ）","ares-commander-mcp-dwg-ai-workflows-claude-code-codex-gemini"],
   ["Commonplace Kernel","建築向けの無償の形状カーネル（実験版v0.1）。同梱のMCPで、AIから35の道具でモデリング・折り・ブーリアン","commonplace-kernel-ai-built-architecture-geometry-kernel-mcp"],
