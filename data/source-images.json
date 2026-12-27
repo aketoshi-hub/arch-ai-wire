@@ -16,7 +16,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.chaos.com/press/veras-ai-architecture-enscape-vray-corona",
   "sourceName": "Chaos（プレスリリース）",
-  "checkedAt": "2026-12-26T22:18:57+00:00"
+  "checkedAt": "2026-12-27T22:19:30+00:00"
  },
  "au2026-forma-will-replace-revit": {
   "ok": true,
@@ -90,7 +90,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.mlit.go.jp/report/press/content/002023661.pdf",
   "sourceName": "国土交通省「建築確認・検査におけるBIMデータ審査の導入に関する基本構想」",
-  "checkedAt": "2026-12-26T22:18:59+00:00"
+  "checkedAt": "2026-12-27T22:19:32+00:00"
  },
  "formas-ai-cartesian-agentic-3d-modeller": {
   "ok": true,
@@ -109,7 +109,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/",
   "sourceName": "Autodesk AEC Tech Drop（Harlan Brumm）",
-  "checkedAt": "2026-12-26T22:18:54+00:00"
+  "checkedAt": "2026-12-27T22:19:28+00:00"
  },
  "ncircle-nvibe-aec-app-builder": {
   "ok": true,
@@ -128,7 +128,7 @@
   "kind": "article",
   "sourcePageUrl": "https://aiproductivity.ai/news/claude-blender-mcp-connector-3d-scenes/",
   "sourceName": "AI Productivity",
-  "checkedAt": "2026-12-26T22:18:55+00:00"
+  "checkedAt": "2026-12-27T22:19:29+00:00"
  },
  "okada-kenma-claude-code-30-systems": {
   "ok": true,
@@ -226,7 +226,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.voxelmatters.com/gpt-6-astra-can-turn-photos-into-3d-models-and-playable-environments/",
   "sourceName": "VoxelMatters（Davide Sher）",
-  "checkedAt": "2026-12-26T22:18:53+00:00"
+  "checkedAt": "2026-12-27T22:19:26+00:00"
  },
  "lCyQ717DuzQ": {
   "ok": true,
@@ -531,7 +531,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.cgchannel.com/?p=180392",
   "sourceName": "CG Channel",
-  "checkedAt": "2026-12-26T22:18:51+00:00"
+  "checkedAt": "2026-12-27T22:19:24+00:00"
  },
  "aec-incumbents-plateau-agentic-pricing": {
   "ok": true,
@@ -1655,7 +1655,7 @@
   "kind": "article",
   "sourcePageUrl": "https://aec-business.com/70-minutes-of-ai-coding-lessons-from-building-a-bim-viewer/",
   "sourceName": "AEC Business",
-  "checkedAt": "2026-12-26T22:18:49+00:00"
+  "checkedAt": "2026-12-27T22:19:23+00:00"
  },
  "archinect-biggest-ai-developments-architecture-2026-cad-data-labor": {
   "ok": true,
@@ -1778,5 +1778,38 @@
   "sourcePageUrl": "https://built.itmedia.co.jp/bt/articles/2612/24/news058.html",
   "sourceName": "BUILT（ITmedia）",
   "checkedAt": "2026-12-26T22:18:48+00:00"
+ },
+ "tencent-hy-world-3-text-image-to-editable-3d-world-gaussian-mesh-coding-agent": {
+  "ok": true,
+  "imageUrl": "https://cms-image.pandaily.com/1/hero8_hyworld3_3d_world_082d3174dd.png",
+  "file": "images/src/tencent-hy-world-3-text-image-to-editable-3d-world-gaussian-mesh-coding-agent.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://pandaily.com/tencent-hunyuan-hy-world-3-navigable-editable-3d-worlds",
+  "sourceName": "Pandaily",
+  "checkedAt": "2026-12-27T22:19:18+00:00"
+ },
+ "openai-skydive-chatgpt-voice-computer-agent-macos-live-screen-control": {
+  "ok": true,
+  "imageUrl": "https://cdn.mos.cms.futurecdn.net/CXCyaAjBnzmSgrQxhAJD77-1920-80.jpg",
+  "file": "images/src/openai-skydive-chatgpt-voice-computer-agent-macos-live-screen-control.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://www.itpro.com/artificial-intelligence/agentic-ai/everything-you-need-to-know-about-skydive-openais-new-computer-agent",
+  "sourceName": "IT Pro",
+  "checkedAt": "2026-12-27T22:19:19+00:00"
+ },
+ "automagi-amy-infrachecker-netis-ai-rust-detection-987-percent-vietnam": {
+  "ok": true,
+  "imageUrl": "https://image.itmedia.co.jp/bt/articles/2612/24/cover_news076.jpg",
+  "file": "images/src/automagi-amy-infrachecker-netis-ai-rust-detection-987-percent-vietnam.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://built.itmedia.co.jp/bt/articles/2612/24/news076.html",
+  "sourceName": "BUILT（ITmedia）",
+  "checkedAt": "2026-12-27T22:19:22+00:00"
  }
 }
