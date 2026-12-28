@@ -15,6 +15,7 @@
   ["Splat Walkthrough","3DGSのスキャンをスマホで歩いて撮ったような動画に。Claude Code向けの無料スキル","splat-walkthrough-claude-code-skill-handheld-phone-video"],
   ["Rendery（SAMURAI ARCHITECTS）","建築特化の画像生成AI。模型の写真や線画から案の画像・完成イメージへ","samurai-architects-live-build-rendery-site-to-image"]]},
  {"key":"bim","name":"AIでBIMを組む・BIMの中のAI","desc":"言葉・スケッチ・2D図面からBIMを立ち上げる道具と、BIMソフトに入ったAI。","items":[
+  ["Forma Building Layout Explorer","Forma Site Designの中で集合住宅の初期の間取り案を生成（米国ハブ向けの実験的オープンベータ）","autodesk-forma-building-layout-explorer-compass-street-design-2027"],
   ["ARCHITREND KAI（福井コンピュータアーキテクト）","住宅CADの中で、操作方法や建築法規・制度の一般的な情報をAIに対話で聞ける。整合チェック・IFC出力も（価格非公開、個別案件の適法性は判断しない）","fukui-computer-architrend-kai-ai-assistant-housing-cad-unreal-perspective"],
   ["KKG ONE","PDF図面からLOD300のBIMを自動生成し、検図・積算までAIでつなぐ（企業ごとのカスタマイズ型、価格非公開）","kkg-one-bim-generation-ai-300-to-24-hours-ifc-benchmark"],
   ["ARES Neo（Graebert）","RevitやIFCのモデルからビュー・シート・寸法・注記を事務所の基準で自動作図、AIがシートごとに直しを提案（価格・提供時期未発表）","ares-neo-revit-auto-drawings-sheets-annotations-ai"],
@@ -58,6 +59,7 @@
   ["BIM LENS（direct）","IFCから概算と工程表","lisb-direct-genba-os-bim-lens-cost-schedule"],
   ["ANDPAD 住宅経営AI","現場写真と工程表から粗利の落ち込みを先に見つける","andpad-housing-management-ai-agents"]]},
  {"key":"mcp","name":"MCP：使い慣れたAIで設計ソフトを動かす","desc":"ClaudeやChatGPTから、Revit・Rhino・3ds Max・Blenderなどを直接操作するつなぎ口。","items":[
+  ["Captures Studio 2.0（MCP／Agent Bridge）","スキャンしたスプラット空間にホットスポット・照明・カメラを置き、紹介動画の書き出しまでエージェントが操作（料金は記事に記載なし）","captures-studio-2-mcp-agent-bridge-ai-edits-gaussian-splat-tours"],
   ["Angelo（Blender分岐版）","組み込みエージェントとMCPでBlenderを操作、Splatの切り抜き・メッシュ化も（個人無料、Cloud Pro月29ドル、ローカルモデル可）","angelo-blender-fork-ai-agent-mcp-gaussian-splat-editing-local-models"],
   ["Blender Agent Skills","Claude Code・Codexなどに、Gaussian Splat（PLY・SPZ）の点検・読み込み・絞り込みをBlender 5.3で任せる（MIT、無料）","blender-agent-skills-gaussian-splat-inspect-filter-claude-code"],
   ["ARES Commander MCPコネクター","Claude Code・Codex・GeminiなどからDWG図面の作図を実行（デスクトップ版、開いている1枚のみ）","ares-commander-mcp-dwg-ai-workflows-claude-code-codex-gemini"],
