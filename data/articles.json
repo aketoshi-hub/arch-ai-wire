@@ -64,7 +64,8 @@
     "h": "何を入れて、何が出てくるか",
     "p": [
      "入力は4通りです。文章だけ、別の位置から撮った写真1〜4枚、写真と「写っていない部分」を説明する文章の組み合わせ、幅2048ピクセル以上の正距円筒（360°）パノラマ。",
-     "出力はパノラマ画像と、圧縮したworld.sog（公開例で8〜27MB）または非圧縮のworld.ply（50〜190MB）です。SOGはSuperSplatで開け、three.jsではSparkで読み込めます。PLYはUnreal Engine 5.9、Unity、Blender 5.3に取り込めます。"
+     "出力はパノラマ画像と、圧縮したworld.sog（公開例で8〜27MB）または非圧縮のworld.ply（50〜190MB）です。SOGはSuperSplatで開け、three.jsではSparkで読み込めます。PLYはUnreal Engine 5.9、Unity、Blender 5.3に取り込めます。",
+     "記事の写真は、元記事に載っているMundusの生成例（ヴァイキングのロングハウスの内部）で、実在の場所を撮ったものではありません。"
     ]
    },
    {
