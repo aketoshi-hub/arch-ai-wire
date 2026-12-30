@@ -16,7 +16,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.chaos.com/press/veras-ai-architecture-enscape-vray-corona",
   "sourceName": "Chaos（プレスリリース）",
-  "checkedAt": "2026-12-29T22:17:46+00:00"
+  "checkedAt": "2026-12-30T22:18:05+00:00"
  },
  "au2026-forma-will-replace-revit": {
   "ok": true,
@@ -90,7 +90,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.mlit.go.jp/report/press/content/002023661.pdf",
   "sourceName": "国土交通省「建築確認・検査におけるBIMデータ審査の導入に関する基本構想」",
-  "checkedAt": "2026-12-29T22:17:48+00:00"
+  "checkedAt": "2026-12-30T22:18:06+00:00"
  },
  "formas-ai-cartesian-agentic-3d-modeller": {
   "ok": true,
@@ -109,7 +109,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/",
   "sourceName": "Autodesk AEC Tech Drop（Harlan Brumm）",
-  "checkedAt": "2026-12-29T22:17:44+00:00"
+  "checkedAt": "2026-12-30T22:18:02+00:00"
  },
  "ncircle-nvibe-aec-app-builder": {
   "ok": true,
@@ -128,7 +128,7 @@
   "kind": "article",
   "sourcePageUrl": "https://aiproductivity.ai/news/claude-blender-mcp-connector-3d-scenes/",
   "sourceName": "AI Productivity",
-  "checkedAt": "2026-12-29T22:17:45+00:00"
+  "checkedAt": "2026-12-30T22:18:03+00:00"
  },
  "okada-kenma-claude-code-30-systems": {
   "ok": true,
@@ -226,7 +226,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.voxelmatters.com/gpt-6-astra-can-turn-photos-into-3d-models-and-playable-environments/",
   "sourceName": "VoxelMatters（Davide Sher）",
-  "checkedAt": "2026-12-29T22:17:43+00:00"
+  "checkedAt": "2026-12-30T22:18:01+00:00"
  },
  "lCyQ717DuzQ": {
   "ok": true,
@@ -531,7 +531,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.cgchannel.com/?p=180392",
   "sourceName": "CG Channel",
-  "checkedAt": "2026-12-29T22:17:41+00:00"
+  "checkedAt": "2026-12-30T22:17:59+00:00"
  },
  "aec-incumbents-plateau-agentic-pricing": {
   "ok": true,
@@ -1655,7 +1655,7 @@
   "kind": "article",
   "sourcePageUrl": "https://aec-business.com/70-minutes-of-ai-coding-lessons-from-building-a-bim-viewer/",
   "sourceName": "AEC Business",
-  "checkedAt": "2026-12-29T22:17:40+00:00"
+  "checkedAt": "2026-12-30T22:17:58+00:00"
  },
  "archinect-biggest-ai-developments-architecture-2026-cad-data-labor": {
   "ok": true,
@@ -1818,7 +1818,7 @@
   "kind": "article",
   "sourcePageUrl": "https://www.autodesk.com/blogs/design-with-forma/four-developments-shaping-connected-aeco-workflows-2027/",
   "sourceName": "Autodesk Design with Forma ブログ",
-  "checkedAt": "2026-12-29T22:17:38+00:00"
+  "checkedAt": "2026-12-30T22:17:56+00:00"
  },
  "captures-studio-2-mcp-agent-bridge-ai-edits-gaussian-splat-tours": {
   "ok": true,
@@ -1874,5 +1874,38 @@
   "sourcePageUrl": "https://built.itmedia.co.jp/bt/articles/2612/28/news073.html",
   "sourceName": "BUILT（ITmedia）",
   "checkedAt": "2026-12-29T22:17:37+00:00"
+ },
+ "sketchup-2027-trimble-assist-claude-inside-sketchup-agent-ruby-no-mcp": {
+  "ok": true,
+  "imageUrl": "https://architosh.com/wp-content/uploads/2026/12/508x253_SF_SU2027.jpg",
+  "file": "images/src/sketchup-2027-trimble-assist-claude-inside-sketchup-agent-ruby-no-mcp.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://architosh.com/2026/12/sketchup-2027-major-innovation-leaps-unveiled-at-basecamp/",
+  "sourceName": "Architosh",
+  "checkedAt": "2026-12-30T22:17:51+00:00"
+ },
+ "speridlabs-mundus-dev-open-weights-3d-world-model-walkable-splat-scene-local-gpu": {
+  "ok": true,
+  "imageUrl": "https://framerusercontent.com/images/VzDjqshHIU31C7KvyOmDz6NjKI.webp?width=2400&height=1090",
+  "file": "images/src/speridlabs-mundus-dev-open-weights-3d-world-model-walkable-splat-scene-local-gpu.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://radiancefields.com/speridlabs-releases-mundus-dev-a-local-3d-world-model",
+  "sourceName": "Radiance Fields",
+  "checkedAt": "2026-12-30T22:17:52+00:00"
+ },
+ "tokyu-sma-easy-rebar-inspection-ai-iphone-remote-attendance-30-percent": {
+  "ok": true,
+  "imageUrl": "https://image.itmedia.co.jp/bt/articles/2612/28/cover_news072.jpg",
+  "file": "images/src/tokyu-sma-easy-rebar-inspection-ai-iphone-remote-attendance-30-percent.jpg",
+  "cropped": false,
+  "ogCard": true,
+  "kind": "article",
+  "sourcePageUrl": "https://built.itmedia.co.jp/bt/articles/2612/28/news072.html",
+  "sourceName": "BUILT（ITmedia）",
+  "checkedAt": "2026-12-30T22:17:55+00:00"
  }
 }
