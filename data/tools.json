@@ -1,5 +1,6 @@
 [
  {"key":"render","name":"AIレンダリング・ビジュアライゼーション","desc":"モデルや下絵から、AIが短時間で見せる絵や動画をつくる道具。","items":[
+  ["Mundus Dev","文章・写真1〜4枚・360°パノラマから歩けるGaussian Splatの空間を手元のGPUで生成（Linux＋24GB GPU、品質は出発点から1m前後、商用は条件付き）","speridlabs-mundus-dev-open-weights-3d-world-model-walkable-splat-scene-local-gpu"],
   ["Blender Idol","画像1枚から裏側まで推測したGaussian Splatを手元のNVIDIA GPUで生成（18ドル、Windowsのみ、メッシュ化は実験的）","blender-idol-single-image-to-gaussian-splat-local-gpu-addon"],
   ["D5 Arco（D5 3.2）","会話とキャンバスで案を出し、承認した画像に合わせてD5 Renderへ素材を自動配置（連携はベータ、価格未公開）","d5-arco-ai-design-partner-canvas-auto-scene-arrangement-d5-render-3-2"],
   ["Visoid（Board／AI Agent）","背景と周辺を固定したまま、素材や光だけ変えた外観案をまとめて出して並べ比べる","visoid-board-ai-agent-fixed-context-facade-studies-heatherwick-nordic"],
