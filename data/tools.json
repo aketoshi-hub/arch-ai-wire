@@ -43,6 +43,7 @@
   ["Nomic","指摘だけでなく作図も。RevitとAutoCADの中に入る","nomic-ai-agent-cad-drafting-revit-autocad"],
   ["Pirros QMS／Mira","Revitモデルの中で不備を見つけ、AIエージェントが直す","pirros-qms-mira-agent-fixes-revit"],
   ["Kestrel Labs","Formaとつながり、法規チェックをブラウザの3Dで","kestrel-labs-forma-code-check-3d-portal"],
+  ["ArchiMind","Revitモデルをカリフォルニア州建築基準に当て、指摘を要素に結びつける（評価段階・価格未定）","archimind-revit-california-building-code-check-addin-architect-built"],
   ["Archiboost","図面チェックから「変更がどこに響くか」へ","archiboost-62m-document-check-connected-model"],
   ["建築図面照合AI（フィーチャ）","意匠・構造・設備の食い違いを洗い出す","feature-drawing-crosscheck-ai"]]},
  {"key":"estimate","name":"積算・見積・工程","desc":"図面から数量と金額を拾い、工程表を描くAI。","items":[
