@@ -26,7 +26,7 @@
 - 動画IDは必ず確かめる：web-fetch エージェントで https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<ID>&format=json を読み、タイトルとチャンネル名が合っていることを確認。説明文を読めなかった動画は、タイトルから分かることだけを書く
 
 ## 2. 記事を書く（`data/articles.json` の先頭に追加）
-- 項目：`id`（英小文字・数字・ハイフン。公開URLになるので後から変えない）、`region`（`jp` / `intl`）、`genre`、`kind`（`data/kinds.json` のキー）、`date`（今日）、`t`（見出し）、`lead`、`sections`（`h` と `p` の配列、または `list`）、`impact`、`src`、`srcName`、`lang`、`srcDate`、`sourceOgImage`（元ページの og:image。不明なら null）
+- 項目：`id`（英小文字・数字・ハイフン。公開URLになるので後から変えない）、`region`（`jp` / `intl`）、`genre`、`kind`（`data/kinds.json` のキー）、`date`（今日）、`t`（見出し）、`st`（検索用の短いタイトル）、`lead`、`sections`（`h` と `p` の配列、または `list`）、`impact`、`src`、`srcName`、`lang`、`srcDate`、`sourceOgImage`（元ページの og:image。不明なら null）
 - `impact` は「WHAT CHANGES」欄。そのニュースで仕事の何が変わるのか、何を捨てて何を始めるべきかを、編集部として言い切る（2〜4文）
 - 海外の記事は日本語でまとめ直す。数字や機能、価格、日付は元のページに書いてあることだけ。ベータ・プレビュー・価格未発表などの限界も書く
 - `view`（この編集局の見解）を必ず入れる：`{"h": "分析の見出し", "p": ["段落", ...]}`。記事ページの本文のあと、WHAT CHANGES の前に「この編集局の見解」として出る。ARCH AI WIRE 編集局としてこのニュースを読み解く独自の読み物にする。個人（編集長・多田朱利）や会社（未来エージェンシー）の見解として書かない。一人称（僕・私）は使わず、主語が要るときは「編集局」
@@ -37,6 +37,7 @@
   - 文章の決まりは本文と同じ。毎回同じ書き出しや締めにしない
 - 文章の決まり：太字（**）は使わない。「つまり」「だからこそ」「重要なのは」などの決まった接続語、三つ並べ、「まず／次に／そして」、「実は」は使わない。文の長さをそろえない。言い切る
 - 見出し（`t`）は、何が変わるのかが一目で分かる言い方にする
+- `st` は検索結果とタブに出る短いタイトル（40字以内）。人が検索しそうな製品名・会社名・技術名を先頭に置き、「｜」のあとに何ができるかを短く書く。例：`Revit Public MCP Server｜Autodesk公式、ClaudeがRevitモデルを読む`。`<title>` と OGP に使われ、記事ページの見出しは `t` のまま
 
 ## 3. 画像
 - main に push すると、GitHub Actions の「画像を集める」（`fetch-images.yml`）が自動で動き、元記事のリンクカード画像（og:image、加工なし）と YouTube 公式サムネを取ってくる。手動で dispatch はしない（二重に動いて失敗する）
