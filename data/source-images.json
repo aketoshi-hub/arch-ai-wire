@@ -1947,15 +1947,13 @@
   "checkedAt": "2027-01-01T22:17:20+00:00"
  },
  "earthsense-geotwin-agent-plain-english-city-digital-twin-flood-subsidence-analysis": {
-  "ok": true,
-  "imageUrl": "https://www.geoinformatics.com/wp-content/uploads/2026/12/geoinformatics-social-share-1200x630-1.png",
-  "file": "images/src/earthsense-geotwin-agent-plain-english-city-digital-twin-flood-subsidence-analysis.jpg",
-  "cropped": false,
-  "ogCard": true,
+  "ok": false,
   "kind": "article",
   "sourcePageUrl": "https://www.geoinformatics.com/earthsense-adds-plain-english-ai-agent-to-geotwin-4d-digital-twin/",
   "sourceName": "Geoinformatics",
-  "checkedAt": "2027-01-01T22:17:22+00:00"
+  "checkedAt": "2027-01-01T22:17:22+00:00",
+  "manualBlock": true,
+  "reason": "Geoinformatics のサイト共通ロゴ画像で記事固有でない"
  },
  "h2corporation-aisekisan-platform-series-a-2-3-billion-yen-drawing-to-quote-ai": {
   "ok": true,
